@@ -65,6 +65,7 @@ O starter já dizia: arquivo curto (menos de 200 linhas), procedimento em skill,
 - **Fonte 008** (mesmo artigo oficial da 007, skill `limpar-sessao`): um `@arquivo` *na mensagem* anexa o arquivo àquele turno e pode evitar um Read ou uma busca. Isso não contradiz o import: são mecanismos diferentes. Os dois lados ficam: `@` no `CLAUDE.md` não economiza (esta fonte); `@` na mensagem é hábito de sessão (008).
 - **Metade dos tokens.** Título do artigo: uso “cortado pela metade”, número pessoal e sem método. O corpo admite que subagente pode aumentar o total. Oficial: sem cifra de economia; as requisições do subagente contam no limite de uso. A skill não promete economia.
 - **O que fica na raiz.** Artigo: o `CLAUDE.md` da raiz diz onde ficam os arquivos principais. Oficial: o `/doctor` corta do `CLAUDE.md` o que o Claude descobre no código, como árvore de pastas, lista de dependências e visão da arquitetura. A skill manda manter só o não derivável.
+- **Fonte 011** (hooks determinísticos): amplia esta fonte. O princípio “`CLAUDE.md` não é enforcement” ganha hooks instaláveis (`claude/hooks/proteger-arquivos.sh`, `bloco-formatar-prettier.json`) e, na 012, `permissions.deny` + sandbox. Sem conflito.
 
 ## Pendências
 

@@ -26,3 +26,11 @@ Documentação: [Explore the .claude directory](https://code.claude.com/docs/en/
 ## Fragmento `code-mode.exemplo.json`
 
 **Destino de instalação:** `usuario` (mesclar o bloco `env` em `~/.claude/settings.json`, não substituir o arquivo e **não** gravar isso no settings de um projeto). A documentação oficial ignora `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE` em settings de repositório. Opt-in permanente e experimental; detalhes e restrições na skill [`usar-code-mode`](../skills/usar-code-mode/SKILL.md) (fonte 002).
+
+## Fragmento `deny-segredos.exemplo.json`
+
+**Destino de instalação:** `projeto` (mesclar em `.claude/settings.json`). Exemplo oficial de Best practices: `Read(./.env)`, `Read(./.env.local)`, `Read(./secrets/**)`. Deny vale em todo modo de permissão, mas não pega um script que abre o arquivo; combine com o sandbox (fonte 012).
+
+## Fragmento `sandbox-estrito.exemplo.json`
+
+**Destino de instalação:** `usuario` (mesclar em `~/.claude/settings.json`; ou use `/sandbox`, que grava em `.claude/settings.local.json` do projeto). Liga o sandbox e desliga a repetição fora dele (`allowUnsandboxedCommands: false`, modo estrito). macOS, Linux e WSL2; no Linux/WSL2 requer `bubblewrap` e `socat`. Para sair em vez de rodar sem sandbox quando ele não puder iniciar, acrescente `failIfUnavailable: true` (fonte 012).

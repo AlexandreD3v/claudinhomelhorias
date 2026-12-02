@@ -25,3 +25,11 @@ Docs: [Explore the .claude directory](https://code.claude.com/docs/en/claude-dir
 ## Fragment `code-mode.example.json`
 
 **Install destination:** `user` (merge the `env` block into `~/.claude/settings.json`, do not replace the file and **do not** put it in a project's settings). The official docs ignore `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE` in repository settings. Permanent, experimental opt-in; details and restrictions in the skill [`use-code-mode`](../skills/use-code-mode/SKILL.md) (source 002).
+
+## Fragment `deny-secrets.example.json`
+
+**Install destination:** `project` (merge into `.claude/settings.json`). Official Best practices example: `Read(./.env)`, `Read(./.env.local)`, `Read(./secrets/**)`. Deny holds in every permission mode, but does not catch a script that opens the file; combine it with the sandbox (source 012).
+
+## Fragment `strict-sandbox.example.json`
+
+**Install destination:** `user` (merge into `~/.claude/settings.json`; or use `/sandbox`, which saves to the project's `.claude/settings.local.json`). Turns on the sandbox and turns off the retry outside it (`allowUnsandboxedCommands: false`, strict mode). macOS, Linux and WSL2; Linux/WSL2 need `bubblewrap` and `socat`. To exit instead of running unsandboxed when it cannot start, add `failIfUnavailable: true` (source 012).

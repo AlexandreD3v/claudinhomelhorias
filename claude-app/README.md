@@ -41,3 +41,6 @@ Mesmo pipeline de [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md): nota em `fo
 
 - [`guias/instalar-artifact-como-app.md`](guias/instalar-artifact-como-app.md) — instalar um artifact como app no Claude para Mac e Windows, com permissões, limites e cota (fonte 003, não testado).
 - [`guias/skills-pelo-mcp.md`](guias/skills-pelo-mcp.md) — skills, Tasks e Elicitation enviados pelo conector MCP, com planos, o que o artigo e o oficial divergem, e File Uploads ainda em rollout (fonte 006, não testado).
+- [`guias/projetos-com-memoria-isolada.md`](guias/projetos-com-memoria-isolada.md) — projetos com memória isolada (“Use account memory”) e o conflito oficial Help Center × doc de Cowork sobre sincronização (fonte 014, não testado).
+- [`guias/incognito-vs-memoria-desligada.md`](guias/incognito-vs-memoria-desligada.md) — chat incógnito versus desligar Memory no “+” (fonte 015, não testado).
+- [`guias/usar-research.md`](guias/usar-research.md) — Research: requisitos, conectores sem aprovação a cada vez, mobile só web (fonte 016, não testado).

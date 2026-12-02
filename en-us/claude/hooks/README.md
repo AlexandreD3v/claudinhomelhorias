@@ -35,3 +35,12 @@ Typical format (event → list of matchers → handlers):
 An empty matcher (`""`) matches every event of that type. The script receives JSON on stdin (fields such as `tool_input`). Exit `0` lets it proceed; exit `2` usually blocks and sends stderr back to Claude.
 
 Files in this package: [`example.sh`](example.sh) and the block in [`example-block.json`](example-block.json). They are teaching examples — install only if you want a starting point.
+
+## Source 011 hooks
+
+**Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
+
+- [`protect-files.sh`](protect-files.sh) + [`protect-files-block.json`](protect-files-block.json) — `PreToolUse` on `Edit|Write`; exits 2 for `.env`, `package-lock.json` and `.git/` (official “Block edits to protected files” example). Does not cover the shell: combine with `permissions.deny` and the sandbox (source 012).
+- [`prettier-format-block.json`](prettier-format-block.json) — `PostToolUse` on `Edit|Write` that runs Prettier (official example). Optional; also works at `user` level (`~/.claude/settings.json`).
+
+For real enforcement the official docs ask for a `command`, `http` or `mcp_tool` hook and `onFailure: "block"` if the action should stop when the hook fails. Detail: [`sources/011-official-deterministic-hooks.md`](../../sources/011-official-deterministic-hooks.md).

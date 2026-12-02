@@ -20,3 +20,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`limpar-sessao`](limpar-sessao/SKILL.md) — `/clear` entre tarefas, `/context` no início e `@arquivo` na mensagem (destino: `usuario`; fonte 008).
 - [`usar-rewind`](usar-rewind/SKILL.md) — menu de `/rewind` (restaurar ou resumir um checkpoint) e o que não volta (destino: `usuario`; fonte 009).
 - [`usar-worktree`](usar-worktree/SKILL.md) — sessões paralelas isoladas com `claude --worktree` / `-w` (destino: `usuario`; fonte 010).
+- [`usar-auto-memory`](usar-auto-memory/SKILL.md) — auto memory do Claude Code: onde fica, limite do `MEMORY.md`, `/memory` e quando usar `CLAUDE.md`, hook ou `HANDOFF.md` (destino: `usuario`; fonte 013).

@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 2 de dezembro de 2026, 10:22 (America/Sao_Paulo).
+Última atualização: 2 de dezembro de 2026, 14:17 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -164,6 +164,11 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 
 - Quarta dica da lista, depois de o Alexandre aprovar seguir. Doc oficial “Run parallel sessions with worktrees”. Skill `usar-worktree` (usuario), espelho `use-worktree`. Status `parcial`.
 - Distinção explícita da fonte 005: handoff sequencial na mesma pasta versus sessões paralelas isoladas em worktrees. A nota e a skill registram flags (`--worktree`, `-w`), caminho padrão (`.claude/worktrees/<nome>/`), limpeza, retomada, isolamento e subagentes com `isolation: worktree`.
+### 2026-12-02 — Fontes 011 a 016 (dicas 5 a 10, lote único)
+
+- O Alexandre aprovou as dicas 5 a 10 de uma vez; pela premissa do lote, um commit só. Todas `parcial` (nada testado).
+- 011 hooks (`proteger-arquivos.sh` + blocos; projeto) amplia a 004; 012 deny + sandbox estrito (settings; projeto e usuario); 013 skill `usar-auto-memory` (usuario), espelho `use-auto-memory`. Tema `claude-code`.
+- 014 projetos com memória isolada, 015 incógnito vs Memory desligada, 016 Research: guias em `claude-app/guias/` (app-claude). Tema `claude-app`. A 014 registra o conflito oficial Help Center × doc de Cowork sobre sincronização, com os dois lados.
 
 ## Como retomar uma sessão
 

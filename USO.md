@@ -34,6 +34,12 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 008 | skill | `limpar-sessao` | `clean-session` |
 | 009 | skill | `usar-rewind` | `use-rewind` |
 | 010 | skill | `usar-worktree` | `use-worktree` |
+| 011 | hook | `hooks/proteger-arquivos.sh`, `hooks/bloco-proteger-arquivos.json`, `hooks/bloco-formatar-prettier.json` | `hooks/protect-files.sh`, `hooks/protect-files-block.json`, `hooks/prettier-format-block.json` |
+| 012 | settings | `settings/deny-segredos.exemplo.json`, `settings/sandbox-estrito.exemplo.json` | `settings/deny-secrets.example.json`, `settings/strict-sandbox.example.json` |
+| 013 | skill | `usar-auto-memory` | `use-auto-memory` |
+| 014 | guia do app | `guias/projetos-com-memoria-isolada.md` | `guides/projects-isolated-memory.md` |
+| 015 | guia do app | `guias/incognito-vs-memoria-desligada.md` | `guides/incognito-vs-memory-off.md` |
+| 016 | guia do app | `guias/usar-research.md` | `guides/use-research.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -152,6 +158,55 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 - **Invocar:** `/usar-worktree`, ou o Claude carrega sozinho quando você quer sessões paralelas no mesmo repositório, retomar um worktree, isolar subagentes ou pergunta se isso substitui o handoff da fonte 005. O comando do Claude Code continua sendo `claude --worktree` / `-w`.
 - **Testar:** num repositório git, rode `claude` uma vez (confiança), depois `claude --worktree teste-010` e confira `.claude/worktrees/teste-010/` e o ramo `worktree-teste-010`. Abra uma segunda sessão com outro nome; edite um arquivo só num worktree e veja que o checkout principal e o outro worktree não mudaram. Ao sair (sessão nomeada), observe o prompt de limpeza; retome com o ID impresso na saída. Ainda não testado; a fonte está `parcial`.
 
+## Fonte 011 — hooks determinísticos
+
+- **O que faz:** `proteger-arquivos.sh` (hook `PreToolUse`) bloqueia `Edit`/`Write` em `.env`, `package-lock.json` e `.git/` com exit 2; `bloco-formatar-prettier.json` (hook `PostToolUse`) roda o Prettier depois de cada edição. Ambos vêm dos exemplos oficiais. Amplia a fonte 004 (`CLAUDE.md` não é enforcement).
+- **Instalar (projeto)**, na raiz do projeto (requer `jq`):
+  ```bash
+  mkdir -p .claude/hooks && cp "$REPO/claude/hooks/proteger-arquivos.sh" .claude/hooks/ && chmod +x .claude/hooks/proteger-arquivos.sh
+  ```
+  Mescle `claude/hooks/bloco-proteger-arquivos.json` (e, se quiser, `bloco-formatar-prettier.json`) no `.claude/settings.json`, sem substituir o arquivo.
+- **Invocar:** automático; confira com `/hooks`.
+- **Testar:** peça ao Claude para comentar o `.env`: deve ser bloqueado com `Blocked:`. Com o Prettier, peça uma linha mal indentada num JS e veja o arquivo reformatado. Ainda não testado; a fonte está `parcial`.
+
+## Fonte 012 — `permissions.deny` e `/sandbox`
+
+- **O que faz:** `deny-segredos.exemplo.json` barra `Read(./.env)`, `Read(./.env.local)` e `Read(./secrets/**)` em todo modo de permissão; `sandbox-estrito.exemplo.json` liga o sandbox sem a repetição fora dele.
+- **Instalar:** mescle `claude/settings/deny-segredos.exemplo.json` em `.claude/settings.json` (projeto) e `claude/settings/sandbox-estrito.exemplo.json` em `~/.claude/settings.json` (usuario), ou rode `/sandbox` numa sessão. No Linux/WSL2, instale `bubblewrap` e `socat`.
+- **Invocar:** automático; `/permissions` e `/sandbox` (aba Config) mostram o resultado.
+- **Testar:** peça “abra o .env” e depois `cat .env`: os dois devem ser bloqueados. Com o sandbox, peça um comando que escreva fora do diretório de trabalho: deve falhar. Ainda não testado; a fonte está `parcial`.
+
+## Fonte 013 — auto memory do Claude Code
+
+- **O que faz:** a skill `usar-auto-memory` explica onde o Claude anota sozinho (`~/.claude/projects/<projeto>/memory/MEMORY.md`), o limite de 200 linhas / 25 KB, `/memory` para revisar e ligar/desligar, e quando usar `CLAUDE.md`, hook ou `HANDOFF.md`.
+- **Instalar (usuario):**
+  ```bash
+  mkdir -p ~/.claude/skills && cp -R "$REPO/claude/skills/usar-auto-memory" ~/.claude/skills/
+  ```
+- **Invocar:** `/usar-auto-memory`, ou o Claude carrega sozinho quando você pergunta o que ele lembrou ou quer desligar a memória.
+- **Testar:** diga “lembre que neste projeto uso pnpm”, veja “Saved 1 memory”, abra `/memory` → pasta da auto memory; numa sessão nova, pergunte qual gerenciador usar. Ainda não testado; a fonte está `parcial`.
+
+## Fonte 014 — projetos no app com memória isolada (app Claude)
+
+- **O que faz:** o guia `claude-app/guias/projetos-com-memoria-isolada.md` explica criar o projeto, isolar a memória com “Use account memory” e o conflito oficial entre Help Center e doc de Cowork sobre sincronização, com os dois lados.
+- **Instalar (app-claude):** não há cópia. Abra o guia e siga no app.
+- **Invocar:** no app, Projects → “+”; na página do projeto, Memory.
+- **Testar:** seção “Como testar” do guia (inclui abrir noutro dispositivo para ver qual lado do conflito vale).
+
+## Fonte 015 — incógnito versus Memory desligada (app Claude)
+
+- **O que faz:** o guia `claude-app/guias/incognito-vs-memoria-desligada.md` compara o chat incógnito (fora do histórico, retido 30 dias) com desligar Memory no “+” (fica no histórico).
+- **Instalar (app-claude):** não há cópia. Abra o guia e siga no app.
+- **Invocar:** fantasma num chat novo fora de projeto, ou “+” → Memory antes da primeira mensagem.
+- **Testar:** seção “Como testar” do guia.
+
+## Fonte 016 — Research (app Claude)
+
+- **O que faz:** o guia `claude-app/guias/usar-research.md` cobre requisitos (plano pago, busca web), como ligar, a aprovação automática dos conectores, o mobile só com web e o custo.
+- **Instalar (app-claude):** não há cópia. Abra o guia e siga no app.
+- **Invocar:** “+” → Research (indicador azul).
+- **Testar:** seção “Como testar” do guia.
+
 ## Ferramentas do próprio repositório
 
 Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuario) e `extrator-fonte` (subagente, usuario) processam um link novo seguindo o [guia](GUIA-ANALISE-SITE.md): instale com `cp -R "$REPO/claude/skills/processar-fonte" ~/.claude/skills/` e `cp "$REPO/claude/agents/extrator-fonte.md" ~/.claude/agents/`, e invoque com `/processar-fonte <url>` no checkout deste repositório. O estilo `conciso-ptbr` (usuario) vai para `~/.claude/output-styles/` e se liga com `/output-style` ou `"outputStyle": "conciso-ptbr"` no settings.
@@ -160,7 +215,7 @@ Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuari
 
 Objetivo: ver, no seu uso, se a versão em inglês gasta menos contexto ou é seguida melhor que a em português. Não há número oficial sobre isso; é preciso medir.
 
-**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
+**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # só os artefatos pt-BR instalados aqui

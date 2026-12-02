@@ -21,6 +21,12 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/008-anthropic-limpar-sessao.md`](../fontes/008-anthropic-limpar-sessao.md) | [`sources/008-anthropic-clean-session.md`](sources/008-anthropic-clean-session.md) |
 | [`fontes/009-oficial-rewind-checkpoints.md`](../fontes/009-oficial-rewind-checkpoints.md) | [`sources/009-official-rewind-checkpoints.md`](sources/009-official-rewind-checkpoints.md) |
 | [`fontes/010-oficial-worktrees.md`](../fontes/010-oficial-worktrees.md) | [`sources/010-official-worktrees.md`](sources/010-official-worktrees.md) |
+| [`fontes/011-oficial-hooks-deterministicos.md`](../fontes/011-oficial-hooks-deterministicos.md) | [`sources/011-official-deterministic-hooks.md`](sources/011-official-deterministic-hooks.md) |
+| [`fontes/012-oficial-deny-e-sandbox.md`](../fontes/012-oficial-deny-e-sandbox.md) | [`sources/012-official-deny-and-sandbox.md`](sources/012-official-deny-and-sandbox.md) |
+| [`fontes/013-oficial-auto-memory.md`](../fontes/013-oficial-auto-memory.md) | [`sources/013-official-auto-memory.md`](sources/013-official-auto-memory.md) |
+| [`fontes/014-oficial-projetos-memoria-isolada.md`](../fontes/014-oficial-projetos-memoria-isolada.md) | [`sources/014-official-projects-isolated-memory.md`](sources/014-official-projects-isolated-memory.md) |
+| [`fontes/015-oficial-incognito-vs-memoria.md`](../fontes/015-oficial-incognito-vs-memoria.md) | [`sources/015-official-incognito-vs-memory.md`](sources/015-official-incognito-vs-memory.md) |
+| [`fontes/016-oficial-research.md`](../fontes/016-oficial-research.md) | [`sources/016-official-research.md`](sources/016-official-research.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

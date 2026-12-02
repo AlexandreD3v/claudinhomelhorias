@@ -26,6 +26,18 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 010 | 2026-12-02 10:22 | https://code.claude.com/docs/en/worktrees | Run parallel sessions with worktrees | claude-code | Doc oficial: `claude --worktree` (ou `-w`) abre sessões paralelas em worktrees isolados (padrão `.claude/worktrees/<nome>/`, ramo `worktree-<nome>`). Distinto da fonte 005 (handoff sequencial na mesma pasta). | `claude/skills/usar-worktree/SKILL.md` (usuario) | parcial |
 
+| 011 | 2026-12-02 14:17 | https://code.claude.com/docs/en/best-practices | Best practices for Claude Code (hooks determinísticos) | claude-code | Doc oficial: o que não pode falhar vira hook `command`/`http`/`mcp_tool` (`onFailure: "block"`); `PreToolUse` com exit 2 bloqueia. Amplia a 004 com hooks instaláveis. | `claude/hooks/proteger-arquivos.sh` (projeto); `claude/hooks/bloco-proteger-arquivos.json` (projeto); `claude/hooks/bloco-formatar-prettier.json` (projeto, opcional) | parcial |
+
+| 012 | 2026-12-02 14:17 | https://code.claude.com/docs/en/best-practices | Best practices for Claude Code (deny e sandbox) | claude-code | Doc oficial: `permissions.deny` vale em todo modo (inclusive auto e bypass), mas não pega script; `/sandbox` (modo estrito) dá o limite de SO. A doc pede os dois. | `claude/settings/deny-segredos.exemplo.json` (projeto); `claude/settings/sandbox-estrito.exemplo.json` (usuario) | parcial |
+
+| 013 | 2026-12-02 14:17 | https://code.claude.com/docs/en/memory | How Claude remembers your project (auto memory) | claude-code | Doc oficial: o Claude anota sozinho em `~/.claude/projects/<projeto>/memory/`; carrega 200 linhas / 25 KB do `MEMORY.md`; revisar e ligar/desligar em `/memory`. Contexto, não enforcement. | `claude/skills/usar-auto-memory/SKILL.md` (usuario) | parcial |
+
+| 014 | 2026-12-02 14:17 | https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork | Organize your tasks with projects in Claude Cowork | claude-app | Help Center: projeto com instruções, contexto e memória próprios; “Use account memory” isola. Conflito oficial com a doc de Cowork sobre sincronização (conta versus só no computador), com os dois lados. | `claude-app/guias/projetos-com-memoria-isolada.md` (app-claude) | parcial |
+
+| 015 | 2026-12-02 14:17 | https://support.claude.com/en/articles/12260368-use-incognito-chats | Use incognito chats | claude-app | Help Center: incógnito não fica no histórico nem na memória, mas é retido 30 dias; Memory desligada no “+” guarda o chat sem usar a memória (única opção em projeto). | `claude-app/guias/incognito-vs-memoria-desligada.md` (app-claude) | parcial |
+
+| 016 | 2026-12-02 14:17 | https://support.claude.com/en/articles/11088861-use-research-on-claude | Use research on Claude | claude-app | Help Center: Research exige busca web e plano pago; usa conectores sem pedir aprovação a cada vez; no mobile só web, sem aviso. | `claude-app/guias/usar-research.md` (app-claude) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **011**.
+Próximo número livre: **017**.

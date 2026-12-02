@@ -20,3 +20,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`clean-session`](clean-session/SKILL.md) (`limpar-sessao`) — `/clear` between tasks, `/context` at the start and `@file` in the message (destination: `user`; source 008).
 - [`use-rewind`](use-rewind/SKILL.md) (`usar-rewind`) — `/rewind` menu (restore or summarize a checkpoint) and what does not come back (destination: `user`; source 009).
 - [`use-worktree`](use-worktree/SKILL.md) (`usar-worktree`) — isolated parallel sessions with `claude --worktree` / `-w` (destination: `user`; source 010).
+- [`use-auto-memory`](use-auto-memory/SKILL.md) (`usar-auto-memory`) — Claude Code auto memory: location, `MEMORY.md` limit, `/memory` and when to use `CLAUDE.md`, a hook or `HANDOFF.md` (destination: `user`; source 013).

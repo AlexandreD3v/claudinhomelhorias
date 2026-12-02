@@ -26,6 +26,18 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [010](010-official-worktrees.md) | 2026-12-02 10:22 | https://code.claude.com/docs/en/worktrees | Run parallel sessions with worktrees | claude-code | Official docs: `claude --worktree` (or `-w`) starts parallel sessions in isolated worktrees (default `.claude/worktrees/<name>/`, branch `worktree-<name>`). Distinct from source 005 (sequential handoff in the same folder). | `en-us/claude/skills/use-worktree/SKILL.md` (user) | parcial |
 
+| [011](011-official-deterministic-hooks.md) | 2026-12-02 14:17 | https://code.claude.com/docs/en/best-practices | Best practices for Claude Code (deterministic hooks) | claude-code | Official docs: what cannot fail becomes a `command`/`http`/`mcp_tool` hook (`onFailure: "block"`); `PreToolUse` with exit 2 blocks. Extends 004 with installable hooks. | `en-us/claude/hooks/protect-files.sh` (project); `en-us/claude/hooks/protect-files-block.json` (project); `en-us/claude/hooks/prettier-format-block.json` (project, optional) | parcial |
+
+| [012](012-official-deny-and-sandbox.md) | 2026-12-02 14:17 | https://code.claude.com/docs/en/best-practices | Best practices for Claude Code (deny and sandbox) | claude-code | Official docs: `permissions.deny` holds in every mode (including auto and bypass) but does not catch a script; `/sandbox` (strict mode) gives the OS limit. The docs ask for both. | `en-us/claude/settings/deny-secrets.example.json` (project); `en-us/claude/settings/strict-sandbox.example.json` (user) | parcial |
+
+| [013](013-official-auto-memory.md) | 2026-12-02 14:17 | https://code.claude.com/docs/en/memory | How Claude remembers your project (auto memory) | claude-code | Official docs: Claude takes notes on its own in `~/.claude/projects/<project>/memory/`; 200 lines / 25 KB of `MEMORY.md` load; review and toggle in `/memory`. Context, not enforcement. | `en-us/claude/skills/use-auto-memory/SKILL.md` (user) | parcial |
+
+| [014](014-official-projects-isolated-memory.md) | 2026-12-02 14:17 | https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-claude-cowork | Organize your tasks with projects in Claude Cowork | claude-app | Help Center: a project with its own instructions, context and memory; “Use account memory” isolates it. Official conflict with the Cowork docs on sync (account versus computer only), both sides shown. | `en-us/claude-app/guides/projects-isolated-memory.md` (app-claude) | parcial |
+
+| [015](015-official-incognito-vs-memory.md) | 2026-12-02 14:17 | https://support.claude.com/en/articles/12260368-use-incognito-chats | Use incognito chats | claude-app | Help Center: incognito stays out of history and memory but is retained 30 days; Memory off in “+” keeps the chat without memory (the only option in a project). | `en-us/claude-app/guides/incognito-vs-memory-off.md` (app-claude) | parcial |
+
+| [016](016-official-research.md) | 2026-12-02 14:17 | https://support.claude.com/en/articles/11088861-use-research-on-claude | Use research on Claude | claude-app | Help Center: Research needs web search and a paid plan; uses connectors without asking each time; on mobile, web only, with no warning. | `en-us/claude-app/guides/use-research.md` (app-claude) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **011** (same numbering in both languages).
+Next free number: **017** (same numbering in both languages).

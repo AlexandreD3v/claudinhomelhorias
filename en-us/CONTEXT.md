@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 2, 2026, 10:22 (America/Sao_Paulo).
+Last updated: December 2, 2026, 14:17 (America/Sao_Paulo).
 
 ## Goal
 
@@ -165,6 +165,11 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 
 - Fourth tip on the list, after Alexandre approved going ahead. Official docs “Run parallel sessions with worktrees”. Skill `usar-worktree` (user), mirror `use-worktree`. Status `parcial`.
 - Explicit distinction from source 005: sequential handoff in the same folder versus isolated parallel sessions in worktrees. The note and the skill record the flags (`--worktree`, `-w`), the default path (`.claude/worktrees/<name>/`), cleanup, resume, isolation, and subagents with `isolation: worktree`.
+### 2026-12-02 — Sources 011 to 016 (tips 5 to 10, single batch)
+
+- Alexandre approved tips 5 to 10 at once; per the batch premise, a single commit. All `parcial` (nothing tested).
+- 011 hooks (`proteger-arquivos.sh` + blocks; project) extends 004; 012 deny + strict sandbox (settings; project and user); 013 skill `usar-auto-memory` (user), mirror `use-auto-memory`. Tema `claude-code`.
+- 014 projects with isolated memory, 015 incognito vs Memory off, 016 Research: guides in `claude-app/guias/` (app-claude). Tema `claude-app`. 014 records the official Help Center × Cowork docs conflict on sync, both sides shown.
 
 ## How to resume a session
 
