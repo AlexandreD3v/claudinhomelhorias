@@ -24,6 +24,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 009 | 2026-11-27 11:24 | https://code.claude.com/docs/en/checkpointing | Checkpointing | claude-code | Doc oficial: `/rewind` (aliases `/undo`, `/checkpoint`) restaura código e/ou conversa ou resume a partir de um checkpoint. Limites: Bash só e a maior parte das edições de subagente não voltam — use Git. Completa a 007 (rewind preserva o cache; `/compact` não). | `claude/skills/usar-rewind/SKILL.md` (usuario) | parcial |
 
+| 010 | 2026-12-02 10:22 | https://code.claude.com/docs/en/worktrees | Run parallel sessions with worktrees | claude-code | Doc oficial: `claude --worktree` (ou `-w`) abre sessões paralelas em worktrees isolados (padrão `.claude/worktrees/<nome>/`, ramo `worktree-<nome>`). Distinto da fonte 005 (handoff sequencial na mesma pasta). | `claude/skills/usar-worktree/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **010**.
+Próximo número livre: **011**.

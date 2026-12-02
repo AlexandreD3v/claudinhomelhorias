@@ -24,6 +24,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [009](009-official-rewind-checkpoints.md) | 2026-11-27 11:24 | https://code.claude.com/docs/en/checkpointing | Checkpointing | claude-code | Official docs: `/rewind` (aliases `/undo`, `/checkpoint`) restores code and/or conversation or summarizes from a checkpoint. Limits: Bash-only changes and most subagent edits are not restored — use Git. Completes 007 (rewind keeps the cache; `/compact` does not). | `en-us/claude/skills/use-rewind/SKILL.md` (user) | parcial |
 
+| [010](010-official-worktrees.md) | 2026-12-02 10:22 | https://code.claude.com/docs/en/worktrees | Run parallel sessions with worktrees | claude-code | Official docs: `claude --worktree` (or `-w`) starts parallel sessions in isolated worktrees (default `.claude/worktrees/<name>/`, branch `worktree-<name>`). Distinct from source 005 (sequential handoff in the same folder). | `en-us/claude/skills/use-worktree/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **010** (same numbering in both languages).
+Next free number: **011** (same numbering in both languages).

@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: November 27, 2026, 11:24 (America/Sao_Paulo).
+Last updated: December 2, 2026, 10:22 (America/Sao_Paulo).
 
 ## Goal
 
@@ -160,6 +160,12 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 
 - Third tip on the list, after Alexandre asked to continue. Official checkpointing and commands docs. Skill `usar-rewind` (user), mirror `use-rewind`. Status `parcial`.
 - Official limits in the note and the skill: a Bash-only file and most subagent edits are not restored — use Git. Cross-link with 007: `/rewind` keeps the prompt cache; `/compact` does not.
+
+### 2026-12-02 — Source 010 (worktrees; tip 4 of 10)
+
+- Fourth tip on the list, after Alexandre approved going ahead. Official docs “Run parallel sessions with worktrees”. Skill `usar-worktree` (user), mirror `use-worktree`. Status `parcial`.
+- Explicit distinction from source 005: sequential handoff in the same folder versus isolated parallel sessions in worktrees. The note and the skill record the flags (`--worktree`, `-w`), the default path (`.claude/worktrees/<name>/`), cleanup, resume, isolation, and subagents with `isolation: worktree`.
+
 ## How to resume a session
 
 1. Read this file (including the Premises section) and the latest diary entry.

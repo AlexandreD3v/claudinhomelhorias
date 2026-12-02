@@ -33,6 +33,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 007 | snippet | `snippets/instrucoes-de-compact.md` | `snippets/compact-instructions.md` |
 | 008 | skill | `limpar-sessao` | `clean-session` |
 | 009 | skill | `usar-rewind` | `use-rewind` |
+| 010 | skill | `usar-worktree` | `use-worktree` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -91,6 +92,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   Crie `HANDOFF.md` e `DECISIONS.md` com os modelos de `registrar-handoff/modelos.md` e cole o bloco “Handoff entre agentes” no `AGENTS.md`. Se o projeto tem `CLAUDE.md`, cole o corpo de `claude/snippets/compartilhar-agents-md.md` no topo dele. Sem `CLAUDE.md`, o Claude Code v2.1.277+ já lê o `AGENTS.md` sozinho.
 - **Invocar:** só manual: `/registrar-handoff` ao encerrar a sessão.
 - **Testar:** numa sessão nova, `/context all` deve listar o `CLAUDE.md` em Memory files. Rode `/registrar-handoff`, abra outra sessão e peça “continue do último handoff”.
+- **Cruzamento com a fonte 010:** sessões paralelas isoladas em worktrees (skill `usar-worktree`) são outra abordagem e não substituem o handoff sequencial desta fonte.
 
 
 ## Fonte 006 — skills, Tasks e Elicitation pelo MCP
@@ -139,6 +141,17 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 - **Invocar:** `/usar-rewind`, ou o Claude carrega sozinho quando você quer desfazer edições, recuar a conversa ou pergunta se o rewind desfaz Bash ou subagente. O comando do Claude Code continua sendo `/rewind`.
 - **Testar:** numa sessão, peça ao Claude para editar um arquivo, rode `/rewind` e confira as opções. Depois mude um arquivo **só** no Bash (sem o Claude tê-lo editado antes) e veja que o rewind não o restaura. Ainda não testado; a fonte está `parcial`.
 
+
+## Fonte 010 — sessões paralelas com worktrees
+
+- **O que faz:** a skill `usar-worktree` ensina `claude --worktree` (atalho `-w`) para sessões paralelas isoladas: padrão `.claude/worktrees/<nome>/`, ramo `worktree-<nome>`. Cobre confiança no workspace, `.gitignore`, `.worktreeinclude`, `EnterWorktree`, limpeza, retomada, isolamento, subagentes (`isolation: worktree`) e a diferença para a fonte 005 (handoff sequencial na mesma pasta).
+- **Instalar (usuario):**
+  ```bash
+  mkdir -p ~/.claude/skills && cp -R "$REPO/claude/skills/usar-worktree" ~/.claude/skills/
+  ```
+- **Invocar:** `/usar-worktree`, ou o Claude carrega sozinho quando você quer sessões paralelas no mesmo repositório, retomar um worktree, isolar subagentes ou pergunta se isso substitui o handoff da fonte 005. O comando do Claude Code continua sendo `claude --worktree` / `-w`.
+- **Testar:** num repositório git, rode `claude` uma vez (confiança), depois `claude --worktree teste-010` e confira `.claude/worktrees/teste-010/` e o ramo `worktree-teste-010`. Abra uma segunda sessão com outro nome; edite um arquivo só num worktree e veja que o checkout principal e o outro worktree não mudaram. Ao sair (sessão nomeada), observe o prompt de limpeza; retome com o ID impresso na saída. Ainda não testado; a fonte está `parcial`.
+
 ## Ferramentas do próprio repositório
 
 Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuario) e `extrator-fonte` (subagente, usuario) processam um link novo seguindo o [guia](GUIA-ANALISE-SITE.md): instale com `cp -R "$REPO/claude/skills/processar-fonte" ~/.claude/skills/` e `cp "$REPO/claude/agents/extrator-fonte.md" ~/.claude/agents/`, e invoque com `/processar-fonte <url>` no checkout deste repositório. O estilo `conciso-ptbr` (usuario) vai para `~/.claude/output-styles/` e se liga com `/output-style` ou `"outputStyle": "conciso-ptbr"` no settings.
@@ -147,7 +160,7 @@ Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuari
 
 Objetivo: ver, no seu uso, se a versão em inglês gasta menos contexto ou é seguida melhor que a em português. Não há número oficial sobre isso; é preciso medir.
 
-**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
+**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # só os artefatos pt-BR instalados aqui

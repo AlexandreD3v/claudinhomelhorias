@@ -65,6 +65,7 @@ Nada em `claude/` tratava de `AGENTS.md`, import ou handoff. O starter só cita 
 - **Como o Claude Code descobre o `AGENTS.md`.** Artigo: só via `CLAUDE.md` com import. Oficial: leitura direta sem `CLAUDE.md` (v2.1.277+), import (ou a configuração `claude-md-and-agents-md`) com `CLAUDE.md`. Recomendação (sem esconder o artigo): sem `CLAUDE.md`, nada a fazer em versão recente; com `CLAUDE.md`, usar o snippet.
 - **Instruir “leia o `HANDOFF.md`” em texto.** Artigo: a regra no `AGENTS.md` manda cada agente ler o handoff antes de mexer. Oficial: uma instrução em texto só leva o Claude a ver o arquivo se ele decidir abri-lo; um `@HANDOFF.md` garante o carregamento, mas traz o arquivo inteiro em toda sessão, e import não reduz o contexto (fonte 004 e doc oficial). Os dois lados ficam: leitura instruída (barata, sem garantia) e import (garantida, custo crescente). A skill lê o arquivo explicitamente e sugere manter o log curto e arquivar notas velhas (recomendação deste repositório, não oficial nem do artigo).
 - **Fonte 004 contra fonte 005.** 004 aconselha contexto sempre carregado enxuto; 005 acumula um log que os agentes precisam ler. Não há contradição de fato, mas o log só é barato enquanto curto.
+- **Fonte 005 contra fonte 010.** 005 é handoff sequencial na mesma pasta (`HANDOFF.md`, um agente por vez no mesmo checkout). 010 é sessões paralelas do Claude Code, cada uma no próprio worktree e ramo, para as edições de arquivo não colidirem. Não se substituem.
 
 ## Pendências
 

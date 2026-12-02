@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 27 de novembro de 2026, 11:24 (America/Sao_Paulo).
+Última atualização: 2 de dezembro de 2026, 10:22 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -159,6 +159,12 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 
 - Terceira dica da lista, depois de o Alexandre pedir para seguir. Doc oficial de checkpointing e commands. Skill `usar-rewind` (usuario), espelho `use-rewind`. Status `parcial`.
 - Limites oficiais na nota e na skill: arquivo só no Bash e a maior parte das edições de subagente não voltam — use Git. Cruzamento com a 007: `/rewind` preserva o prompt cache; `/compact` não.
+
+### 2026-12-02 — Fonte 010 (worktrees; dica 4 de 10)
+
+- Quarta dica da lista, depois de o Alexandre aprovar seguir. Doc oficial “Run parallel sessions with worktrees”. Skill `usar-worktree` (usuario), espelho `use-worktree`. Status `parcial`.
+- Distinção explícita da fonte 005: handoff sequencial na mesma pasta versus sessões paralelas isoladas em worktrees. A nota e a skill registram flags (`--worktree`, `-w`), caminho padrão (`.claude/worktrees/<nome>/`), limpeza, retomada, isolamento e subagentes com `isolation: worktree`.
+
 ## Como retomar uma sessão
 
 1. Ler este arquivo (incluindo a seção Premissas) e a última entrada do diário.
