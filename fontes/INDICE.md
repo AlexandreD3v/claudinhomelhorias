@@ -38,6 +38,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 016 | 2026-12-02 14:17 | https://support.claude.com/en/articles/11088861-use-research-on-claude | Use research on Claude | claude-app | Help Center: Research exige busca web e plano pago; usa conectores sem pedir aprovação a cada vez; no mobile só web, sem aviso. | `claude-app/guias/usar-research.md` (app-claude) | parcial |
 
+| 017 | 2026-12-03 20:47 | https://www.anthropic.com/research/finding-logic-bugs | Finding logic bugs without general-purpose bug oracles | claude-code | Artigo de pesquisa da Anthropic: revisão agêntica no Claude Code e provas informais de correção superam oráculos de fuzzing/execução simbólica para bugs de lógica. Recomenda começar por essas duas técnicas no próprio código. | `claude/skills/encontrar-bugs-de-logica/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **017**.
+Próximo número livre: **018**.

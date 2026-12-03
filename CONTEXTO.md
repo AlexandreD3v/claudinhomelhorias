@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 2 de dezembro de 2026, 14:17 (America/Sao_Paulo).
+Última atualização: 3 de dezembro de 2026, 20:47 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -169,6 +169,11 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - O Alexandre aprovou as dicas 5 a 10 de uma vez; pela premissa do lote, um commit só. Todas `parcial` (nada testado).
 - 011 hooks (`proteger-arquivos.sh` + blocos; projeto) amplia a 004; 012 deny + sandbox estrito (settings; projeto e usuario); 013 skill `usar-auto-memory` (usuario), espelho `use-auto-memory`. Tema `claude-code`.
 - 014 projetos com memória isolada, 015 incógnito vs Memory desligada, 016 Research: guias em `claude-app/guias/` (app-claude). Tema `claude-app`. A 014 registra o conflito oficial Help Center × doc de Cowork sobre sincronização, com os dois lados.
+
+### 2026-12-03 — Fonte 017 (bugs de lógica; artigo de pesquisa da Anthropic)
+
+- Artigo “Finding logic bugs without general-purpose bug oracles”. Skill `encontrar-bugs-de-logica` (usuario), espelho `hunt-logic-bugs`. Tema `claude-code`, status `parcial`.
+- Veredito: aproveitada. As duas técnicas simples (revisão agêntica no Claude Code e prova informal de correção) são um fluxo acionável; o artigo recomenda aplicá-las no próprio código antes de tooling especializado.
 
 ## Como retomar uma sessão
 

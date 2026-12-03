@@ -27,6 +27,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/014-oficial-projetos-memoria-isolada.md`](../fontes/014-oficial-projetos-memoria-isolada.md) | [`sources/014-official-projects-isolated-memory.md`](sources/014-official-projects-isolated-memory.md) |
 | [`fontes/015-oficial-incognito-vs-memoria.md`](../fontes/015-oficial-incognito-vs-memoria.md) | [`sources/015-official-incognito-vs-memory.md`](sources/015-official-incognito-vs-memory.md) |
 | [`fontes/016-oficial-research.md`](../fontes/016-oficial-research.md) | [`sources/016-official-research.md`](sources/016-official-research.md) |
+| [`fontes/017-anthropic-bugs-de-logica.md`](../fontes/017-anthropic-bugs-de-logica.md) | [`sources/017-anthropic-logic-bugs.md`](sources/017-anthropic-logic-bugs.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

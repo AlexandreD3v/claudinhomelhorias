@@ -38,6 +38,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [016](016-official-research.md) | 2026-12-02 14:17 | https://support.claude.com/en/articles/11088861-use-research-on-claude | Use research on Claude | claude-app | Help Center: Research needs web search and a paid plan; uses connectors without asking each time; on mobile, web only, with no warning. | `en-us/claude-app/guides/use-research.md` (app-claude) | parcial |
 
+| [017](017-anthropic-logic-bugs.md) | 2026-12-03 20:47 | https://www.anthropic.com/research/finding-logic-bugs | Finding logic bugs without general-purpose bug oracles | claude-code | Anthropic research article: agentic review in Claude Code and informal correctness proofs outperform fuzzing/symbolic-execution oracles for logic bugs. Recommends starting with those two techniques on your own code. | `en-us/claude/skills/hunt-logic-bugs/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **017** (same numbering in both languages).
+Next free number: **018** (same numbering in both languages).

@@ -40,6 +40,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 014 | guia do app | `guias/projetos-com-memoria-isolada.md` | `guides/projects-isolated-memory.md` |
 | 015 | guia do app | `guias/incognito-vs-memoria-desligada.md` | `guides/incognito-vs-memory-off.md` |
 | 016 | guia do app | `guias/usar-research.md` | `guides/use-research.md` |
+| 017 | skill | `encontrar-bugs-de-logica` | `hunt-logic-bugs` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -207,6 +208,16 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 - **Invocar:** “+” → Research (indicador azul).
 - **Testar:** seção “Como testar” do guia.
 
+## Fonte 017 — bugs de lógica no Claude Code
+
+- **O que faz:** a skill `encontrar-bugs-de-logica` ensina as duas técnicas simples do artigo da Anthropic: revisão agêntica (fonte + compilar/rodar testes, achado com PoC) e prova informal de correção em linguagem natural. Não começa por fuzzing ou execução simbólica com LLM.
+- **Instalar (usuario):**
+  ```bash
+  mkdir -p ~/.claude/skills && cp -R "$REPO/claude/skills/encontrar-bugs-de-logica" ~/.claude/skills/
+  ```
+- **Invocar:** `/encontrar-bugs-de-logica`, ou o Claude carrega sozinho quando você pede uma revisão de bugs de lógica ou uma prova informal de invariante. Não há comando nativo do Claude Code com esse nome: a tarefa se descreve na sessão.
+- **Testar:** num repositório de teste com uma invariante conhecida, peça a revisão (e, se couber, a prova informal) e confira se o Claude tenta compilar/rodar entradas e apresenta um PoC conferível. Ainda não testado; a fonte está `parcial`.
+
 ## Ferramentas do próprio repositório
 
 Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuario) e `extrator-fonte` (subagente, usuario) processam um link novo seguindo o [guia](GUIA-ANALISE-SITE.md): instale com `cp -R "$REPO/claude/skills/processar-fonte" ~/.claude/skills/` e `cp "$REPO/claude/agents/extrator-fonte.md" ~/.claude/agents/`, e invoque com `/processar-fonte <url>` no checkout deste repositório. O estilo `conciso-ptbr` (usuario) vai para `~/.claude/output-styles/` e se liga com `/output-style` ou `"outputStyle": "conciso-ptbr"` no settings.
@@ -215,7 +226,7 @@ Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuari
 
 Objetivo: ver, no seu uso, se a versão em inglês gasta menos contexto ou é seguida melhor que a em português. Não há número oficial sobre isso; é preciso medir.
 
-**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
+**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # só os artefatos pt-BR instalados aqui

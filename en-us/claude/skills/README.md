@@ -21,3 +21,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`use-rewind`](use-rewind/SKILL.md) (`usar-rewind`) — `/rewind` menu (restore or summarize a checkpoint) and what does not come back (destination: `user`; source 009).
 - [`use-worktree`](use-worktree/SKILL.md) (`usar-worktree`) — isolated parallel sessions with `claude --worktree` / `-w` (destination: `user`; source 010).
 - [`use-auto-memory`](use-auto-memory/SKILL.md) (`usar-auto-memory`) — Claude Code auto memory: location, `MEMORY.md` limit, `/memory` and when to use `CLAUDE.md`, a hook or `HANDOFF.md` (destination: `user`; source 013).
+- [`hunt-logic-bugs`](hunt-logic-bugs/SKILL.md) (`encontrar-bugs-de-logica`) — agentic review and informal proofs for logic bugs in Claude Code (destination: `user`; source 017).

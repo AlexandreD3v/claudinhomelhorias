@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 2, 2026, 14:17 (America/Sao_Paulo).
+Last updated: December 3, 2026, 20:47 (America/Sao_Paulo).
 
 ## Goal
 
@@ -170,6 +170,11 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - Alexandre approved tips 5 to 10 at once; per the batch premise, a single commit. All `parcial` (nothing tested).
 - 011 hooks (`proteger-arquivos.sh` + blocks; project) extends 004; 012 deny + strict sandbox (settings; project and user); 013 skill `usar-auto-memory` (user), mirror `use-auto-memory`. Tema `claude-code`.
 - 014 projects with isolated memory, 015 incognito vs Memory off, 016 Research: guides in `claude-app/guias/` (app-claude). Tema `claude-app`. 014 records the official Help Center × Cowork docs conflict on sync, both sides shown.
+
+### 2026-12-03 — Source 017 (logic bugs; Anthropic research article)
+
+- Article “Finding logic bugs without general-purpose bug oracles”. Skill `encontrar-bugs-de-logica` (user), mirror `hunt-logic-bugs`. Tema `claude-code`, status `parcial`.
+- Verdict: used. The two simple techniques (agentic review in Claude Code and informal correctness proofs) are an actionable flow; the article recommends applying them to your own code before specialized tooling.
 
 ## How to resume a session
 
