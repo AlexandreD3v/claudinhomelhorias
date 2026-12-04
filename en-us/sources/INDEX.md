@@ -40,6 +40,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [017](017-anthropic-logic-bugs.md) | 2026-12-03 20:47 | https://www.anthropic.com/research/finding-logic-bugs | Finding logic bugs without general-purpose bug oracles | claude-code | Anthropic research article: agentic review in Claude Code and informal correctness proofs outperform fuzzing/symbolic-execution oracles for logic bugs. Recommends starting with those two techniques on your own code. | `en-us/claude/skills/hunt-logic-bugs/SKILL.md` (user) | parcial |
 
+| [018](018-typingmind-cline-delegate.md) | 2026-12-04 09:03 | https://www.typingmind.com/skills/amelnagdy-cline-delegate | Cline Delegate: orchestrator–implementer pattern (amElnagdy's original skill, MIT) | claude-code | Delegate a bounded task to a separate implementer with a self-sufficient brief, review without trusting the self-report (re-run the checks, read the diff) and commit from the orchestrator; queues in sequence. Adapted to Claude Code (subagents and worktrees) and, by Alexandre's decision, with the original Cline skill as optional. | `en-us/claude/skills/delegate-and-review/SKILL.md` (user); `claude/opcional/cline-delegate/` (project or user, optional; README in `en-us/claude/opcional/cline-delegate/`) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **018** (same numbering in both languages).
+Next free number: **019** (same numbering in both languages).

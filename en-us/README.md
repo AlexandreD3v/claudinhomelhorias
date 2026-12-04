@@ -28,6 +28,8 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/015-oficial-incognito-vs-memoria.md`](../fontes/015-oficial-incognito-vs-memoria.md) | [`sources/015-official-incognito-vs-memory.md`](sources/015-official-incognito-vs-memory.md) |
 | [`fontes/016-oficial-research.md`](../fontes/016-oficial-research.md) | [`sources/016-official-research.md`](sources/016-official-research.md) |
 | [`fontes/017-anthropic-bugs-de-logica.md`](../fontes/017-anthropic-bugs-de-logica.md) | [`sources/017-anthropic-logic-bugs.md`](sources/017-anthropic-logic-bugs.md) |
+| [`fontes/018-typingmind-cline-delegate.md`](../fontes/018-typingmind-cline-delegate.md) | [`sources/018-typingmind-cline-delegate.md`](sources/018-typingmind-cline-delegate.md) |
+| [`claude/opcional/cline-delegate/README.md`](../claude/opcional/cline-delegate/README.md) | [`claude/opcional/cline-delegate/README.md`](claude/opcional/cline-delegate/README.md) (the original files are not duplicated) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

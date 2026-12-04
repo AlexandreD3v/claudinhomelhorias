@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 3, 2026, 20:47 (America/Sao_Paulo).
+Last updated: December 4, 2026, 09:03 (America/Sao_Paulo).
 
 ## Goal
 
@@ -175,6 +175,13 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 
 - Article “Finding logic bugs without general-purpose bug oracles”. Skill `encontrar-bugs-de-logica` (user), mirror `hunt-logic-bugs`. Tema `claude-code`, status `parcial`.
 - Verdict: used. The two simple techniques (agentic review in Claude Code and informal correctness proofs) are an actionable flow; the article recommends applying them to your own code before specialized tooling.
+
+### 2026-12-04 — Source 018 (Cline Delegate; orchestrator–implementer pattern)
+
+- TypingMind page and amElnagdy's original `cline-delegate` skill (MIT), read in the origin repository. Adapted skill `delegar-e-revisar` (user, without Cline), mirror `delegate-and-review`, plus the brief template. Tema `claude-code`, status `parcial`.
+- Alexandre's decision: adapt **and** include the original Cline skill as optional. Chosen location: `claude/opcional/cline-delegate/`, with the original files **identical** (`cmp`), the original MIT `LICENSE` and a credit README (destination, prerequisites, warnings: `--auto-approve` on by default in act mode; `--plan` is read-only; `--lane` needs the `delegate-setup` skill, not included). The en-US mirror is only the README in `en-us/claude/opcional/cline-delegate/`, pointing to the originals (already in English): duplicating `SKILL.md` under the same `name` would collide on install.
+- Caution: the official docs say a subagent launched from the main conversation starts in the background by default; the adapted skill records how to ask it to wait. Anything about Claude Code holds only if it is in the official docs.
+- Not tested in Claude Code nor in the Cline CLI.
 
 ## How to resume a session
 

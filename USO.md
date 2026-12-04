@@ -41,6 +41,8 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 015 | guia do app | `guias/incognito-vs-memoria-desligada.md` | `guides/incognito-vs-memory-off.md` |
 | 016 | guia do app | `guias/usar-research.md` | `guides/use-research.md` |
 | 017 | skill | `encontrar-bugs-de-logica` | `hunt-logic-bugs` |
+| 018 | skill | `delegar-e-revisar` | `delegate-and-review` |
+| 018 | skill de terceiro (opcional) | `opcional/cline-delegate/` (pt-BR; os arquivos originais não são duplicados) | `en-us/claude/opcional/cline-delegate/README.md` (só o README) |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -218,6 +220,17 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 - **Invocar:** `/encontrar-bugs-de-logica`, ou o Claude carrega sozinho quando você pede uma revisão de bugs de lógica ou uma prova informal de invariante. Não há comando nativo do Claude Code com esse nome: a tarefa se descreve na sessão.
 - **Testar:** num repositório de teste com uma invariante conhecida, peça a revisão (e, se couber, a prova informal) e confira se o Claude tenta compilar/rodar entradas e apresenta um PoC conferível. Ainda não testado; a fonte está `parcial`.
 
+## Fonte 018 — delegar e revisar (Cline Delegate)
+
+- **O que faz:** a skill `delegar-e-revisar` adapta, sem Cline, o padrão orquestrador–implementador: brief que se sustenta sozinho (`modelo-brief.md`), delegação a um subagente (opcionalmente com `isolation: worktree`) ou a uma sessão separada num worktree, revisão **sem confiar no auto-relato** (re-rodar as checagens e ler o diff), commit pelo orquestrador e filas de tarefas em sequência.
+- **Instalar (usuario):**
+  ```bash
+  mkdir -p ~/.claude/skills && cp -R "$REPO/claude/skills/delegar-e-revisar" ~/.claude/skills/
+  ```
+- **Invocar:** `/delegar-e-revisar`, ou o Claude carrega sozinho quando você pede para delegar uma tarefa de código e revisar o resultado.
+- **Testar:** numa tarefa pequena de um repositório de teste, escreva o brief pelo modelo, delegue a um subagente e confira se o Claude re-executa as checagens e lê o diff antes de comitar, e se o implementador não comita. Ainda não testado; a fonte está `parcial`.
+- **Opcional, skill original do Cline (projeto ou usuario):** cópia sem alterações da skill `cline-delegate` de amElnagdy (MIT) em `claude/opcional/cline-delegate/`. Só para quem usa o Cline CLI (`cline` autenticado, chave de API própria; são dois agentes gastando). **`--auto-approve` vem ligado por padrão no modo act; `--plan` é a forma de rodar só em leitura.** Comando de cópia e avisos: [`claude/opcional/cline-delegate/README.md`](claude/opcional/cline-delegate/README.md). Para testar, comece por `--plan` numa tarefa de leitura; ainda não testado (não há `cline` nesta sessão).
+
 ## Ferramentas do próprio repositório
 
 Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuario) e `extrator-fonte` (subagente, usuario) processam um link novo seguindo o [guia](GUIA-ANALISE-SITE.md): instale com `cp -R "$REPO/claude/skills/processar-fonte" ~/.claude/skills/` e `cp "$REPO/claude/agents/extrator-fonte.md" ~/.claude/agents/`, e invoque com `/processar-fonte <url>` no checkout deste repositório. O estilo `conciso-ptbr` (usuario) vai para `~/.claude/output-styles/` e se liga com `/output-style` ou `"outputStyle": "conciso-ptbr"` no settings.
@@ -226,7 +239,7 @@ Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuari
 
 Objetivo: ver, no seu uso, se a versão em inglês gasta menos contexto ou é seguida melhor que a em português. Não há número oficial sobre isso; é preciso medir.
 
-**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
+**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `delegar-e-revisar`/`delegate-and-review`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # só os artefatos pt-BR instalados aqui

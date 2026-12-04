@@ -22,3 +22,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`usar-worktree`](usar-worktree/SKILL.md) — sessões paralelas isoladas com `claude --worktree` / `-w` (destino: `usuario`; fonte 010).
 - [`usar-auto-memory`](usar-auto-memory/SKILL.md) — auto memory do Claude Code: onde fica, limite do `MEMORY.md`, `/memory` e quando usar `CLAUDE.md`, hook ou `HANDOFF.md` (destino: `usuario`; fonte 013).
 - [`encontrar-bugs-de-logica`](encontrar-bugs-de-logica/SKILL.md) — revisão agêntica e prova informal para bugs de lógica no Claude Code (destino: `usuario`; fonte 017).
+- [`delegar-e-revisar`](delegar-e-revisar/SKILL.md) — padrão orquestrador–implementador: brief autossuficiente, delegação a subagente ou worktree, revisão sem confiar no auto-relato, commit pelo orquestrador (destino: `usuario`; fonte 018). A skill original do Cline, opcional, fica em [`../opcional/cline-delegate/`](../opcional/cline-delegate/README.md)

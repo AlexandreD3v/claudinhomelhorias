@@ -41,6 +41,8 @@ The English names differ on purpose: both versions can be installed together in 
 | 015 | app guide | `guides/incognito-vs-memory-off.md` | `guias/incognito-vs-memoria-desligada.md` |
 | 016 | app guide | `guides/use-research.md` | `guias/usar-research.md` |
 | 017 | skill | `hunt-logic-bugs` | `encontrar-bugs-de-logica` |
+| 018 | skill | `delegate-and-review` | `delegar-e-revisar` |
+| 018 | third-party skill (optional) | `en-us/claude/opcional/cline-delegate/README.md` (README only) | `opcional/cline-delegate/` (pt-BR; original files not duplicated) |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -218,6 +220,17 @@ The English names differ on purpose: both versions can be installed together in 
 - **Invoke:** `/hunt-logic-bugs`, or Claude loads it on its own when you ask for a logic-bug review or an informal proof of an invariant. There is no built-in Claude Code command by that name: you describe the task in the session.
 - **Test:** in a test repository with a known invariant, ask for the review (and, if it fits, the informal proof) and check that Claude tries to compile/run inputs and presents a verifiable PoC. Not tested yet; the source is `parcial`.
 
+## Source 018 — delegate and review (Cline Delegate)
+
+- **What it does:** the `delegate-and-review` skill adapts, without Cline, the orchestrator–implementer pattern: a brief that stands on its own (`brief-template.md`), delegation to a subagent (optionally with `isolation: worktree`) or to a separate session in a worktree, review **without trusting the self-report** (re-run the checks and read the diff), a commit by the orchestrator, and task queues in sequence.
+- **Install (user):**
+  ```bash
+  mkdir -p ~/.claude/skills && cp -R "$REPO/en-us/claude/skills/delegate-and-review" ~/.claude/skills/
+  ```
+- **Invoke:** `/delegate-and-review`, or Claude loads it on its own when you ask to delegate a coding task and review the result.
+- **Test:** on a small task in a test repository, write the brief from the template, delegate to a subagent and check that Claude re-runs the checks and reads the diff before committing, and that the implementer does not commit. Not tested yet; the source is `parcial`.
+- **Optional, the original Cline skill (project or user):** an unchanged copy of amElnagdy's `cline-delegate` skill (MIT) in the pt-BR `claude/opcional/cline-delegate/`. Only for those using the Cline CLI (`cline` authenticated, your own API key; two agents spending). **`--auto-approve` is on by default in act mode; `--plan` is the way to run read-only.** Copy command and warnings: [`claude/opcional/cline-delegate/README.md`](claude/opcional/cline-delegate/README.md). To test, start with `--plan` on a read-only task; not tested yet (there is no `cline` in this session).
+
 ## The repository's own tools
 
 They do not come from an external source; they serve the pipeline. `process-source` (skill, user) and `source-extractor` (subagent, user) process a new link following the [guide](SITE-ANALYSIS-GUIDE.md): install with `cp -R "$REPO/en-us/claude/skills/process-source" ~/.claude/skills/` and `cp "$REPO/en-us/claude/agents/source-extractor.md" ~/.claude/agents/`, and invoke with `/process-source <url>` in this repository's checkout. The `concise-en-us` style (user) goes into `~/.claude/output-styles/` and is turned on with `/output-style` or `"outputStyle": "concise-en-us"` in settings.
@@ -226,7 +239,7 @@ They do not come from an external source; they serve the pipeline. `process-sour
 
 Goal: see, in your own use, whether the English version uses less context or is followed better than the Portuguese one. There is no official number on this; you have to measure.
 
-**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
+**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # only the pt-BR artifacts installed here

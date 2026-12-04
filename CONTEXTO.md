@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 3 de dezembro de 2026, 20:47 (America/Sao_Paulo).
+Última atualização: 4 de dezembro de 2026, 09:03 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -174,6 +174,13 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 
 - Artigo “Finding logic bugs without general-purpose bug oracles”. Skill `encontrar-bugs-de-logica` (usuario), espelho `hunt-logic-bugs`. Tema `claude-code`, status `parcial`.
 - Veredito: aproveitada. As duas técnicas simples (revisão agêntica no Claude Code e prova informal de correção) são um fluxo acionável; o artigo recomenda aplicá-las no próprio código antes de tooling especializado.
+
+### 2026-12-04 — Fonte 018 (Cline Delegate; padrão orquestrador–implementador)
+
+- Página do TypingMind e skill original `cline-delegate` de amElnagdy (MIT), lida no repositório de origem. Skill adaptada `delegar-e-revisar` (usuario, sem Cline), espelho `delegate-and-review`, mais o modelo de brief. Tema `claude-code`, status `parcial`.
+- Decisão do Alexandre: adaptar **e** incluir a skill original do Cline como opcional. Local escolhido: `claude/opcional/cline-delegate/`, com os arquivos originais **idênticos** (`cmp`), o `LICENSE` MIT original e um README de crédito (destino, pré-requisitos, avisos: `--auto-approve` ligado por padrão no modo act; `--plan` é só leitura; `--lane` precisa da skill `delegate-setup`, não incluída). O espelho en-US é só o README em `en-us/claude/opcional/cline-delegate/`, apontando para os originais (já em inglês): duplicar o `SKILL.md` com o mesmo `name` colidiria na instalação.
+- Cuidado: a doc oficial diz que um subagente disparado da conversa principal começa em segundo plano por padrão; a skill adaptada registra como pedir para esperar. O que for do Claude Code só vale se consta da doc oficial.
+- Não testado no Claude Code nem no Cline CLI.
 
 ## Como retomar uma sessão
 

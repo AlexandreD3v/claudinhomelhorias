@@ -40,6 +40,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 017 | 2026-12-03 20:47 | https://www.anthropic.com/research/finding-logic-bugs | Finding logic bugs without general-purpose bug oracles | claude-code | Artigo de pesquisa da Anthropic: revisão agêntica no Claude Code e provas informais de correção superam oráculos de fuzzing/execução simbólica para bugs de lógica. Recomenda começar por essas duas técnicas no próprio código. | `claude/skills/encontrar-bugs-de-logica/SKILL.md` (usuario) | parcial |
 
+| 018 | 2026-12-04 09:03 | https://www.typingmind.com/skills/amelnagdy-cline-delegate | Cline Delegate: padrão orquestrador–implementador (skill original amElnagdy, MIT) | claude-code | Delegar uma tarefa delimitada a um implementador separado com brief autossuficiente, revisar sem confiar no auto-relato (re-rodar checagens, ler o diff) e comitar pelo orquestrador; filas em sequência. Adaptado ao Claude Code (subagentes e worktrees) e, por decisão do Alexandre, com a skill original do Cline como opcional. | `claude/skills/delegar-e-revisar/SKILL.md` (usuario); `claude/opcional/cline-delegate/` (projeto ou usuario, opcional) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **018**.
+Próximo número livre: **019**.
