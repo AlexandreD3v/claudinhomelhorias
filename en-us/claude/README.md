@@ -8,10 +8,10 @@ Skills, agents and the output style here have **English names** that differ from
 | --- | --- | --- |
 | [`CLAUDE.md`](CLAUDE.md) | `./CLAUDE.md`, `./.claude/CLAUDE.md` or `~/.claude/CLAUDE.md` | Short starter based on the official practices |
 | [`snippets/`](snippets/) | Pieces to merge into an existing `CLAUDE.md` | `share-agents-md` |
-| [`skills/`](skills/) | `.claude/skills/` or `~/.claude/skills/` | `process-source`, `use-opusplan`, `use-code-mode`, `trim-context`, `write-handoff`, `delegate-and-review` |
+| [`skills/`](skills/) | `.claude/skills/` or `~/.claude/skills/` | `process-source`, `use-opusplan`, `use-code-mode`, `trim-context`, `write-handoff`, `delegate-and-review`, `offload-heavy-io` |
 | [`commands/`](commands/) | `.claude/commands/` (legacy format) | README with an example only; prefer skills |
-| [`agents/`](agents/) | `.claude/agents/` or `~/.claude/agents/` | Subagent `source-extractor` |
-| [`hooks/`](hooks/) | Scripts referenced by `hooks` in settings | Minimal example + JSON block |
+| [`agents/`](agents/) | `.claude/agents/` or `~/.claude/agents/` | Subagents `source-extractor`, `cheap-reader`, `boilerplate-writer` |
+| [`hooks/`](hooks/) | Scripts referenced by `hooks` in settings | Minimal example, `protect-files` (011), `block-large-read` and `block-bash-large-read` (019) |
 | [`settings/`](settings/) | `.claude/settings.json` or `~/.claude/settings.json` | Examples to merge, not to copy over |
 | [`rules/`](rules/) | `.claude/rules/` | README with the format |
 | [`output-styles/`](output-styles/) | `.claude/output-styles/` | Style `concise-en-us` |

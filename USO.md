@@ -43,6 +43,9 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 017 | skill | `encontrar-bugs-de-logica` | `hunt-logic-bugs` |
 | 018 | skill | `delegar-e-revisar` | `delegate-and-review` |
 | 018 | skill de terceiro (opcional) | `opcional/cline-delegate/` (pt-BR; os arquivos originais não são duplicados) | `en-us/claude/opcional/cline-delegate/README.md` (só o README) |
+| 019 | skill | `desviar-io-pesado` | `offload-heavy-io` |
+| 019 | subagente | `leitor-barato`, `gerador-boilerplate` | `cheap-reader`, `boilerplate-writer` |
+| 019 | hook | `hooks/bloquear-leitura-grande.sh`, `bloco-bloquear-leitura-grande.json`, `hooks/bloquear-cat-grande.sh`, `bloco-bloquear-cat-grande.json` | `hooks/block-large-read.sh`, `block-large-read-block.json`, `hooks/block-bash-large-read.sh`, `block-bash-large-read-block.json` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -231,6 +234,36 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 - **Testar:** numa tarefa pequena de um repositório de teste, escreva o brief pelo modelo, delegue a um subagente e confira se o Claude re-executa as checagens e lê o diff antes de comitar, e se o implementador não comita. Ainda não testado; a fonte está `parcial`.
 - **Opcional, skill original do Cline (projeto ou usuario):** cópia sem alterações da skill `cline-delegate` de amElnagdy (MIT) em `claude/opcional/cline-delegate/`. Só para quem usa o Cline CLI (`cline` autenticado, chave de API própria; são dois agentes gastando). **`--auto-approve` vem ligado por padrão no modo act; `--plan` é a forma de rodar só em leitura.** Comando de cópia e avisos: [`claude/opcional/cline-delegate/README.md`](claude/opcional/cline-delegate/README.md). Para testar, comece por `--plan` numa tarefa de leitura; ainda não testado (não há `cline` nesta sessão).
 
+## Fonte 019 — desviar I/O pesado (shunt, Claude Code puro)
+
+- **O que faz:** a skill `desviar-io-pesado` ensina a tirar leitura de arquivo grande e boilerplate previsível do modelo principal. Hooks de projeto bloqueiam a leitura completa acima de 350 linhas (`Read` e `cat`/`less`/`more`; `head -N` e `tail -n 20` passam) e pedem o subagente `leitor-barato` (`model: haiku`). O `gerador-boilerplate` espelha um arquivo de referência. O Haiku ainda gasta cota; os 90% do post valem só para leitura em lote no plugin original (Portal/AiKA).
+- **Instalar a skill e os subagentes (usuario):**
+  ```bash
+  mkdir -p ~/.claude/skills ~/.claude/agents
+  cp -R "$REPO/claude/skills/desviar-io-pesado" ~/.claude/skills/
+  cp "$REPO/claude/agents/leitor-barato.md" "$REPO/claude/agents/gerador-boilerplate.md" ~/.claude/agents/
+  ```
+- **Instalar os hooks (projeto, requer `jq`):** copie os scripts, `chmod +x`, e mescle `bloco-bloquear-leitura-grande.json` e `bloco-bloquear-cat-grande.json` no `.claude/settings.json` (não substitua o arquivo; os blocos trazem `onFailure: "block"`).
+  ```bash
+  mkdir -p .claude/hooks
+  cp "$REPO/claude/hooks/bloquear-leitura-grande.sh" "$REPO/claude/hooks/bloquear-cat-grande.sh" .claude/hooks/
+  chmod +x .claude/hooks/bloquear-leitura-grande.sh .claude/hooks/bloquear-cat-grande.sh
+  ```
+- **Invocar:** `/desviar-io-pesado`, ou o Claude carrega sozinho quando um hook bloqueia uma leitura grande ou você pede para resumir um arquivo longo / gerar boilerplate a partir de uma referência. Os hooks disparam sozinhos; confira com `/hooks`.
+- **Testar os hooks (sem Claude Code):** num arquivo com mais de 350 linhas, o script deve sair 2 para leitura completa e 0 para leitura pontual. Exemplo (a partir do checkout, `$REPO`):
+  ```bash
+  seq 1 400 > /tmp/grande.txt
+  echo '{"tool_input":{"file_path":"/tmp/grande.txt"}}' | "$REPO/claude/hooks/bloquear-leitura-grande.sh"; echo $?
+  # esperado: mensagem Blocked: ... e código 2
+  echo '{"tool_input":{"file_path":"/tmp/grande.txt","limit":20}}' | "$REPO/claude/hooks/bloquear-leitura-grande.sh"; echo $?
+  # esperado: 0
+  echo '{"tool_input":{"command":"head -100 /tmp/grande.txt"}}' | "$REPO/claude/hooks/bloquear-cat-grande.sh"; echo $?
+  # esperado: 0 (leitura pontual; o hook original do shunt bloqueava este caso)
+  echo '{"tool_input":{"command":"cat /tmp/grande.txt"}}' | "$REPO/claude/hooks/bloquear-cat-grande.sh"; echo $?
+  # esperado: código 2
+  ```
+- **Testar no Claude Code:** instale skill, subagentes e hooks num projeto de teste, peça a leitura de um arquivo com mais de 350 linhas e confira o desvio ao `leitor-barato` (o arquivo inteiro não deve entrar na conversa principal). Depois peça um teste boilerplate a partir de uma referência e revise o arquivo gerado. Olhe `/usage` e `/context`. Ainda não testado na sessão; a fonte está `parcial`.
+
 ## Ferramentas do próprio repositório
 
 Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuario) e `extrator-fonte` (subagente, usuario) processam um link novo seguindo o [guia](GUIA-ANALISE-SITE.md): instale com `cp -R "$REPO/claude/skills/processar-fonte" ~/.claude/skills/` e `cp "$REPO/claude/agents/extrator-fonte.md" ~/.claude/agents/`, e invoque com `/processar-fonte <url>` no checkout deste repositório. O estilo `conciso-ptbr` (usuario) vai para `~/.claude/output-styles/` e se liga com `/output-style` ou `"outputStyle": "conciso-ptbr"` no settings.
@@ -239,7 +272,7 @@ Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuari
 
 Objetivo: ver, no seu uso, se a versão em inglês gasta menos contexto ou é seguida melhor que a em português. Não há número oficial sobre isso; é preciso medir.
 
-**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `delegar-e-revisar`/`delegate-and-review`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
+**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `delegar-e-revisar`/`delegate-and-review`, `desviar-io-pesado`/`offload-heavy-io`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # só os artefatos pt-BR instalados aqui

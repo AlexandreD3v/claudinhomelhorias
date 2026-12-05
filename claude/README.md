@@ -6,10 +6,10 @@ Espelho do layout `.claude/` do Claude Code, mais um `CLAUDE.md` starter para co
 | --- | --- | --- |
 | [`CLAUDE.md`](CLAUDE.md) | `./CLAUDE.md`, `./.claude/CLAUDE.md` ou `~/.claude/CLAUDE.md` | Starter curto baseado nas práticas oficiais |
 | [`snippets/`](snippets/) | Trechos para fundir num `CLAUDE.md` existente | `compartilhar-agents-md` |
-| [`skills/`](skills/) | `.claude/skills/` ou `~/.claude/skills/` | `processar-fonte`, `usar-opusplan`, `usar-code-mode`, `enxugar-contexto`, `registrar-handoff`, `delegar-e-revisar` |
+| [`skills/`](skills/) | `.claude/skills/` ou `~/.claude/skills/` | `processar-fonte`, `usar-opusplan`, `usar-code-mode`, `enxugar-contexto`, `registrar-handoff`, `delegar-e-revisar`, `desviar-io-pesado` |
 | [`commands/`](commands/) | `.claude/commands/` (formato legado) | Só o README com exemplo; prefira skills |
-| [`agents/`](agents/) | `.claude/agents/` ou `~/.claude/agents/` | Subagente `extrator-fonte` |
-| [`hooks/`](hooks/) | Scripts referenciados por `hooks` no settings | Exemplo mínimo + bloco JSON |
+| [`agents/`](agents/) | `.claude/agents/` ou `~/.claude/agents/` | Subagentes `extrator-fonte`, `leitor-barato`, `gerador-boilerplate` |
+| [`hooks/`](hooks/) | Scripts referenciados por `hooks` no settings | Exemplo mínimo, `proteger-arquivos` (011), `bloquear-leitura-grande` e `bloquear-cat-grande` (019) |
 | [`settings/`](settings/) | `.claude/settings.json` ou `~/.claude/settings.json` | Exemplo para mesclar, não para copiar por cima |
 | [`rules/`](rules/) | `.claude/rules/` | README com o formato |
 | [`output-styles/`](output-styles/) | `.claude/output-styles/` | Estilo `conciso-ptbr` |

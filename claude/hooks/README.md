@@ -44,3 +44,12 @@ Arquivos deste pacote: [`exemplo.sh`](exemplo.sh) e o bloco em [`bloco-exemplo.j
 - [`bloco-formatar-prettier.json`](bloco-formatar-prettier.json) — `PostToolUse` em `Edit|Write` que roda o Prettier (exemplo oficial). Opcional; também serve em `usuario` (`~/.claude/settings.json`).
 
 Para enforcement real, a doc oficial pede hook `command`, `http` ou `mcp_tool` e `onFailure: "block"` se a ação deve parar quando o hook quebrar. Detalhe: [`fontes/011-oficial-hooks-deterministicos.md`](../../fontes/011-oficial-hooks-deterministicos.md).
+
+## Hooks da fonte 019
+
+**Destino de instalação:** `projeto` (scripts em `.claude/hooks/`, blocos mesclados em `.claude/settings.json`). Requer `jq`.
+
+- [`bloquear-leitura-grande.sh`](bloquear-leitura-grande.sh) + [`bloco-bloquear-leitura-grande.json`](bloco-bloquear-leitura-grande.json) — `PreToolUse` em `Read`; sai 2 se a leitura for do arquivo inteiro e ele tiver mais de 350 linhas (ou `DESVIAR_IO_MIN_LINHAS` / `OFFLOAD_IO_MIN_LINES`). Deixa passar `offset`/`limit`, arquivo pequeno e os subagentes `leitor-barato`, `cheap-reader`, `gerador-boilerplate` e `boilerplate-writer` (`agent_type`). O bloco traz `onFailure: "block"`.
+- [`bloquear-cat-grande.sh`](bloquear-cat-grande.sh) + [`bloco-bloquear-cat-grande.json`](bloco-bloquear-cat-grande.json) — `PreToolUse` em `Bash`; sai 2 para `cat`/`less`/`more` (e `tail -n +1`) em arquivo grande. Deixa passar `head`, `head -N`, `tail -n 20`, pipes e redirecionamento de stdout. O bloco traz `onFailure: "block"`.
+
+Instale junto da skill [`desviar-io-pesado`](../skills/desviar-io-pesado/SKILL.md) e dos subagentes. Sem o subagente, o hook só bloqueia e não tem para onde desviar. Mescle com os hooks da fonte 011; não substitua o `settings.json`.

@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 4, 2026, 09:03 (America/Sao_Paulo).
+Last updated: December 5, 2026, 18:52 (America/Sao_Paulo).
 
 ## Goal
 
@@ -182,6 +182,12 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - Alexandre's decision: adapt **and** include the original Cline skill as optional. Chosen location: `claude/opcional/cline-delegate/`, with the original files **identical** (`cmp`), the original MIT `LICENSE` and a credit README (destination, prerequisites, warnings: `--auto-approve` on by default in act mode; `--plan` is read-only; `--lane` needs the `delegate-setup` skill, not included). The en-US mirror is only the README in `en-us/claude/opcional/cline-delegate/`, pointing to the originals (already in English): duplicating `SKILL.md` under the same `name` would collide on install.
 - Caution: the official docs say a subagent launched from the main conversation starts in the background by default; the adapted skill records how to ask it to wait. Anything about Claude Code holds only if it is in the official docs.
 - Not tested in Claude Code nor in the Cline CLI.
+
+### 2026-12-05 — Source 019 (shunt; offload heavy I/O in vanilla Claude Code)
+
+- Spotify's `shunt` plugin (Apache 2.0), read in the origin repository. The screenshot was a reshare by Shubham Saboo; the original post is by Dimitri Mazmanov (September 3, 2026). Skill `desviar-io-pesado` (user), mirror `offload-heavy-io`; subagents `leitor-barato`/`cheap-reader` and `gerador-boilerplate`/`boilerplate-writer` (`model: haiku`); project hooks `bloquear-leitura-grande` and `bloquear-cat-grande` (and mirrors). Tema `claude-code`, status `parcial`.
+- Alexandre's decision: adapt for vanilla Claude Code, **without** a credit README for the original and **without** the original hooks (installing those without Portal would block reads and leave nowhere to offload them). This source's hooks fix the original's `head -N` bug (targeted reads pass; `tail -n +1` on a large file is still blocked). The hooks were tested locally with simulated JSON; the Claude Code flow has not been.
+- The post's 90% applies only to bulk reads in the original setup (Portal/AiKA, mean of three scenarios). In this adaptation Haiku still spends Claude Code quota; what you save is the main model's context.
 
 ## How to resume a session
 

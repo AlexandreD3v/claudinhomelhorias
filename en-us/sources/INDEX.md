@@ -42,6 +42,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [018](018-typingmind-cline-delegate.md) | 2026-12-04 09:03 | https://www.typingmind.com/skills/amelnagdy-cline-delegate | Cline Delegate: orchestrator–implementer pattern (amElnagdy's original skill, MIT) | claude-code | Delegate a bounded task to a separate implementer with a self-sufficient brief, review without trusting the self-report (re-run the checks, read the diff) and commit from the orchestrator; queues in sequence. Adapted to Claude Code (subagents and worktrees) and, by Alexandre's decision, with the original Cline skill as optional. | `en-us/claude/skills/delegate-and-review/SKILL.md` (user); `claude/opcional/cline-delegate/` (project or user, optional; README in `en-us/claude/opcional/cline-delegate/`) | parcial |
 
+| [019](019-spotify-shunt.md) | 2026-12-05 18:22 | https://github.com/spotify/portal-ai-plugins/tree/main/plugins/shunt | shunt: offload heavy I/O (large reads and boilerplate) to a cheaper model | claude-code | Spotify plugin that blocks a full read above 350 lines and offloads heavy I/O to AiKA modes on Portal. Adapted, by Alexandre's decision, for vanilla Claude Code: PreToolUse hooks, the `offload-heavy-io` skill and the `cheap-reader` and `boilerplate-writer` subagents (`model: haiku`). Without the original plugin. The post's 90% applies only to bulk reads in the original setup; Haiku still spends quota. | `en-us/claude/skills/offload-heavy-io/SKILL.md` (user); `en-us/claude/agents/cheap-reader.md`, `boilerplate-writer.md` (user); `en-us/claude/hooks/block-large-read.sh` and `block-bash-large-read.sh` (project) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **019** (same numbering in both languages).
+Next free number: **020** (same numbering in both languages).

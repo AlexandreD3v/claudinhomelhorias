@@ -8,4 +8,4 @@ Cada subagente é um Markdown com frontmatter em `.claude/agents/nome.md` (proje
 
 Prioridade se o mesmo `name` existir em vários lugares: settings gerenciados > flag `--agents` > projeto > usuário > plugin.
 
-Subagente incluído neste pacote: [`extrator-fonte.md`](extrator-fonte.md).
+Subagentes neste pacote: [`extrator-fonte.md`](extrator-fonte.md) (pipeline do repositório); [`leitor-barato.md`](leitor-barato.md) e [`gerador-boilerplate.md`](gerador-boilerplate.md) (fonte 019, `model: haiku`, destino `usuario`).

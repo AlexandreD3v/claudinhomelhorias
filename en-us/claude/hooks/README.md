@@ -44,3 +44,12 @@ Files in this package: [`example.sh`](example.sh) and the block in [`example-blo
 - [`prettier-format-block.json`](prettier-format-block.json) — `PostToolUse` on `Edit|Write` that runs Prettier (official example). Optional; also works at `user` level (`~/.claude/settings.json`).
 
 For real enforcement the official docs ask for a `command`, `http` or `mcp_tool` hook and `onFailure: "block"` if the action should stop when the hook fails. Detail: [`sources/011-official-deterministic-hooks.md`](../../sources/011-official-deterministic-hooks.md).
+
+## Source 019 hooks
+
+**Install destination:** `project` (scripts in `.claude/hooks/`, blocks merged into `.claude/settings.json`). Requires `jq`.
+
+- [`block-large-read.sh`](block-large-read.sh) + [`block-large-read-block.json`](block-large-read-block.json) — `PreToolUse` on `Read`; exits 2 if the read is of the whole file and it has more than 350 lines (or `OFFLOAD_IO_MIN_LINES` / `DESVIAR_IO_MIN_LINHAS`). Allows `offset`/`limit`, small files and the `cheap-reader`, `leitor-barato`, `boilerplate-writer` and `gerador-boilerplate` subagents (`agent_type`). The block sets `onFailure: "block"`.
+- [`block-bash-large-read.sh`](block-bash-large-read.sh) + [`block-bash-large-read-block.json`](block-bash-large-read-block.json) — `PreToolUse` on `Bash`; exits 2 for `cat`/`less`/`more` (and `tail -n +1`) on a large file. Allows `head`, `head -N`, `tail -n 20`, pipes and stdout redirection. The block sets `onFailure: "block"`.
+
+Install them together with the [`offload-heavy-io`](../skills/offload-heavy-io/SKILL.md) skill and the subagents. Without the subagent, the hook only blocks and has nowhere to offload to. Merge with the source 011 hooks; do not replace `settings.json`.

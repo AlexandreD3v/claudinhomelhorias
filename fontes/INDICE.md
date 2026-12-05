@@ -42,6 +42,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 018 | 2026-12-04 09:03 | https://www.typingmind.com/skills/amelnagdy-cline-delegate | Cline Delegate: padrão orquestrador–implementador (skill original amElnagdy, MIT) | claude-code | Delegar uma tarefa delimitada a um implementador separado com brief autossuficiente, revisar sem confiar no auto-relato (re-rodar checagens, ler o diff) e comitar pelo orquestrador; filas em sequência. Adaptado ao Claude Code (subagentes e worktrees) e, por decisão do Alexandre, com a skill original do Cline como opcional. | `claude/skills/delegar-e-revisar/SKILL.md` (usuario); `claude/opcional/cline-delegate/` (projeto ou usuario, opcional) | parcial |
 
+| 019 | 2026-12-05 18:22 | https://github.com/spotify/portal-ai-plugins/tree/main/plugins/shunt | shunt: desviar I/O pesado (leitura grande e boilerplate) a um modelo mais barato | claude-code | Plugin do Spotify que bloqueia leitura completa acima de 350 linhas e desvia I/O pesado a modos AiKA no Portal. Adaptado, por decisão do Alexandre, para Claude Code puro: hooks PreToolUse, skill `desviar-io-pesado` e subagentes `leitor-barato` e `gerador-boilerplate` (`model: haiku`). Sem o plugin original. Os 90% do post valem só para leitura em lote no arranjo original; o Haiku ainda gasta cota. | `claude/skills/desviar-io-pesado/SKILL.md` (usuario); `claude/agents/leitor-barato.md`, `gerador-boilerplate.md` (usuario); `claude/hooks/bloquear-leitura-grande.sh` e `bloquear-cat-grande.sh` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **019**.
+Próximo número livre: **020**.

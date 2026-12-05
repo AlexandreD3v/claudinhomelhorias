@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 4 de dezembro de 2026, 09:03 (America/Sao_Paulo).
+Última atualização: 5 de dezembro de 2026, 18:52 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -181,6 +181,12 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - Decisão do Alexandre: adaptar **e** incluir a skill original do Cline como opcional. Local escolhido: `claude/opcional/cline-delegate/`, com os arquivos originais **idênticos** (`cmp`), o `LICENSE` MIT original e um README de crédito (destino, pré-requisitos, avisos: `--auto-approve` ligado por padrão no modo act; `--plan` é só leitura; `--lane` precisa da skill `delegate-setup`, não incluída). O espelho en-US é só o README em `en-us/claude/opcional/cline-delegate/`, apontando para os originais (já em inglês): duplicar o `SKILL.md` com o mesmo `name` colidiria na instalação.
 - Cuidado: a doc oficial diz que um subagente disparado da conversa principal começa em segundo plano por padrão; a skill adaptada registra como pedir para esperar. O que for do Claude Code só vale se consta da doc oficial.
 - Não testado no Claude Code nem no Cline CLI.
+
+### 2026-12-05 — Fonte 019 (shunt; desviar I/O pesado no Claude Code puro)
+
+- Plugin `shunt` do Spotify (Apache 2.0), lido no repositório de origem. O print era um repost de Shubham Saboo; o post original é de Dimitri Mazmanov (3 de setembro de 2026). Skill `desviar-io-pesado` (usuario), espelho `offload-heavy-io`; subagentes `leitor-barato`/`cheap-reader` e `gerador-boilerplate`/`boilerplate-writer` (`model: haiku`); hooks de projeto `bloquear-leitura-grande` e `bloquear-cat-grande` (e espelhos). Tema `claude-code`, status `parcial`.
+- Decisão do Alexandre: adaptar para Claude Code puro, **sem** README de crédito do original e **sem** os hooks originais (instalá-los sem Portal bloquearia a leitura e não teria para onde desviar). Os hooks desta fonte corrigem o bug do original em `head -N` (leitura pontual passa; `tail -n +1` em arquivo grande continua bloqueado). Os hooks foram testados localmente com JSON simulado; o fluxo no Claude Code ainda não.
+- Os 90% do post valem só para leitura em lote no arranjo original (Portal/AiKA, média de três cenários). Nesta adaptação o Haiku ainda gasta cota do Claude Code; o que se poupa é o contexto do modelo principal.
 
 ## Como retomar uma sessão
 
