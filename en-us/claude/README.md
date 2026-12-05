@@ -7,14 +7,14 @@ Skills, agents and the output style here have **English names** that differ from
 | Subfolder | Maps to | What is there today |
 | --- | --- | --- |
 | [`CLAUDE.md`](CLAUDE.md) | `./CLAUDE.md`, `./.claude/CLAUDE.md` or `~/.claude/CLAUDE.md` | Short starter based on the official practices |
-| [`snippets/`](snippets/) | Pieces to merge into an existing `CLAUDE.md` | `share-agents-md` |
-| [`skills/`](skills/) | `.claude/skills/` or `~/.claude/skills/` | `process-source`, `use-opusplan`, `use-code-mode`, `trim-context`, `write-handoff`, `delegate-and-review`, `offload-heavy-io` |
+| [`snippets/`](snippets/) | Pieces to merge into an existing `CLAUDE.md` | `share-agents-md`, `claude-md-suitescript-conversion` (022) |
+| [`skills/`](skills/) | `.claude/skills/` or `~/.claude/skills/` | `process-source`, `use-opusplan`, `use-code-mode`, `trim-context`, `write-handoff`, `delegate-and-review`, `offload-heavy-io`, `use-suitecloud-plugin`, `convert-suitescript-21`, `where-to-persist-instructions` |
 | [`commands/`](commands/) | `.claude/commands/` (legacy format) | README with an example only; prefer skills |
 | [`agents/`](agents/) | `.claude/agents/` or `~/.claude/agents/` | Subagents `source-extractor`, `cheap-reader`, `boilerplate-writer` |
-| [`hooks/`](hooks/) | Scripts referenced by `hooks` in settings | Minimal example, `protect-files` (011), `block-large-read` and `block-bash-large-read` (019) |
+| [`hooks/`](hooks/) | Scripts referenced by `hooks` in settings | Minimal example, `protect-files` (011), `block-large-read` and `block-bash-large-read` (019), `block-nlapi-in-21` (022) |
 | [`settings/`](settings/) | `.claude/settings.json` or `~/.claude/settings.json` | Examples to merge, not to copy over |
-| [`rules/`](rules/) | `.claude/rules/` | README with the format |
-| [`output-styles/`](output-styles/) | `.claude/output-styles/` | Style `concise-en-us` |
+| [`rules/`](rules/) | `.claude/rules/` | README with the format; `suitescript-21-rules` (022) |
+| [`output-styles/`](output-styles/) | `.claude/output-styles/` | Styles `concise-en-us` and `ss21-conversion-report` (022) |
 | [`opcional/`](opcional/) | Nothing: Claude Code does not read this folder. Copy by hand, when you want, to `.claude/skills/` or `~/.claude/skills/` | Only a README here; the unchanged third-party `cline-delegate` skill (MIT) lives in the pt-BR [`claude/opcional/`](../../claude/opcional/cline-delegate/), for those using the Cline CLI |
 
 When installing settings or hooks, **merge** them into the existing file. Do not overwrite a project's `settings.json` blindly.

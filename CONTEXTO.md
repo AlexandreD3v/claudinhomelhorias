@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 5 de dezembro de 2026, 18:52 (America/Sao_Paulo).
+Última atualização: 5 de dezembro de 2026, 20:10 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -187,6 +187,12 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - Plugin `shunt` do Spotify (Apache 2.0), lido no repositório de origem. O print era um repost de Shubham Saboo; o post original é de Dimitri Mazmanov (3 de setembro de 2026). Skill `desviar-io-pesado` (usuario), espelho `offload-heavy-io`; subagentes `leitor-barato`/`cheap-reader` e `gerador-boilerplate`/`boilerplate-writer` (`model: haiku`); hooks de projeto `bloquear-leitura-grande` e `bloquear-cat-grande` (e espelhos). Tema `claude-code`, status `parcial`.
 - Decisão do Alexandre: adaptar para Claude Code puro, **sem** README de crédito do original e **sem** os hooks originais (instalá-los sem Portal bloquearia a leitura e não teria para onde desviar). Os hooks desta fonte corrigem o bug do original em `head -N` (leitura pontual passa; `tail -n +1` em arquivo grande continua bloqueado). Os hooks foram testados localmente com JSON simulado; o fluxo no Claude Code ainda não.
 - Os 90% do post valem só para leitura em lote no arranjo original (Portal/AiKA, média de três cenários). Nesta adaptação o Haiku ainda gasta cota do Claude Code; o que se poupa é o contexto do modelo principal.
+
+### 2026-12-05 — Fontes 020–023 (conversão SuiteScript 2.1: plugin Oracle, processo oficial, steering e conector MCP)
+
+- Pedido do Alexandre: persistir melhor memória e o seguimento de instruções na conversão de SuiteScript com Claude e Claude Code. Ele escolheu os 10 candidatos (C1–C10) da pesquisa; montados num commit só. Agrupamento por origem distinta: **020** plugin e skills da Oracle no marketplace (C1+C10); **021** processo oficial no Oracle Help Center (C2); **022** steering oficial da Anthropic (C3 hook, C4 regra com `paths`, C5 onde persistir, C7 trecho de CLAUDE.md, C8 estilo de saída); **023** conector MCP do NetSuite (C6) com o projeto do app (C9), que só reaproveita a memória isolada da 014 e usa o conector. Todas `parcial`.
+- Alvo sempre SuiteScript 2.1. As skills da Oracle **não** foram copiadas (UPL permitiria): só guias apontando. Conflitos registrados com os dois lados: 2.0/2.x × 2.1 (testar as preferências 2.1 em sandbox antes de trocar a anotação), nomes de skill no exemplo da Oracle × pastas reais, conector que pode criar e alterar registros (papel não-Administrador dedicado; Administrator não é suportado), URL `/all` × URL da SuiteApp.
+- Hook `bloquear-nlapi-em-21` (e espelho) no padrão da 011 (`jq`, saída 2, `onFailure: "block"`), modo 100755, testado com JSON simulado: 2.1 com `nlapi` bloqueia; 2.1 limpo passa; 1.0 sem anotação 2.1 passa. Nada testado dentro do Claude Code nem numa conta NetSuite.
 
 ## Como retomar uma sessão
 

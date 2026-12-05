@@ -46,6 +46,14 @@ The English names differ on purpose: both versions can be installed together in 
 | 019 | skill | `offload-heavy-io` | `desviar-io-pesado` |
 | 019 | subagent | `cheap-reader`, `boilerplate-writer` | `leitor-barato`, `gerador-boilerplate` |
 | 019 | hook | `hooks/block-large-read.sh`, `block-large-read-block.json`, `hooks/block-bash-large-read.sh`, `block-bash-large-read-block.json` | `hooks/bloquear-leitura-grande.sh`, `bloco-bloquear-leitura-grande.json`, `hooks/bloquear-cat-grande.sh`, `bloco-bloquear-cat-grande.json` |
+| 020 | skill | `use-suitecloud-plugin` | `usar-plugin-suitecloud` |
+| 021 | skill | `convert-suitescript-21` | `converter-suitescript-21` |
+| 022 | hook | `hooks/block-nlapi-in-21.sh`, `block-nlapi-in-21-block.json` | `hooks/bloquear-nlapi-em-21.sh`, `bloco-bloquear-nlapi-em-21.json` |
+| 022 | rule | `rules/suitescript-21-rules.md` | `rules/regras-suitescript-21.md` |
+| 022 | skill | `where-to-persist-instructions` | `onde-persistir-instrucoes` |
+| 022 | snippet | `snippets/claude-md-suitescript-conversion.md` | `snippets/claude-md-conversao-suitescript.md` |
+| 022 | output style | `ss21-conversion-report` | `relatorio-conversao-ss21` |
+| 023 | app guide | `guides/netsuite-connector-and-conversion-project.md` | `guias/conector-netsuite-e-projeto-de-conversao.md` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -264,6 +272,68 @@ The English names differ on purpose: both versions can be installed together in 
   ```
 - **Test in Claude Code:** install the skill, subagents and hooks in a test project, ask for a read of a file over 350 lines and check the offload to `cheap-reader` (the whole file should not enter the main conversation). Then ask for boilerplate tests from a reference and review the generated file. Look at `/usage` and `/context`. Not yet tested in a session; the source is `parcial`.
 
+## Source 020 — official NetSuite SuiteCloud plugin (Oracle)
+
+- **What it does:** the `use-suitecloud-plugin` skill is a guide to the 8 skills of Oracle's `netsuite-suitecloud` plugin (it does not copy them): how to install, when to use each one, and the `analyze` → `convert` (`--dry-run`, `--annotated`) → `validate` → sandbox test order of `netsuite-suitescript-upgrade`. Target always SuiteScript 2.1.
+- **Install the guide (user):**
+  ```bash
+  mkdir -p ~/.claude/skills && cp -R "$REPO/en-us/claude/skills/use-suitecloud-plugin" ~/.claude/skills/
+  ```
+- **Install Oracle's plugin (in Claude Code):** `/plugin install netsuite-suitecloud@claude-plugins-official` and pick the scope (Project, if only the NetSuite repos need it).
+- **Invoke:** `/use-suitecloud-plugin`; Oracle's skills show up as `/netsuite-suitecloud:<skill>` (Oracle's examples use `/<skill>`).
+- **Test:** type `/` and check the namespaced name; on a test 1.0 script, run `analyze`, then `convert --dry-run` and `validate`, and compare with the source 021 checklist. Conflict to watch: Oracle's `settings` example names `netsuite-sdf-leading-practices` and `netsuite-suitescript-reference`, but the real skills are `netsuite-sdf-safe-guide` and `netsuite-suitescript-records-reference`. Not tested yet; the source is `parcial`.
+
+## Source 021 — official SuiteScript 1.0 → 2.1 process (Oracle)
+
+- **What it does:** the `convert-suitescript-21` skill is the Oracle Help Center checklist: structure (JSDoc, `define`, return), calls via the official map (not 1:1; 2.1 cannot call 1.0), unmapped APIs, script record, validation and sandbox. It works with or without the source 020 plugin, and serves as knowledge in an app project (source 023).
+- **Install (user):**
+  ```bash
+  mkdir -p ~/.claude/skills && cp -R "$REPO/en-us/claude/skills/convert-suitescript-21" ~/.claude/skills/
+  ```
+- **Invoke:** `/convert-suitescript-21 <file>`, or Claude loads it on its own when you ask to convert a SuiteScript.
+- **Test:** convert a small 1.0 script and check whether Claude follows the order, cites the map for each `nlapi*`, lists unmapped APIs and ends with what to test in a sandbox. Conflict to watch: for a 2.0/2.x server script, the skill should ask for a sandbox test of the 2.1 preferences **before** changing the annotation. Not tested yet; the source is `parcial`.
+
+## Source 022 — instruction × hook for SuiteScript 2.1 (official steering)
+
+- **What it does:** per the official docs, CLAUDE.md, rules, skills and styles are instructions; only a hook guarantees. The `block-nlapi-in-21` hook blocks writing a `.js`/`.ts` file that declares `@NApiVersion 2.1` and still has `nlapi*`/`nlobj*`. The `suitescript-21-rules` rule only loads for files under `FileCabinet/SuiteScripts/`. The `where-to-persist-instructions` skill decides where to keep each instruction. The `claude-md-suitescript-conversion` snippet goes into CLAUDE.md. The `ss21-conversion-report` style ends every conversion with a fixed report.
+- **Install the skill and the style (user):**
+  ```bash
+  mkdir -p ~/.claude/skills ~/.claude/output-styles
+  cp -R "$REPO/en-us/claude/skills/where-to-persist-instructions" ~/.claude/skills/
+  cp "$REPO/en-us/claude/output-styles/ss21-conversion-report.md" ~/.claude/output-styles/
+  ```
+- **Install hook, rule and snippet (project, the hook requires `jq`):** copy the script, `chmod +x`, merge `block-nlapi-in-21-block.json` into `.claude/settings.json` (do not replace it; the block carries `onFailure: "block"`), copy the rule (adjust the `paths` to your layout) and paste the snippet from [`claude/snippets/claude-md-suitescript-conversion.md`](claude/snippets/claude-md-suitescript-conversion.md) into `CLAUDE.md`.
+  ```bash
+  mkdir -p .claude/hooks .claude/rules
+  cp "$REPO/en-us/claude/hooks/block-nlapi-in-21.sh" .claude/hooks/ && chmod +x .claude/hooks/block-nlapi-in-21.sh
+  cp "$REPO/en-us/claude/rules/suitescript-21-rules.md" .claude/rules/
+  ```
+- **Invoke:** the hook fires on its own (check with `/hooks`); the rule loads when Claude touches a matching file (check with `/memory`); `/where-to-persist-instructions`; the style in `/config` or `"outputStyle": "ss21-conversion-report"`.
+- **Test the hook (without Claude Code):**
+  ```bash
+  H="$REPO/en-us/claude/hooks/block-nlapi-in-21.sh"
+  jq -n --arg c $'/**\n * @NApiVersion 2.1\n */\ndefine([], () => { nlapiGetFieldValue("entity"); return {}; });' \
+    '{tool_name:"Write",tool_input:{file_path:"/tmp/a.js",content:$c}}' | "$H"; echo $?
+  # expected: a Blocked: ... message and code 2
+  jq -n --arg c $'/**\n * @NApiVersion 2.1\n */\ndefine(["N/record"], (record) => ({}));' \
+    '{tool_name:"Write",tool_input:{file_path:"/tmp/b.js",content:$c}}' | "$H"; echo $?
+  # expected: 0 (clean 2.1)
+  jq -n --arg c $'/**\n * @NApiVersion 1.0\n */\nfunction f(){ nlapiLoadRecord("customer", 1); }' \
+    '{tool_name:"Write",tool_input:{file_path:"/tmp/c.js",content:$c}}' | "$H"; echo $?
+  # expected: 0 (1.0 file without a 2.1 annotation)
+  ```
+- **Test in Claude Code:** in a test project with the hook, rule and snippet, ask to convert a 1.0 script and see whether the hook blocks when the annotation becomes 2.1 with `nlapi*` left, whether `/memory` shows the rule when opening a file under `FileCabinet/SuiteScripts/`, and whether the style ends with the report. Known limits: a comment with `nlapi…` in a 2.1 file also blocks; `2.0`/`2.x` with `nlapi` passes. Not tested in a session yet; the source is `parcial`.
+
+## Source 023 — official NetSuite MCP connector and a conversion project (Claude app and Claude Code)
+
+- **What it does:** the guide [`claude-app/guides/netsuite-connector-and-conversion-project.md`](claude-app/guides/netsuite-connector-and-conversion-project.md) explains the prerequisites (a dedicated **non-Administrator** role, preferably in a sandbox), how to connect in the app and in Claude Code, and an app Project only for conversion with isolated memory (source 014). **The connector's tools can create, update and transform records**; use it only to look up metadata and check every write before approving.
+- **Install (configuracoes / app-claude):** follow the guide in the app (Add connectors, or Settings › Connectors › Add custom connector). In Claude Code:
+  ```bash
+  claude mcp add --transport http netsuite https://<accountid>.suitetalk.api.netsuite.com/services/mcp/v1/all
+  ```
+  and run `/mcp` for OAuth.
+- **Test:** in the sandbox, with the dedicated role, connect and ask for a read-only SuiteQL query; note which URL worked (the FAQ says `/all`; the connect page shows `…/suiteapp/com.netsuite.mcpstandardtools`) and whether the integration record had to be enabled by hand. Do not ask for writes. Not tested yet (no NetSuite account in this session); the source is `parcial`.
+
 ## The repository's own tools
 
 They do not come from an external source; they serve the pipeline. `process-source` (skill, user) and `source-extractor` (subagent, user) process a new link following the [guide](SITE-ANALYSIS-GUIDE.md): install with `cp -R "$REPO/en-us/claude/skills/process-source" ~/.claude/skills/` and `cp "$REPO/en-us/claude/agents/source-extractor.md" ~/.claude/agents/`, and invoke with `/process-source <url>` in this repository's checkout. The `concise-en-us` style (user) goes into `~/.claude/output-styles/` and is turned on with `/output-style` or `"outputStyle": "concise-en-us"` in settings.
@@ -272,7 +342,7 @@ They do not come from an external source; they serve the pipeline. `process-sour
 
 Goal: see, in your own use, whether the English version uses less context or is followed better than the Portuguese one. There is no official number on this; you have to measure.
 
-**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
+**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `use-suitecloud-plugin`/`usar-plugin-suitecloud`, `convert-suitescript-21`/`converter-suitescript-21`, `where-to-persist-instructions`/`onde-persistir-instrucoes`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # only the pt-BR artifacts installed here

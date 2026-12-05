@@ -31,6 +31,10 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/018-typingmind-cline-delegate.md`](../fontes/018-typingmind-cline-delegate.md) | [`sources/018-typingmind-cline-delegate.md`](sources/018-typingmind-cline-delegate.md) |
 | [`claude/opcional/cline-delegate/README.md`](../claude/opcional/cline-delegate/README.md) | [`claude/opcional/cline-delegate/README.md`](claude/opcional/cline-delegate/README.md) (the original files are not duplicated) |
 | [`fontes/019-spotify-shunt.md`](../fontes/019-spotify-shunt.md) | [`sources/019-spotify-shunt.md`](sources/019-spotify-shunt.md) |
+| [`fontes/020-oracle-plugin-suitecloud.md`](../fontes/020-oracle-plugin-suitecloud.md) | [`sources/020-oracle-suitecloud-plugin.md`](sources/020-oracle-suitecloud-plugin.md) |
+| [`fontes/021-oracle-processo-ss1-para-ss21.md`](../fontes/021-oracle-processo-ss1-para-ss21.md) | [`sources/021-oracle-ss1-to-ss21-process.md`](sources/021-oracle-ss1-to-ss21-process.md) |
+| [`fontes/022-anthropic-steering-instrucoes.md`](../fontes/022-anthropic-steering-instrucoes.md) | [`sources/022-anthropic-instruction-steering.md`](sources/022-anthropic-instruction-steering.md) |
+| [`fontes/023-oracle-conector-mcp-netsuite.md`](../fontes/023-oracle-conector-mcp-netsuite.md) | [`sources/023-oracle-netsuite-mcp-connector.md`](sources/023-oracle-netsuite-mcp-connector.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

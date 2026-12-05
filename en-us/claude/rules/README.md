@@ -19,4 +19,6 @@ paths:
 
 Docs: [How Claude remembers your project](https://code.claude.com/docs/en/memory) (`.claude/rules/` section).
 
-There are no rules from external sources yet.
+Rules from external sources:
+
+- [`suitescript-21-rules.md`](suitescript-21-rules.md) (`regras-suitescript-21.md`) — SuiteScript 2.1 conventions for the `.js`/`.ts` files under `FileCabinet/SuiteScripts/` (adjust the globs); content from source 021 (destination: `project`; source 022).

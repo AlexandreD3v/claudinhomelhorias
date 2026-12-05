@@ -19,4 +19,6 @@ paths:
 
 Template: [`templates/regra.md`](../../templates/regra.md). Documentação: [How Claude remembers your project](https://code.claude.com/docs/en/memory) (seção de `.claude/rules/`).
 
-Ainda não há regras provenientes de fontes externas.
+Regras vindas de fontes externas:
+
+- [`regras-suitescript-21.md`](regras-suitescript-21.md) — convenções SuiteScript 2.1 para os `.js`/`.ts` de `FileCabinet/SuiteScripts/` (ajuste os globs); conteúdo da fonte 021 (destino: `projeto`; fonte 022).

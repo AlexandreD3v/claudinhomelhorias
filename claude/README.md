@@ -5,14 +5,14 @@ Espelho do layout `.claude/` do Claude Code, mais um `CLAUDE.md` starter para co
 | Subpasta | Equivale a | O que há hoje |
 | --- | --- | --- |
 | [`CLAUDE.md`](CLAUDE.md) | `./CLAUDE.md`, `./.claude/CLAUDE.md` ou `~/.claude/CLAUDE.md` | Starter curto baseado nas práticas oficiais |
-| [`snippets/`](snippets/) | Trechos para fundir num `CLAUDE.md` existente | `compartilhar-agents-md` |
-| [`skills/`](skills/) | `.claude/skills/` ou `~/.claude/skills/` | `processar-fonte`, `usar-opusplan`, `usar-code-mode`, `enxugar-contexto`, `registrar-handoff`, `delegar-e-revisar`, `desviar-io-pesado` |
+| [`snippets/`](snippets/) | Trechos para fundir num `CLAUDE.md` existente | `compartilhar-agents-md`, `claude-md-conversao-suitescript` (022) |
+| [`skills/`](skills/) | `.claude/skills/` ou `~/.claude/skills/` | `processar-fonte`, `usar-opusplan`, `usar-code-mode`, `enxugar-contexto`, `registrar-handoff`, `delegar-e-revisar`, `desviar-io-pesado`, `usar-plugin-suitecloud`, `converter-suitescript-21`, `onde-persistir-instrucoes` |
 | [`commands/`](commands/) | `.claude/commands/` (formato legado) | Só o README com exemplo; prefira skills |
 | [`agents/`](agents/) | `.claude/agents/` ou `~/.claude/agents/` | Subagentes `extrator-fonte`, `leitor-barato`, `gerador-boilerplate` |
-| [`hooks/`](hooks/) | Scripts referenciados por `hooks` no settings | Exemplo mínimo, `proteger-arquivos` (011), `bloquear-leitura-grande` e `bloquear-cat-grande` (019) |
+| [`hooks/`](hooks/) | Scripts referenciados por `hooks` no settings | Exemplo mínimo, `proteger-arquivos` (011), `bloquear-leitura-grande` e `bloquear-cat-grande` (019), `bloquear-nlapi-em-21` (022) |
 | [`settings/`](settings/) | `.claude/settings.json` ou `~/.claude/settings.json` | Exemplo para mesclar, não para copiar por cima |
-| [`rules/`](rules/) | `.claude/rules/` | README com o formato |
-| [`output-styles/`](output-styles/) | `.claude/output-styles/` | Estilo `conciso-ptbr` |
+| [`rules/`](rules/) | `.claude/rules/` | README com o formato; `regras-suitescript-21` (022) |
+| [`output-styles/`](output-styles/) | `.claude/output-styles/` | Estilos `conciso-ptbr` e `relatorio-conversao-ss21` (022) |
 | [`opcional/`](opcional/) | Nada: o Claude Code não lê esta pasta. Copie à mão, quando quiser, para `.claude/skills/` ou `~/.claude/skills/` | Cópia sem alterações da skill `cline-delegate` de terceiro (MIT), só para quem usa o Cline CLI |
 
 Ao instalar settings ou hooks, **mescle** com o arquivo existente. Não substitua `settings.json` de um projeto no escuro.
