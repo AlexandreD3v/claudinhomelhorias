@@ -54,3 +54,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`tune-autocompact`](tune-autocompact/SKILL.md) (`ajustar-autocompact`) — guide to the auto-compact window (`/autocompact`, `autoCompactWindow`) (destination: user; source 062).
 - [`understand-mcp-tool-search`](understand-mcp-tool-search/SKILL.md) (`entender-tool-search-mcp`) — explains MCP tool search and its effect on context (partial read) (destination: user; source 064).
 - [`use-typescript-lsp`](use-typescript-lsp/SKILL.md) (`usar-typescript-lsp`) — guide to the official `typescript-lsp` plugin (diagnostics and navigation in TS/JS) (destination: user; source 065).
+- [`measure-improvement`](measure-improvement/SKILL.md) (`medir-melhoria`) — measure whether an improvement works: metric per group, quick signal, kit A/B and record (source 066/M10).

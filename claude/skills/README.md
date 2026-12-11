@@ -54,3 +54,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`ajustar-autocompact`](ajustar-autocompact/SKILL.md) — guia da janela de auto-compactação (`/autocompact`, `autoCompactWindow`) (destino: usuario; fonte 062).
 - [`entender-tool-search-mcp`](entender-tool-search-mcp/SKILL.md) — explica o tool search do MCP e o efeito no contexto (leitura parcial) (destino: usuario; fonte 064).
 - [`usar-typescript-lsp`](usar-typescript-lsp/SKILL.md) — guia do plugin oficial `typescript-lsp` (diagnósticos e navegação em TS/JS) (destino: usuario; fonte 065).
+- [`medir-melhoria`](medir-melhoria/SKILL.md) — medir se uma melhoria funciona: métrica por grupo, sinal rápido, A/B do kit e registro (fonte 066/M10).
