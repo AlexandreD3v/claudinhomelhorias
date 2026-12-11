@@ -79,6 +79,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 045 | skill | `modelos-suitescript-21` | `suitescript-21-templates` |
 | 046 | skill | `usar-goal` | `use-goal` |
 | 047 | skill | `diagnosticar-config` | `debug-config` |
+| 048 | status line | `statusline/linha-status.sh` | `statusline/status-line.sh` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -655,6 +656,23 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
 - **Invocar:** `/diagnosticar-config` ou "por que você ignorou X?".
 - **Testar:** coloque uma regra com `paths` errado e veja se o roteiro aponta que ela não aparece em `/context`. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 048 — status line com contexto e custo
+
+- **O que faz:** o script `linha-status` mostra `[modelo] ctx N% | US$ custo | branch` na status line. Custo estimado.
+- **Instalar (usuario, requer `jq`):**
+  ```bash
+  cp "$REPO/claude/statusline/linha-status.sh" ~/.claude/ && chmod +x ~/.claude/linha-status.sh
+  ```
+  Mescle o bloco de [`claude/statusline/README.md`](claude/statusline/README.md) no `~/.claude/settings.json`.
+- **Invocar:** aparece sozinha embaixo do prompt.
+- **Testar:** sem Claude Code:
+  ```bash
+  H="$REPO/claude/statusline/linha-status.sh"
+  echo '{"model":{"display_name":"Opus"},"context_window":{"used_percentage":42.7},"cost":{"total_cost_usd":1.234},"workspace":{"current_dir":"'"$REPO"'"}}' | "$H"
+  echo "{}" | "$H"
+  ```
+  Esperado: `[Opus] ctx 42% | US$ 1.23 | <branch>` e `[?] ctx 0% | US$ 0.00` (mais o branch, se o diretório atual for um repositório git). Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

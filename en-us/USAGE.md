@@ -79,6 +79,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 045 | skill | `suitescript-21-templates` | `modelos-suitescript-21` |
 | 046 | skill | `use-goal` | `usar-goal` |
 | 047 | skill | `debug-config` | `diagnosticar-config` |
+| 048 | status line | `statusline/status-line.sh` | `statusline/linha-status.sh` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -655,6 +656,23 @@ The English names differ on purpose: both versions can be installed together in 
   ```
 - **Invoke:** `/debug-config` or "why did you ignore X?".
 - **Test:** add a rule with wrong `paths` and see if the checklist points out it is missing from `/context`. Not yet tested in a session; the source is `parcial`.
+
+## Source 048 — status line with context and cost
+
+- **What it does:** the `status-line` script shows `[model] ctx N% | $cost | branch` in the status line. Estimated cost.
+- **Install (user, requires `jq`):**
+  ```bash
+  cp "$REPO/en-us/claude/statusline/status-line.sh" ~/.claude/ && chmod +x ~/.claude/status-line.sh
+  ```
+  Merge the block from [`claude/statusline/README.md`](claude/statusline/README.md) into `~/.claude/settings.json`.
+- **Invoke:** it shows up on its own below the prompt.
+- **Test:** without Claude Code:
+  ```bash
+  H="$REPO/en-us/claude/statusline/status-line.sh"
+  echo '{"model":{"display_name":"Opus"},"context_window":{"used_percentage":42.7},"cost":{"total_cost_usd":1.234},"workspace":{"current_dir":"'"$REPO"'"}}' | "$H"
+  echo "{}" | "$H"
+  ```
+  Expected: `[Opus] ctx 42% | $1.23 | <branch>` and `[?] ctx 0% | $0.00` (plus the branch, if the current directory is a git repository). Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 

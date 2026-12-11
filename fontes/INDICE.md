@@ -100,6 +100,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 047 | 2026-12-11 17:59 | https://code.claude.com/docs/en/debug-your-config | Diagnosticar configuração que não pegou: /context, /memory, /hooks, /mcp, /doctor | claude-code | Skill: roteiro carregou? (`/context`, `/memory`, `/hooks`, `/mcp`, `/status`, `/doctor`) → está bem escrita? (vaga, conflito, arquivo longo). | `claude/skills/diagnosticar-config/SKILL.md` (usuario) | parcial |
 
+| 048 | 2026-12-11 17:59 | https://code.claude.com/docs/en/statusline | Status line com % de contexto e custo estimado | claude-code | Script `statusLine` (jq): modelo, `used_percentage`, `total_cost_usd` (estimado a preço de tabela) e branch. Testado com JSON simulado. | `claude/statusline/linha-status.sh` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **048**.
+Próximo número livre: **049**.

@@ -100,6 +100,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [047](047-anthropic-debug-config.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/debug-your-config | Debug configuration that didn't take effect: /context, /memory, /hooks, /mcp, /doctor | claude-code | Skill: did it load? (`/context`, `/memory`, `/hooks`, `/mcp`, `/status`, `/doctor`) → is it well written? (vague, conflict, long file). | `en-us/claude/skills/debug-config/SKILL.md` (user) | parcial |
 
+| [048](048-anthropic-statusline.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/statusline | Status line with context % and estimated cost | claude-code | `statusLine` script (jq): model, `used_percentage`, `total_cost_usd` (estimate at list price) and branch. Tested with simulated JSON. | `en-us/claude/statusline/status-line.sh` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **048** (same numbering in both languages).
+Next free number: **049** (same numbering in both languages).

@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 11 de dezembro de 2026, 18:30 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 18:31 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -221,6 +221,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **045** — skill `modelos-suitescript-21` (esqueletos próprios; tags e entry points pelas páginas oficiais).
 - **046** — skill-guia `usar-goal` (avaliador só lê a conversa; cláusula de parada).
 - **047** — skill `diagnosticar-config` (roteiro oficial: carregou? → bem escrita?).
+- **048** — script `linha-status` (statusLine; custo estimado). Testado com JSON simulado, inclusive JSON vazio.
 
 ## Como retomar uma sessão
 

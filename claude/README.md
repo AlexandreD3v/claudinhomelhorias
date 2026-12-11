@@ -13,6 +13,7 @@ Espelho do layout `.claude/` do Claude Code, mais um `CLAUDE.md` starter para co
 | [`settings/`](settings/) | `.claude/settings.json` ou `~/.claude/settings.json` | Exemplo para mesclar, não para copiar por cima; `negar-escrita-mcp-netsuite` (025, inativo) |
 | [`rules/`](rules/) | `.claude/rules/` | README com o formato; `regras-suitescript-21` (022), `governanca-suitescript` (026), `consultas-suitescript` (040) |
 | [`output-styles/`](output-styles/) | `.claude/output-styles/` | Estilos `conciso-ptbr` e `relatorio-conversao-ss21` (022) |
+| [`statusline/`](statusline/) | Script referenciado por `statusLine` no `~/.claude/settings.json` | `linha-status` (048) |
 | [`opcional/`](opcional/) | Nada: o Claude Code não lê esta pasta. Copie à mão, quando quiser, para `.claude/skills/` ou `~/.claude/skills/` | Cópia sem alterações da skill `cline-delegate` de terceiro (MIT), só para quem usa o Cline CLI |
 
 Ao instalar settings ou hooks, **mescle** com o arquivo existente. Não substitua `settings.json` de um projeto no escuro.
