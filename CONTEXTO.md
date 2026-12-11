@@ -230,6 +230,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **054** — skill-guia `reduzir-prompts-permissao` (revisar allowlist; manter deny).
 - **055** — skill-guia `escolher-modo-permissao` (modos; Auto mode; classificador conta como uso).
 - **056** — skill-guia `agendar-tarefas` (`/loop` expira em 30 dias; nuvem em research preview).
+- **057** — skill-guia `usar-workflows-dinamicos` (verificadores; custo alto; Pro liga em `/config`).
 
 ## Como retomar uma sessão
 

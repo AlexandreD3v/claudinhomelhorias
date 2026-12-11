@@ -231,6 +231,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **054** — `reduce-permission-prompts` guide skill (review the allowlist; keep deny).
 - **055** — `choose-permission-mode` guide skill (modes; Auto mode; classifier counts as usage).
 - **056** — `schedule-tasks` guide skill (`/loop` expires in 30 days; cloud in research preview).
+- **057** — `use-dynamic-workflows` guide skill (verifiers; high cost; Pro enables in `/config`).
 
 ## How to resume a session
 

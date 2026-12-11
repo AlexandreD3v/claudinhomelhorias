@@ -118,6 +118,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 056 | 2026-12-11 17:59 | https://code.claude.com/docs/en/scheduled-tasks | /loop e tarefas agendadas: sessão, desktop e nuvem | claude-code | Skill-guia: `/loop` (sessão; expira em 30 dias; cancelar pedindo ao Claude), Desktop (arquivos locais), nuvem (horário/API/GitHub; research preview). | `claude/skills/agendar-tarefas/SKILL.md` (usuario) | parcial |
 
+| 057 | 2026-12-11 17:59 | https://code.claude.com/docs/en/workflows | Dynamic workflows: muitos subagentes guiados por um script reexecutável | claude-code | Skill-guia: script que orquestra agentes com verificadores; `/workflows` para acompanhar; salvar como comando; planos pagos (Pro liga em `/config`); custo alto. | `claude/skills/usar-workflows-dinamicos/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **057**.
+Próximo número livre: **058**.

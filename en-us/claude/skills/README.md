@@ -46,3 +46,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`reduce-permission-prompts`](reduce-permission-prompts/SKILL.md) (`reduzir-prompts-permissao`) — guide to `/fewer-permission-prompts` and `/update-config`, with item-by-item review (destination: user; source 054).
 - [`choose-permission-mode`](choose-permission-mode/SKILL.md) (`escolher-modo-permissao`) — guide to permission modes and Auto mode (`autoMode.environment`, classifier cost) (destination: user; source 055).
 - [`schedule-tasks`](schedule-tasks/SKILL.md) (`agendar-tarefas`) — guide to `/loop`, Desktop tasks and cloud scheduled tasks (destination: user; source 056).
+- [`use-dynamic-workflows`](use-dynamic-workflows/SKILL.md) (`usar-workflows-dinamicos`) — guide to dynamic workflows (`/workflows`, verifiers, cost) (destination: user; source 057).
