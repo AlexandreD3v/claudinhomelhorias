@@ -116,6 +116,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 055 | 2026-12-11 17:59 | https://code.claude.com/docs/en/permission-modes | Escolher o modo de permissão e configurar o Auto mode | claude-code | Skill-guia: tabela de modos, `defaultMode`, deny vale em todos; Auto mode com `autoMode.environment` e `/auto-mode-setup`; classificador conta como uso. | `claude/skills/escolher-modo-permissao/SKILL.md` (usuario) | parcial |
 
+| 056 | 2026-12-11 17:59 | https://code.claude.com/docs/en/scheduled-tasks | /loop e tarefas agendadas: sessão, desktop e nuvem | claude-code | Skill-guia: `/loop` (sessão; expira em 30 dias; cancelar pedindo ao Claude), Desktop (arquivos locais), nuvem (horário/API/GitHub; research preview). | `claude/skills/agendar-tarefas/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **056**.
+Próximo número livre: **057**.

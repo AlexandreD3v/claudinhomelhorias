@@ -45,3 +45,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`revisar-com-code-review`](revisar-com-code-review/SKILL.md) — guia do `/code-review` local, do `REVIEW.md` (modelo incluído) e do `/eval-builder` (destino: usuario; fonte 053).
 - [`reduzir-prompts-permissao`](reduzir-prompts-permissao/SKILL.md) — guia de `/fewer-permission-prompts` e `/update-config`, com revisão item a item (destino: usuario; fonte 054).
 - [`escolher-modo-permissao`](escolher-modo-permissao/SKILL.md) — guia dos modos de permissão e do Auto mode (`autoMode.environment`, custo do classificador) (destino: usuario; fonte 055).
+- [`agendar-tarefas`](agendar-tarefas/SKILL.md) — guia de `/loop`, tarefas do Desktop e tarefas agendadas na nuvem (destino: usuario; fonte 056).
