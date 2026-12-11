@@ -198,6 +198,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 
 - Alexandre escolheu os 42 candidatos da pesquisa de 11/12 (A1–A22 pacote SuiteScript → 024–045; B1–B20 Claude Code geral → 046–065) e pediu **um commit por fonte**, exceção explícita à premissa de lote. Todas `parcial`.
 - **024** — hook `bloquear-deploy-suitecloud` (deploy só com `--dryrun`; upload e setup bloqueados; deny para upload/setup). Testado com JSON simulado: 6/6.
+- **025** — fragmento `negar-escrita-mcp-netsuite` **inativo** (servidor de mentira); nomes `ns_*` de fonte comunitária, confirmar com `/mcp`.
 
 ## Como retomar uma sessão
 

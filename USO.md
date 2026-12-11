@@ -55,6 +55,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 022 | estilo de saída | `relatorio-conversao-ss21` | `ss21-conversion-report` |
 | 023 | guia do app | `guias/conector-netsuite-e-projeto-de-conversao.md` | `guides/netsuite-connector-and-conversion-project.md` |
 | 024 | hook | `hooks/bloquear-deploy-suitecloud.sh`, `bloco-bloquear-deploy-suitecloud.json` | `hooks/block-suitecloud-deploy.sh`, `block-suitecloud-deploy-block.json` |
+| 025 | settings | `settings/negar-escrita-mcp-netsuite.exemplo.json` | `settings/deny-netsuite-mcp-writes.example.json` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -354,6 +355,13 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   echo '{"tool_input":{"command":"suitecloud project:validate --json"}}' | "$H"; echo $?   # 0
   ```
   Limite: casa só o texto do comando. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 025 — negar escrita do conector MCP NetSuite (inativo até confirmar)
+
+- **O que faz:** fragmento `permissions.deny` para as ferramentas MCP que criam e alteram registros. **Sai inativo:** o servidor `TROQUE-PELO-NOME-DO-SERVIDOR` não existe, e os nomes `ns_*` vêm de guia comunitário.
+- **Instalar (projeto):** rode `/mcp`, abra o servidor NetSuite e anote o nome do servidor e das ferramentas de escrita. Troque no fragmento e mescle o `deny` em `.claude/settings.json`. **Confirmar com /mcp antes de ativar.**
+- **Invocar:** não há invocação; o deny vale em todo modo de permissão.
+- **Testar:** depois de ativar, peça ao Claude para criar um registro de teste no sandbox: a ferramenta deve sumir ou ser negada; uma consulta de metadados deve continuar funcionando. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

@@ -54,6 +54,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [024](024-block-suitecloud-deploy.md) | 2026-12-11 17:59 | https://seamset.com/guides/ai-suitescript-development | Block SuiteCloud deploy/upload/setup (Bash hook + deny) | claude-code | A `PreToolUse` Bash hook blocks `project:deploy` (allows `--dryrun`), `file:upload` and `account:setup`; deny for upload/setup. Tested with simulated JSON; text matching only. | `en-us/claude/hooks/block-suitecloud-deploy.sh` (project) | parcial |
 
+| [025](025-deny-netsuite-mcp-writes.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/permissions | Deny NetSuite MCP write tools (inactive) | claude-code | `permissions.deny` fragment with `mcp__<server>__ns_createRecord`/`ns_updateRecord`; names from a community source, fake server: confirm with `/mcp` before enabling. | `en-us/claude/settings/deny-netsuite-mcp-writes.example.json` (project) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **025** (same numbering in both languages).
+Next free number: **026** (same numbering in both languages).

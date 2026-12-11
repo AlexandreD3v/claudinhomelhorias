@@ -33,3 +33,7 @@ Docs: [Explore the .claude directory](https://code.claude.com/docs/en/claude-dir
 ## Fragment `strict-sandbox.example.json`
 
 **Install destination:** `user` (merge into `~/.claude/settings.json`; or use `/sandbox`, which saves to the project's `.claude/settings.local.json`). Turns on the sandbox and turns off the retry outside it (`allowUnsandboxedCommands: false`, strict mode). macOS, Linux and WSL2; Linux/WSL2 need `bubblewrap` and `socat`. To exit instead of running unsandboxed when it cannot start, add `failIfUnavailable: true` (source 012).
+
+## Fragment `deny-netsuite-mcp-writes.example.json`
+
+**Install destination:** `project` (merge into `.claude/settings.json`). **Inactive on purpose:** the server `REPLACE-WITH-SERVER-NAME` matches nothing, and the names `ns_createRecord`/`ns_updateRecord` come from a community guide (source 025). **Confirm with `/mcp` before enabling:** replace the server with the name you used in `claude mcp add` and the names with the write tools `/mcp` shows. To cut the whole server, the official form is `mcp__<server>__*` (it also removes queries).

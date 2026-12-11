@@ -10,7 +10,7 @@ Espelho do layout `.claude/` do Claude Code, mais um `CLAUDE.md` starter para co
 | [`commands/`](commands/) | `.claude/commands/` (formato legado) | Só o README com exemplo; prefira skills |
 | [`agents/`](agents/) | `.claude/agents/` ou `~/.claude/agents/` | Subagentes `extrator-fonte`, `leitor-barato`, `gerador-boilerplate` |
 | [`hooks/`](hooks/) | Scripts referenciados por `hooks` no settings | Exemplo mínimo, `proteger-arquivos` (011), `bloquear-leitura-grande` e `bloquear-cat-grande` (019), `bloquear-nlapi-em-21` (022), `bloquear-deploy-suitecloud` (024) |
-| [`settings/`](settings/) | `.claude/settings.json` ou `~/.claude/settings.json` | Exemplo para mesclar, não para copiar por cima |
+| [`settings/`](settings/) | `.claude/settings.json` ou `~/.claude/settings.json` | Exemplo para mesclar, não para copiar por cima; `negar-escrita-mcp-netsuite` (025, inativo) |
 | [`rules/`](rules/) | `.claude/rules/` | README com o formato; `regras-suitescript-21` (022) |
 | [`output-styles/`](output-styles/) | `.claude/output-styles/` | Estilos `conciso-ptbr` e `relatorio-conversao-ss21` (022) |
 | [`opcional/`](opcional/) | Nada: o Claude Code não lê esta pasta. Copie à mão, quando quiser, para `.claude/skills/` ou `~/.claude/skills/` | Cópia sem alterações da skill `cline-delegate` de terceiro (MIT), só para quem usa o Cline CLI |

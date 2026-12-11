@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__TROQUE-PELO-NOME-DO-SERVIDOR__ns_createRecord",
+      "mcp__TROQUE-PELO-NOME-DO-SERVIDOR__ns_updateRecord"
+    ]
+  }
+}

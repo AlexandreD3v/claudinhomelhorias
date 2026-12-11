@@ -54,6 +54,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 024 | 2026-12-11 17:59 | https://seamset.com/guides/ai-suitescript-development | Bloquear deploy/upload/setup do SuiteCloud (hook Bash + deny) | claude-code | Hook `PreToolUse` em Bash bloqueia `project:deploy` (libera `--dryrun`), `file:upload` e `account:setup`; deny para upload/setup. Testado com JSON simulado; casa só texto. | `claude/hooks/bloquear-deploy-suitecloud.sh` (projeto) | parcial |
 
+| 025 | 2026-12-11 17:59 | https://code.claude.com/docs/en/permissions | Deny das ferramentas de escrita do MCP NetSuite (inativo) | claude-code | Fragmento `permissions.deny` com `mcp__<servidor>__ns_createRecord`/`ns_updateRecord`; nomes de fonte comunitária, servidor de mentira: confirmar com `/mcp` antes de ativar. | `claude/settings/negar-escrita-mcp-netsuite.exemplo.json` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **025**.
+Próximo número livre: **026**.

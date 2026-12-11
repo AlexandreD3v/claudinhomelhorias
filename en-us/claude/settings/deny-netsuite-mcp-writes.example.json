@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__REPLACE-WITH-SERVER-NAME__ns_createRecord",
+      "mcp__REPLACE-WITH-SERVER-NAME__ns_updateRecord"
+    ]
+  }
+}

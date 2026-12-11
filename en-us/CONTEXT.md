@@ -199,6 +199,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 
 - Alexandre chose the 42 candidates from the Dec 11 research (A1–A22 SuiteScript package → 024–045; B1–B20 general Claude Code → 046–065) and asked for **one commit per source**, an explicit exception to the batch premise. All `parcial`.
 - **024** — `block-suitecloud-deploy` hook (deploy only with `--dryrun`; upload and setup blocked; deny for upload/setup). Tested with simulated JSON: 6/6.
+- **025** — **inactive** `deny-netsuite-mcp-writes` fragment (fake server); `ns_*` names from a community source, confirm with `/mcp`.
 
 ## How to resume a session
 

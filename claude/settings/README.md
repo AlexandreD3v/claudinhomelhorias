@@ -34,3 +34,7 @@ Documentação: [Explore the .claude directory](https://code.claude.com/docs/en/
 ## Fragmento `sandbox-estrito.exemplo.json`
 
 **Destino de instalação:** `usuario` (mesclar em `~/.claude/settings.json`; ou use `/sandbox`, que grava em `.claude/settings.local.json` do projeto). Liga o sandbox e desliga a repetição fora dele (`allowUnsandboxedCommands: false`, modo estrito). macOS, Linux e WSL2; no Linux/WSL2 requer `bubblewrap` e `socat`. Para sair em vez de rodar sem sandbox quando ele não puder iniciar, acrescente `failIfUnavailable: true` (fonte 012).
+
+## Fragmento `negar-escrita-mcp-netsuite.exemplo.json`
+
+**Destino de instalação:** `projeto` (mesclar em `.claude/settings.json`). **Inativo de propósito:** o servidor `TROQUE-PELO-NOME-DO-SERVIDOR` não casa com nada, e os nomes `ns_createRecord`/`ns_updateRecord` vêm de um guia comunitário (fonte 025). **Confirmar com `/mcp` antes de ativar:** troque o servidor pelo nome que você usou no `claude mcp add` e os nomes pelas ferramentas de escrita que `/mcp` mostrar. Para cortar o servidor inteiro, a forma oficial é `mcp__<servidor>__*` (tira também as consultas).

@@ -12,7 +12,7 @@ Skills, agents and the output style here have **English names** that differ from
 | [`commands/`](commands/) | `.claude/commands/` (legacy format) | README with an example only; prefer skills |
 | [`agents/`](agents/) | `.claude/agents/` or `~/.claude/agents/` | Subagents `source-extractor`, `cheap-reader`, `boilerplate-writer` |
 | [`hooks/`](hooks/) | Scripts referenced by `hooks` in settings | Minimal example, `protect-files` (011), `block-large-read` and `block-bash-large-read` (019), `block-nlapi-in-21` (022), `block-suitecloud-deploy` (024) |
-| [`settings/`](settings/) | `.claude/settings.json` or `~/.claude/settings.json` | Examples to merge, not to copy over |
+| [`settings/`](settings/) | `.claude/settings.json` or `~/.claude/settings.json` | Examples to merge, not to copy over; `deny-netsuite-mcp-writes` (025, inactive) |
 | [`rules/`](rules/) | `.claude/rules/` | README with the format; `suitescript-21-rules` (022) |
 | [`output-styles/`](output-styles/) | `.claude/output-styles/` | Styles `concise-en-us` and `ss21-conversion-report` (022) |
 | [`opcional/`](opcional/) | Nothing: Claude Code does not read this folder. Copy by hand, when you want, to `.claude/skills/` or `~/.claude/skills/` | Only a README here; the unchanged third-party `cline-delegate` skill (MIT) lives in the pt-BR [`claude/opcional/`](../../claude/opcional/cline-delegate/), for those using the Cline CLI |
