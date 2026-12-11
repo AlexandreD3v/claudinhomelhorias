@@ -100,6 +100,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | settings (M8) | `settings/local-telemetry.example.json` | `settings/telemetria-local.exemplo.json` |
 | 066 | OTel recipe (M8) | `measurement/otel/` | `medicao/otel/` |
 | 066 | hook (M5) | `hooks/log-signals.sh`, `hooks/log-signals-block.json` | `hooks/registrar-sinais.sh`, `hooks/bloco-registrar-sinais.json` |
+| 066 | status line (M6) | `statusline/status-line-measure.sh` | `statusline/linha-status-medicao.sh` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -907,6 +908,21 @@ for j in '{"hook_event_name":"SessionStart","session_id":"s1","source":"compact"
 cat "$T/.claude/measurement/events.jsonl"
 ```
   Expected: `exit=0 stdout=[]` four times and four JSON lines with `event`, `session_id` and each event's field. Tested in this session with simulated data; not yet in Claude Code.
+
+### M6 — status line with a session snapshot
+
+- **What it does:** on each update, saves the status line JSON to `~/.claude/measurement/last-<session_id>.json`; at the end the final snapshot stays (estimated cost, duration, context %, lines, cache). Then draws the 048 line.
+- **Install (user, needs `jq`):** `cp "$REPO/en-us/claude/statusline/status-line-measure.sh" "$REPO/en-us/claude/statusline/status-line.sh" ~/.claude/ && chmod +x ~/.claude/status-line*.sh` and, in `~/.claude/settings.json`, point `statusLine.command` at `~/.claude/status-line-measure.sh` (block format in [`claude/statusline/README.md`](claude/statusline/README.md)).
+- **Invoke:** automatic.
+- **Test:** without Claude Code:
+  ```bash
+H="$REPO/en-us/claude/statusline/status-line-measure.sh"; T=$(mktemp -d)
+J='{"session_id":"abc-1","model":{"display_name":"Opus"},"context_window":{"used_percentage":42.7},"cost":{"total_cost_usd":1.234}}'
+echo "$J" | MEASURE_DIR="$T" STATUS_LINE_BASE="$REPO/en-us/claude/statusline/status-line.sh" "$H"
+echo "$J" | MEASURE_DIR="$T" STATUS_LINE_BASE=/nao/existe "$H"
+jq -r .cost.total_cost_usd "$T/last-abc-1.json"
+```
+  Expected: `[Opus] ctx 42% | $1.23` (plus the branch, if any), then `ctx 42% | $1.23` (without 048) and `1.234`. Tested in this session with simulated data.
 
 ## The repository's own tools
 

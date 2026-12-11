@@ -100,6 +100,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | settings (M8) | `settings/telemetria-local.exemplo.json` | `settings/local-telemetry.example.json` |
 | 066 | receita OTel (M8) | `medicao/otel/` | `measurement/otel/` |
 | 066 | hook (M5) | `hooks/registrar-sinais.sh`, `hooks/bloco-registrar-sinais.json` | `hooks/log-signals.sh`, `hooks/log-signals-block.json` |
+| 066 | status line (M6) | `statusline/linha-status-medicao.sh` | `statusline/status-line-measure.sh` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -907,6 +908,21 @@ for j in '{"hook_event_name":"SessionStart","session_id":"s1","source":"compact"
 cat "$T/.claude/medicao/eventos.jsonl"
 ```
   Esperado: `exit=0 stdout=[]` quatro vezes e quatro linhas JSON com `evento`, `session_id` e o campo de cada evento. Testado nesta sessão com dados simulados; ainda não no Claude Code.
+
+### M6 — status line com foto da sessão
+
+- **O que faz:** a cada atualização, salva o JSON da status line em `~/.claude/medicao/ultimo-<session_id>.json`; no fim fica a foto final (custo estimado, duração, % de contexto, linhas, cache). Depois desenha a linha da 048.
+- **Instalar (usuario, requer `jq`):** `cp "$REPO/claude/statusline/linha-status-medicao.sh" "$REPO/claude/statusline/linha-status.sh" ~/.claude/ && chmod +x ~/.claude/linha-status*.sh` e, no `~/.claude/settings.json`, aponte `statusLine.command` para `~/.claude/linha-status-medicao.sh` (formato do bloco em [`claude/statusline/README.md`](claude/statusline/README.md)).
+- **Invocar:** automático.
+- **Testar:** sem Claude Code:
+  ```bash
+H="$REPO/claude/statusline/linha-status-medicao.sh"; T=$(mktemp -d)
+J='{"session_id":"abc-1","model":{"display_name":"Opus"},"context_window":{"used_percentage":42.7},"cost":{"total_cost_usd":1.234}}'
+echo "$J" | MEDICAO_DIR="$T" LINHA_STATUS_BASE="$REPO/claude/statusline/linha-status.sh" "$H"
+echo "$J" | MEDICAO_DIR="$T" LINHA_STATUS_BASE=/nao/existe "$H"
+jq -r .cost.total_cost_usd "$T/ultimo-abc-1.json"
+```
+  Esperado: `[Opus] ctx 42% | US$ 1.23` (mais o branch, se houver), depois `ctx 42% | US$ 1.23` (sem a 048) e `1.234`. Testado nesta sessão com dados simulados.
 
 ## Ferramentas do próprio repositório
 

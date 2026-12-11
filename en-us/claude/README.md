@@ -15,7 +15,7 @@ Skills, agents and the output style here have **English names** that differ from
 | [`settings/`](settings/) | `.claude/settings.json` or `~/.claude/settings.json` | Examples to merge, not to copy over; `deny-netsuite-mcp-writes` (025, inactive), `local-telemetry.example.json` (066/M8, user, inactive) |
 | [`rules/`](rules/) | `.claude/rules/` | README with the format; `suitescript-21-rules` (022), `suitescript-governance-rules` (026), `suitescript-query-rules` (040) |
 | [`output-styles/`](output-styles/) | `.claude/output-styles/` | Styles `concise-en-us` and `ss21-conversion-report` (022) |
-| [`statusline/`](statusline/) | Script referenced by `statusLine` in `~/.claude/settings.json` | `status-line` (048) |
+| [`statusline/`](statusline/) | Script referenced by `statusLine` in `~/.claude/settings.json` | `status-line` (048), `status-line-measure` (066/M6) |
 | [`opcional/`](opcional/) | Nothing: Claude Code does not read this folder. Copy by hand, when you want, to `.claude/skills/` or `~/.claude/skills/` | Only a README here; the unchanged third-party `cline-delegate` skill (MIT) lives in the pt-BR [`claude/opcional/`](../../claude/opcional/cline-delegate/), for those using the Cline CLI, [`plugin-skeleton/`](opcional/plugin-skeleton/README.md) (063: guide + example plugin/marketplace manifests, inactive) |
 
 When installing settings or hooks, **merge** them into the existing file. Do not overwrite a project's `settings.json` blindly.
