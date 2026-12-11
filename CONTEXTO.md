@@ -253,6 +253,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **M4** — relatório `relatorio.py` (mediana, vitórias por script, OTel opcional).
 - **M9** — coletor `coletar-transcritos.py` (deduplica como o ccusage; só conferência).
 - **M14** — guia `medicao/eval-builder.md` (Recall/Noise; assinatura, telemetria, cota).
+- **M12** — guia do app `medir-melhorias-no-app` (sem telemetria do app verificada; rubrica + avaliador M3).
 
 ## Como retomar uma sessão
 

@@ -72,6 +72,7 @@ Each item has a pt-BR original (names in [`USAGE.md`](../USAGE.md)).
 - **M4** — [`en-us/measurement/report.py`](../measurement/report.py) (repo; median and range per arm, wins per script, OTel compactions and blocks, suggested verdict)
 - **M9** — [`en-us/measurement/collect-transcripts.py`](../measurement/collect-transcripts.py) (repo; cross-check only; internal format)
 - **M14** — [`en-us/measurement/eval-builder.md`](../measurement/eval-builder.md) (project; `/code-review` Recall/Noise; needs a subscription and telemetry; uses quota)
+- **M12** — [`en-us/claude-app/guides/measure-improvements-in-the-app.md`](../claude-app/guides/measure-improvements-in-the-app.md) (app-claude; protocol with 3 corpus scripts, the M3 grader and a manual rubric)
 
 ## Conflicts
 

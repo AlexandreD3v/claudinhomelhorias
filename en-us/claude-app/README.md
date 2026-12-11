@@ -42,6 +42,7 @@ Unlike `claude/`, there is **no install by copying files** here: Claude Code rea
 - [`guides/use-research.md`](guides/use-research.md) — Research: requirements, connectors without per-call approval, mobile web-only (source 016, not tested). pt-BR: `claude-app/guias/usar-research.md`.
 - [`guides/netsuite-connector-and-conversion-project.md`](guides/netsuite-connector-and-conversion-project.md) — the official NetSuite MCP connector with a dedicated non-Administrator role (it can create and change records), `/all` × SuiteApp URL, and an app project only for SuiteScript 2.1 conversion (source 023, not tested). pt-BR: `claude-app/guias/conector-netsuite-e-projeto-de-conversao.md`.
 - [`guides/netsuite-customtool-tools.md`](guides/netsuite-customtool-tools.md) — your own read-only tools (`CustomTool` + `toolset`) for the NetSuite connector (source 041, not tested).
+- [`guides/measure-improvements-in-the-app.md`](guides/measure-improvements-in-the-app.md) — measuring in the app: incognito × Project, 3 corpus scripts, the M3 grader and a manual rubric (source 066/M12, not tested).
 
 ## Projects today
 

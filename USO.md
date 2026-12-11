@@ -108,6 +108,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | script (M4) | `medicao/relatorio.py` | `measurement/report.py` |
 | 066 | script (M9) | `medicao/coletar-transcritos.py` | `measurement/collect-transcripts.py` |
 | 066 | guia (M14) | `medicao/eval-builder.md` | `measurement/eval-builder.md` |
+| 066 | guia do app (M12) | `guias/medir-melhorias-no-app.md` | `guides/measure-improvements-in-the-app.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -1020,6 +1021,13 @@ python3 "$REPO/medicao/coletar-transcritos.py" --dir "$T"
 - **Instalar (projeto):** nada a copiar; o comando é embutido (beta, v2.1.346+). Exige assinatura (não API key) e telemetria ligada.
 - **Invocar:** `/eval-builder` na raiz do repositório de conversão. **Gasta cota do plano.**
 - **Testar:** só no Claude Code: rodar uma vez sem `REVIEW.md` e conferir que aparecem as linhas `Recall` e `Noise`. Não testado.
+
+### M12 — medir no app Claude
+
+- **O que faz:** protocolo para o que roda no app (Projeto 044, conector 023, CustomTool 041): três scripts do corpus, incógnito sem Projeto contra Projeto com instruções, 3 repetições, avaliador M3 nas respostas salvas e rubrica manual (turnos, correções, instruções ignoradas). Veja [`claude-app/guias/medir-melhorias-no-app.md`](claude-app/guias/medir-melhorias-no-app.md).
+- **Instalar (app-claude):** nada; é guia.
+- **Invocar:** seguir o guia no app.
+- **Testar:** fazer uma rodada (1 script × 2 condições) e conferir que o avaliador lê o arquivo salvo. Não testado.
 
 ## Ferramentas do próprio repositório
 

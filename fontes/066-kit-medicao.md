@@ -71,6 +71,7 @@ Cada item tem espelho en-US (nomes em [`USO.md`](../USO.md)).
 - **M4** — [`medicao/relatorio.py`](../medicao/relatorio.py) (repo; mediana e faixa por braço, vitórias por script, compactações e bloqueios do OTel, veredito sugerido)
 - **M9** — [`medicao/coletar-transcritos.py`](../medicao/coletar-transcritos.py) (repo; só conferência; formato interno)
 - **M14** — [`medicao/eval-builder.md`](../medicao/eval-builder.md) (projeto; Recall/Noise do `/code-review`; exige assinatura e telemetria; gasta cota)
+- **M12** — [`claude-app/guias/medir-melhorias-no-app.md`](../claude-app/guias/medir-melhorias-no-app.md) (app-claude; protocolo com 3 scripts do corpus, avaliador M3 e rubrica manual)
 
 ## Conflitos
 

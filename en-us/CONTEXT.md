@@ -254,6 +254,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **M4** — `report.py` report (median, wins per script, optional OTel).
 - **M9** — `collect-transcripts.py` collector (dedups like ccusage; cross-check only).
 - **M14** — `measurement/eval-builder.md` guide (Recall/Noise; subscription, telemetry, quota).
+- **M12** — `measure-improvements-in-the-app` app guide (no verified app telemetry; rubric + M3 grader).
 
 ## How to resume a session
 

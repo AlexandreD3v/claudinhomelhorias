@@ -108,6 +108,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | script (M4) | `measurement/report.py` | `medicao/relatorio.py` |
 | 066 | script (M9) | `measurement/collect-transcripts.py` | `medicao/coletar-transcritos.py` |
 | 066 | guide (M14) | `measurement/eval-builder.md` | `medicao/eval-builder.md` |
+| 066 | app guide (M12) | `guides/measure-improvements-in-the-app.md` | `guias/medir-melhorias-no-app.md` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -1020,6 +1021,13 @@ python3 "$REPO/en-us/measurement/collect-transcripts.py" --dir "$T"
 - **Install (project):** nothing to copy; the command is built in (beta, v2.1.346+). Needs a subscription (not an API key) and telemetry on.
 - **Invoke:** `/eval-builder` at the conversion repository root. **Uses plan quota.**
 - **Test:** only in Claude Code: run once without `REVIEW.md` and check that the `Recall` and `Noise` lines appear. Not tested.
+
+### M12 — measuring in the Claude app
+
+- **What it does:** a protocol for what runs in the app (Project 044, connector 023, CustomTool 041): three corpus scripts, incognito without a Project versus the Project with instructions, 3 repetitions, the M3 grader on the saved answers and a manual rubric (turns, corrections, ignored instructions). See [`claude-app/guides/measure-improvements-in-the-app.md`](claude-app/guides/measure-improvements-in-the-app.md).
+- **Install (app-claude):** nothing; it's a guide.
+- **Invoke:** follow the guide in the app.
+- **Test:** do one round (1 script × 2 conditions) and check that the grader reads the saved file. Not tested.
 
 ## The repository's own tools
 
