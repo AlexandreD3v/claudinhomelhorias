@@ -37,6 +37,12 @@ The status values stay in pt-BR, as in the repository index.
 
 Several links in the same request go into a **single batch commit**. A single source produces one commit. A discarded source also goes into that commit (or into a commit of its own, if it comes alone).
 
+## The `Medição` (measurement) column (since source 066)
+
+Values: `not measured` (default), `helps`, `neutral`, `worse`, `inconclusive`, `not measurable` (a guide or idea with no observable effect; give the reason in the note). The kit is in [`measurement/`](measurement/README.md) and the record follows [`templates/measurement.md`](templates/measurement.md). In the pt-BR index the values are `não medido`, `ajuda`, `neutro`, `piora`, `inconclusivo`, `não mensurável`.
+
+**`publicado` criterion from now on:** besides the push and the test in Claude Code or the Claude app, the source needs a verdict in the `Medição` column (any value except `not measured`). A `worse` verdict leads to revising the artifact or marking it `descartado`. Older sources stay `parcial` and `not measured` until someone measures them; the rule doesn't downgrade them.
+
 ## What not to do
 
 - Do not write an artifact "just to have a file" if there is no actionable insight.

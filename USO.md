@@ -111,6 +111,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | guia do app (M12) | `guias/medir-melhorias-no-app.md` | `guides/measure-improvements-in-the-app.md` |
 | 066 | skill (M10) | `medir-melhoria` | `measure-improvement` |
 | 066 | modelo (M11) | `templates/medicao.md` | `templates/measurement.md` |
+| 066 | processo (M13) | `PROCESSO.md`, coluna `Medição` do `fontes/INDICE.md` | `PROCESS.md`, `Medição` column in `sources/INDEX.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -1044,6 +1045,13 @@ python3 "$REPO/medicao/coletar-transcritos.py" --dir "$T"
 - **Instalar (repo):** já está no repositório.
 - **Invocar:** copiar o modelo para `medicao/resultados/AAAA-MM-DD-NNN-slug.md` depois de cada medição.
 - **Testar:** `grep -c "^## Medição" "$REPO/templates/fonte.md"` deve dar `1` e `ls "$REPO/medicao/resultados"` deve listar `README.md` e `RESUMO.md`. Testado nesta sessão.
+
+### M13 — coluna `Medição` e critério de publicação
+
+- **O que faz:** o índice ganhou a coluna `Medição` (todas as fontes antigas como `não medido`) e o `PROCESSO.md` passou a exigir veredito de medição, além de push e teste, para `publicado`.
+- **Instalar (repo):** já está no repositório.
+- **Invocar:** ao fechar uma fonte, preencher a coluna e a seção "Medição" da nota (skill `medir-melhoria`).
+- **Testar:** `grep '^| 0' "$REPO/fontes/INDICE.md" | grep -vc '| não medido |$'` deve dar `0` (toda linha termina com a coluna nova) e `grep -c 'não medido' "$REPO/fontes/INDICE.md"` deve dar `66`. Testado nesta sessão.
 
 ## Ferramentas do próprio repositório
 

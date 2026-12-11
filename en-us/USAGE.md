@@ -111,6 +111,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | app guide (M12) | `guides/measure-improvements-in-the-app.md` | `guias/medir-melhorias-no-app.md` |
 | 066 | skill (M10) | `measure-improvement` | `medir-melhoria` |
 | 066 | template (M11) | `templates/measurement.md` | `templates/medicao.md` |
+| 066 | process (M13) | `PROCESS.md`, `Medição` column in `sources/INDEX.md` | `PROCESSO.md`, coluna `Medição` do `fontes/INDICE.md` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -1044,6 +1045,13 @@ python3 "$REPO/en-us/measurement/collect-transcripts.py" --dir "$T"
 - **Install (repo):** already in the repository.
 - **Invoke:** copy the template to `measurement/results/YYYY-MM-DD-NNN-slug.md` after each measurement.
 - **Test:** `grep -c "^## Measurement" "$REPO/en-us/templates/source.md"` should print `1` and `ls "$REPO/en-us/measurement/results"` should list `README.md` and `SUMMARY.md`. Tested in this session.
+
+### M13 — `Medição` column and publishing criterion
+
+- **What it does:** the index gained the `Medição` column (all older sources as `not measured`) and `PROCESS.md` now requires a measurement verdict, besides push and test, for `publicado`.
+- **Install (repo):** already in the repository.
+- **Invoke:** when closing a source, fill the column and the note's "Measurement" section (skill `measure-improvement`).
+- **Test:** `grep '^| \[0' "$REPO/en-us/sources/INDEX.md" | grep -vc '| not measured |$'` should print `0` (every row ends with the new column) and `grep -c 'not measured' "$REPO/en-us/sources/INDEX.md"` should print `66`. Tested in this session.
 
 ## The repository's own tools
 

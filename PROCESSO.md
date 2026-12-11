@@ -35,6 +35,12 @@ A validação mecânica é obrigatória. O teste é obrigatório para fechar com
 
 Vários links no mesmo pedido entram num **único commit de lote**. Uma fonte isolada gera um commit. Fonte descartada também entra nesse commit (ou num commit só dela, se vier sozinha).
 
+## Coluna `Medição` (desde a fonte 066)
+
+Valores: `não medido` (padrão), `ajuda`, `neutro`, `piora`, `inconclusivo`, `não mensurável` (guia ou ideia sem efeito observável; diga o motivo na nota). O kit está em [`medicao/`](medicao/README.md) e o registro segue [`templates/medicao.md`](templates/medicao.md).
+
+**Critério de `publicado` a partir de agora:** além do push e do teste no Claude Code ou no app Claude, a fonte precisa de veredito na coluna `Medição` (qualquer valor menos `não medido`). Veredito `piora` leva a revisar o artefato ou a marcar `descartado`. Fontes antigas continuam `parcial` e `não medido` até alguém medir; a regra não as rebaixa.
+
 ## O que não fazer
 
 - Não gravar artefato “para ter um arquivo” se não houver insight acionável.

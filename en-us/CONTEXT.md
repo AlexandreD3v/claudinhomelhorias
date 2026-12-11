@@ -257,6 +257,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **M12** — `measure-improvements-in-the-app` app guide (no verified app telemetry; rubric + M3 grader).
 - **M10** — `measure-improvement` / `medir-melhoria` skill (metric per group; warns before using quota).
 - **M11** — `templates/measurement.md` template, `measurement/results/` and a "Measurement" section in `templates/source.md`.
+- **M13** — `Medição` index column (65 older ones `not measured`) and the new `publicado` criterion in PROCESS (push + test + measurement).
 
 ## How to resume a session
 

@@ -150,7 +150,7 @@ Validação no app Claude (artefatos de `claude-app/`): siga o passo a passo do 
 ## 10. Registrar e fechar a fonte
 
 1. Complete `fontes/NNN-slug.md`: insights, artefatos (com destino), duplicatas, divergências, conflitos com os dois lados visíveis, pendências e status.
-2. Atualize a linha em `fontes/INDICE.md` (tema, resumo, artefatos gerados, status). Na coluna de artefatos, liste o caminho pt-BR; o espelho en-US fica implícito e aparece na tabela de nomes do `USO.md`.
+2. Atualize a linha em `fontes/INDICE.md` (tema, resumo, artefatos gerados, status e `Medição`, que começa `não medido`). Na coluna de artefatos, liste o caminho pt-BR; o espelho en-US fica implícito e aparece na tabela de nomes do `USO.md`.
 3. Confira que `USO.md` e `en-us/USAGE.md` têm a seção da fonte. Uma fonte com artefato instalável não fecha sem o “como usar” nos dois idiomas.
 4. **Notas e processo em dois idiomas.** Grave a nota en-US em `en-us/sources/NNN-slug-em-ingles.md` (mesmo número, conteúdo equivalente, links apontando para os equivalentes en-US) e a linha correspondente em `en-us/sources/INDEX.md`. Se o ciclo alterou um arquivo de processo (`GUIA-ANALISE-SITE.md`, `CONTEXTO.md`, `PROCESSO.md`, `templates/`, `referencias/praticas-oficiais.md`, `CLAUDE.md` da raiz), atualize no mesmo commit o equivalente en-US listado em `en-us/README.md`.
 5. Se nasceu uma convenção ou premissa nova, atualize o diário — e, se for o caso, a seção Premissas — em `CONTEXTO.md`.

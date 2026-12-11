@@ -152,7 +152,7 @@ Validation in the Claude app (`claude-app/` artifacts): follow the artifact's ow
 ## 10. Record and close the source
 
 1. Complete `fontes/NNN-slug.md`: insights, artifacts (with destination), duplicates, divergences, conflicts with both sides visible, open items and status.
-2. Update the row in `fontes/INDICE.md` (theme, summary, artifacts produced, status). In the artifacts column, list the pt-BR path; the en-US mirror is implied and appears in the name map in `USO.md`.
+2. Update the row in `fontes/INDICE.md` (theme, summary, artifacts produced, status and `Medição`, which starts as `não medido`). In the artifacts column, list the pt-BR path; the en-US mirror is implied and appears in the name map in `USO.md`.
 3. Check that `USO.md` and `en-us/USAGE.md` have the source's section. A source with an installable artifact does not close without the "how to use" in both languages.
 4. **Notes and process in two languages.** Write the en-US note in `en-us/sources/NNN-english-slug.md` (same number, equivalent content, links pointing to the en-US equivalents) and the matching row in `en-us/sources/INDEX.md`. If the cycle changed a process file (`GUIA-ANALISE-SITE.md`, `CONTEXTO.md`, `PROCESSO.md`, `templates/`, `referencias/praticas-oficiais.md`, root `CLAUDE.md`), update the en-US equivalent listed in `en-us/README.md` in the same commit.
 5. If a new convention or premise appeared, update the diary — and, if needed, the Premises section — in `CONTEXTO.md` (and `en-us/CONTEXT.md`).
