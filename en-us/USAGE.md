@@ -75,6 +75,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 041 | app guide | `guides/netsuite-customtool-tools.md` | `guias/ferramentas-customtool-netsuite.md` |
 | 042 | skill | `modernize-with-proof` | `modernizar-com-prova` |
 | 043 | skill | `verify-in-sandbox` | `verificar-em-sandbox` |
+| 044 | app project | `projects/suitescript-conversion-instructions.md` | `projetos/instrucoes-conversao-suitescript.md` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -611,6 +612,13 @@ The English names differ on purpose: both versions can be installed together in 
   ```
 - **Invoke:** `/verify-in-sandbox` (on demand).
 - **Test:** read the skill; if you evaluate it, follow the steps in a disposable sandbox. Not yet tested in a session; the source is `parcial`.
+
+## Source 044 — Project instructions for SuiteScript conversion
+
+- **What it does:** [`claude-app/projects/suitescript-conversion-instructions.md`](claude-app/projects/suitescript-conversion-instructions.md) has the text to paste into a Project's instructions and the knowledge file list.
+- **Install (projeto-claudeai):** on claude.ai, create a Project, paste the `text` block into the instructions and upload the suggested knowledge files.
+- **Invoke:** chat inside the Project.
+- **Test:** ask for the conversion of a short 1.0 script and check the reply follows the rules (type, limit, API list, what to test). Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 

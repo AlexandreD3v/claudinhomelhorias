@@ -9,12 +9,12 @@ Esta pasta vem da mudança de escopo confirmada por Alexandre em 26 de novembro 
 | Subpasta | O que guarda | Destino de instalação |
 | --- | --- | --- |
 | [`guias/`](guias/) | Guia de uso de um recurso do app: requisitos, versão, planos, passo a passo, permissões, limites, boas práticas | `app-claude` |
-| `projetos/` | Instruções de projeto: texto para colar nas instruções de um Projeto do claude.ai | `projeto-claudeai` |
+| [`projetos/`](projetos/) | Instruções de projeto: texto para colar nas instruções de um Projeto do claude.ai | `projeto-claudeai` |
 | `estilos/` | Estilo e preferências de resposta, para colar nas preferências ou num estilo do app | `configuracoes` |
 | `prompts/` | Prompt reutilizável para colar numa conversa | `app-claude` |
 | `configuracoes/` | Ajustes do app, como ligar um recurso, permissões e conectores (inclusive o que um owner de Team/Enterprise controla) | `configuracoes` |
 
-Só existe `guias/` hoje. As outras subpastas nascem com o primeiro artefato do tipo, em kebab-case ASCII, como em `claude/`.
+Existem `guias/` e `projetos/` (desde a fonte 044). As outras subpastas nascem com o primeiro artefato do tipo, em kebab-case ASCII, como em `claude/`.
 
 ## Destino de instalação
 
@@ -46,3 +46,7 @@ Mesmo pipeline de [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md): nota em `fo
 - [`guias/usar-research.md`](guias/usar-research.md) — Research: requisitos, conectores sem aprovação a cada vez, mobile só web (fonte 016, não testado).
 - [`guias/conector-netsuite-e-projeto-de-conversao.md`](guias/conector-netsuite-e-projeto-de-conversao.md) — conector MCP oficial do NetSuite com papel dedicado não-Administrador (pode criar e alterar registros), URL `/all` × SuiteApp, e projeto do app só para conversão SuiteScript 2.1 (fonte 023, não testado).
 - [`guias/ferramentas-customtool-netsuite.md`](guias/ferramentas-customtool-netsuite.md) — ferramentas próprias só de leitura (`CustomTool` + `toolset`) para o conector NetSuite (fonte 041, não testado).
+
+## Projetos hoje
+
+- [`projetos/instrucoes-conversao-suitescript.md`](projetos/instrucoes-conversao-suitescript.md) — texto de instruções de Projeto para conversão SuiteScript 1.0 → 2.1 e arquivos de conhecimento sugeridos (destino: `projeto-claudeai`; fonte 044, não testado).

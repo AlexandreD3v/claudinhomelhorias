@@ -55,6 +55,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/041-oracle-customtool-netsuite.md`](../fontes/041-oracle-customtool-netsuite.md) | [`sources/041-oracle-netsuite-customtool.md`](sources/041-oracle-netsuite-customtool.md) |
 | [`fontes/042-plugin-code-modernization.md`](../fontes/042-plugin-code-modernization.md) | [`sources/042-code-modernization-plugin.md`](sources/042-code-modernization-plugin.md) |
 | [`fontes/043-suitescript-verify.md`](../fontes/043-suitescript-verify.md) | [`sources/043-suitescript-verify.md`](sources/043-suitescript-verify.md) |
+| [`fontes/044-projeto-claudeai-conversao.md`](../fontes/044-projeto-claudeai-conversao.md) | [`sources/044-claudeai-conversion-project.md`](sources/044-claudeai-conversion-project.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

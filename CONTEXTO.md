@@ -217,6 +217,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **041** — guia `ferramentas-customtool-netsuite` (`toolset`, não `tool`; só leitura).
 - **042** — skill-guia `modernizar-com-prova` (plugin oficial; piloto; prova executável).
 - **043** — skill-guia `verificar-em-sandbox` (pacote 3.0.0 de 9 dez, autor único, não auditado; não instala).
+- **044** — `claude-app/projetos/instrucoes-conversao-suitescript.md` (primeiro item de `projetos/`; limites de conhecimento não lidos).
 
 ## Como retomar uma sessão
 

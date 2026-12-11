@@ -75,6 +75,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 041 | guia do app | `guias/ferramentas-customtool-netsuite.md` | `guides/netsuite-customtool-tools.md` |
 | 042 | skill | `modernizar-com-prova` | `modernize-with-proof` |
 | 043 | skill | `verificar-em-sandbox` | `verify-in-sandbox` |
+| 044 | projeto do app | `projetos/instrucoes-conversao-suitescript.md` | `projects/suitescript-conversion-instructions.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -611,6 +612,13 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
 - **Invocar:** `/verificar-em-sandbox` (sob demanda).
 - **Testar:** leia a skill; se for avaliar, siga os passos num sandbox descartável. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 044 — instruções de Projeto para conversão SuiteScript
+
+- **O que faz:** [`claude-app/projetos/instrucoes-conversao-suitescript.md`](claude-app/projetos/instrucoes-conversao-suitescript.md) traz o texto para colar nas instruções de um Projeto e a lista de arquivos de conhecimento.
+- **Instalar (projeto-claudeai):** no claude.ai, crie um Projeto, cole o bloco `text` nas instruções e suba os arquivos de conhecimento sugeridos.
+- **Invocar:** converse dentro do Projeto.
+- **Testar:** peça a conversão de um script 1.0 curto e confira se a resposta segue as regras (tipo, limite, lista de APIs, o que testar). Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

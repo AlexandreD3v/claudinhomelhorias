@@ -9,12 +9,12 @@ From each site, what serves Claude Code goes to `claude/` and what serves the Cl
 | Subfolder | What it holds | Install destination |
 | --- | --- | --- |
 | [`guides/`](guides/) | Usage guide for an app feature: requirements, version, plans, steps, permissions, limits, good practices | `app-claude` |
-| `projects/` | Project instructions: text to paste into a claude.ai Project's instructions | `projeto-claudeai` |
+| [`projects/`](projects/) | Project instructions: text to paste into a claude.ai Project's instructions | `projeto-claudeai` |
 | `styles/` | Response style and preferences, to paste into preferences or an app style | `configuracoes` |
 | `prompts/` | Reusable prompt to paste into a conversation | `app-claude` |
 | `settings/` | App settings, such as turning on a feature, permissions and connectors (including what a Team/Enterprise owner controls) | `configuracoes` |
 
-Only `guides/` exists today. The other subfolders appear with the first artifact of that type.
+`guides/` and `projects/` exist (the latter since source 044). The other subfolders appear with the first artifact of that type.
 
 ## Install destination
 
@@ -42,3 +42,7 @@ Unlike `claude/`, there is **no install by copying files** here: Claude Code rea
 - [`guides/use-research.md`](guides/use-research.md) — Research: requirements, connectors without per-call approval, mobile web-only (source 016, not tested). pt-BR: `claude-app/guias/usar-research.md`.
 - [`guides/netsuite-connector-and-conversion-project.md`](guides/netsuite-connector-and-conversion-project.md) — the official NetSuite MCP connector with a dedicated non-Administrator role (it can create and change records), `/all` × SuiteApp URL, and an app project only for SuiteScript 2.1 conversion (source 023, not tested). pt-BR: `claude-app/guias/conector-netsuite-e-projeto-de-conversao.md`.
 - [`guides/netsuite-customtool-tools.md`](guides/netsuite-customtool-tools.md) — your own read-only tools (`CustomTool` + `toolset`) for the NetSuite connector (source 041, not tested).
+
+## Projects today
+
+- [`projects/suitescript-conversion-instructions.md`](projects/suitescript-conversion-instructions.md) — Project instructions text for SuiteScript 1.0 → 2.1 conversion and suggested knowledge files (destination: `projeto-claudeai`; source 044, not tested).

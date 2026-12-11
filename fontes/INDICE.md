@@ -92,6 +92,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 043 | 2026-12-11 17:59 | https://github.com/nemchik/suitescript-verify | suitescript-verify: probes em sandbox (experimental, só guia) | claude-code | Skill-guia sob demanda para avaliar o `suitescript-verify` 3.0.0 (autor único, não auditado): só sandbox, aprovação de escrita, setup por pessoa. | `claude/skills/verificar-em-sandbox/SKILL.md` (usuario) | parcial |
 
+| 044 | 2026-12-11 17:59 | https://support.claude.com/en/articles/9517075-what-are-projects | Instruções de Projeto do claude.ai para conversão SuiteScript | claude-app | Texto colável de instruções (alvo 2.1, sem `nlapi*`, governança antes do código, não dizer que testou) e lista de arquivos de conhecimento. Primeiro item de `claude-app/projetos/`. | `claude-app/projetos/instrucoes-conversao-suitescript.md` (projeto-claudeai) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **044**.
+Próximo número livre: **045**.

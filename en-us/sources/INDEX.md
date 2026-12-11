@@ -92,6 +92,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [043](043-suitescript-verify.md) | 2026-12-11 17:59 | https://github.com/nemchik/suitescript-verify | suitescript-verify: sandbox probes (experimental, guide only) | claude-code | An on-demand guide skill to evaluate `suitescript-verify` 3.0.0 (single author, not audited): sandbox only, write approval, setup by a person. | `en-us/claude/skills/verify-in-sandbox/SKILL.md` (user) | parcial |
 
+| [044](044-claudeai-conversion-project.md) | 2026-12-11 17:59 | https://support.claude.com/en/articles/9517075-what-are-projects | claude.ai Project instructions for SuiteScript conversion | claude-app | Pasteable instructions (2.1 target, no `nlapi*`, governance before code, never claim testing) and a knowledge file list. First item in `claude-app/projetos/`. | `en-us/claude-app/projects/suitescript-conversion-instructions.md` (projeto-claudeai) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **044** (same numbering in both languages).
+Next free number: **045** (same numbering in both languages).
