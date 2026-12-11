@@ -70,6 +70,7 @@ Each item has a pt-BR original (names in [`USAGE.md`](../USAGE.md)).
 - **M3** — [`en-us/measurement/grade-result.py`](../measurement/grade-result.py) (repo; grader) and [`en-us/measurement/selftest/lib_calc_21.js`](../measurement/selftest/lib_calc_21.js) (reference s08 conversion, for self-test)
 - **M2** — [`en-us/measurement/run-benchmark.sh`](../measurement/run-benchmark.sh) (repo; A/B harness) and [`en-us/measurement/selftest/fake-claude.sh`](../measurement/selftest/fake-claude.sh) (test without the API)
 - **M4** — [`en-us/measurement/report.py`](../measurement/report.py) (repo; median and range per arm, wins per script, OTel compactions and blocks, suggested verdict)
+- **M9** — [`en-us/measurement/collect-transcripts.py`](../measurement/collect-transcripts.py) (repo; cross-check only; internal format)
 
 ## Conflicts
 

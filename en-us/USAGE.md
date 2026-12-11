@@ -106,6 +106,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | script (M3) | `measurement/grade-result.py` | `medicao/avaliar-resultado.py` |
 | 066 | script (M2) | `measurement/run-benchmark.sh` | `medicao/rodar-benchmark.sh` |
 | 066 | script (M4) | `measurement/report.py` | `medicao/relatorio.py` |
+| 066 | script (M9) | `measurement/collect-transcripts.py` | `medicao/coletar-transcritos.py` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -999,6 +1000,18 @@ CLAUDE_BIN="$K/selftest/fake-claude.sh" "$K/run-benchmark.sh" -c "$K/corpus" -a 
 python3 "$K/report.py" "$T/results.csv" --baseline A0 --otel "$K/selftest/otel-sample.jsonl"
 ```
   Expected: a table with A0 and A2-canaries (16 runs each); `compactions` and `blocks` with median 0 and max 1 and 2 in A0 (the simulated session); an "Against A0" section with the suggested verdict. Tested in this session; the real Collector file format was not checked.
+
+### M9 — transcript collector (cross-check only)
+
+- **What it does:** summarizes local transcripts per session: tokens (input, output, cache read and write, deduplicated), assistant messages, tool calls, models, first and last time (America/Sao_Paulo). Use it to cross-check OTel, the `-p` JSON or ccusage. **The format is internal and may change.**
+- **Install (repo, Python 3.9+):** ships with the repository.
+- **Invoke:** `python3 en-us/measurement/collect-transcripts.py [--project <name fragment>] > sessions.csv`.
+- **Test:** with a simulated transcript (the second line repeats the first on purpose):
+  ```bash
+T=$(mktemp -d); mkdir -p "$T/-tmp-proj"; cp "$REPO/en-us/measurement/selftest/transcript-sample.jsonl" "$T/-tmp-proj/s-1.jsonl"
+python3 "$REPO/en-us/measurement/collect-transcripts.py" --dir "$T"
+```
+  Expected: one session `s-1` with `input` 15, `output` 27, `cache_read` 1000, `cache_creation` 50, `assistant_msgs` 2, `tool_uses` 1, times `2026-12-11 18:00:00` to `18:01:00` (UTC−3). Tested in this session.
 
 ## The repository's own tools
 

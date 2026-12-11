@@ -251,6 +251,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **M3** — avaliador `avaliar-resultado.py` (estático + `node --test`; CSV com colunas em inglês).
 - **M2** — harness `rodar-benchmark.sh` + `claude-falso.sh` (32 execuções simuladas OK).
 - **M4** — relatório `relatorio.py` (mediana, vitórias por script, OTel opcional).
+- **M9** — coletor `coletar-transcritos.py` (deduplica como o ccusage; só conferência).
 
 ## Como retomar uma sessão
 
