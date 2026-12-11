@@ -59,6 +59,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 026 | skill | `revisar-governanca-suitescript` | `review-suitescript-governance` |
 | 026 | regra | `rules/governanca-suitescript.md` | `rules/suitescript-governance-rules.md` |
 | 027 | subagente | `revisor-governanca` | `governance-reviewer` |
+| 028 | subagente | `inventariar-suitescripts` | `suitescript-inventory-agent` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -388,6 +389,17 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
 - **Invocar:** "use o revisor-governanca em FileCabinet/SuiteScripts/x.js" ou `/agents`.
 - **Testar:** num script com `record.load` em laço, confira se a tabela aponta a linha e cita a tabela oficial. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 028 — subagente de inventário de scripts (só ideia)
+
+- **O que faz:** o subagente `inventariar-suitescripts` monta a tabela `arquivo | versão | tipo | nlapi* | risco` para o HANDOFF.md. O pacote npm citado na fonte **não** é instalado.
+- **Instalar (usuario):**
+  ```bash
+  mkdir -p ~/.claude/agents
+  cp "$REPO/claude/agents/inventariar-suitescripts.md" ~/.claude/agents/
+  ```
+- **Invocar:** "use o inventariar-suitescripts em FileCabinet/SuiteScripts".
+- **Testar:** num projeto com scripts 1.0 e 2.x misturados, confira se as linhas de `nlapi` batem com `grep -n nlapi`. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

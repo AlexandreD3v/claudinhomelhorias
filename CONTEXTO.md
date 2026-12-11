@@ -201,6 +201,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **025** — fragmento `negar-escrita-mcp-netsuite` **inativo** (servidor de mentira); nomes `ns_*` de fonte comunitária, confirmar com `/mcp`.
 - **026** — skill `revisar-governanca-suitescript` + regra `governanca-suitescript` (tabelas oficiais de limites/custo/desempenho; sem números de memória).
 - **027** — subagente `revisor-governanca` (somente leitura, tabela de riscos de unidades).
+- **028** — subagente `inventariar-suitescripts` (só a ideia; pacote npm de referência com repositório 404, não recomendado).
 
 ## Como retomar uma sessão
 

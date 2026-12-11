@@ -8,4 +8,4 @@ Each subagent is a Markdown file with frontmatter in `.claude/agents/name.md` (p
 
 Priority when the same `name` exists in several places: managed settings > `--agents` flag > project > user > plugin. The English name `source-extractor` differs from the pt-BR `extrator-fonte`, so both can coexist.
 
-Subagents in this package: [`source-extractor.md`](source-extractor.md) (repository pipeline); [`cheap-reader.md`](cheap-reader.md) and [`boilerplate-writer.md`](boilerplate-writer.md) (source 019, `model: haiku`, destination `user`); [`governance-reviewer.md`](governance-reviewer.md) (source 027, destination `user`).
+Subagents in this package: [`source-extractor.md`](source-extractor.md) (repository pipeline); [`cheap-reader.md`](cheap-reader.md) and [`boilerplate-writer.md`](boilerplate-writer.md) (source 019, `model: haiku`, destination `user`); [`governance-reviewer.md`](governance-reviewer.md) (source 027, destination `user`); [`suitescript-inventory-agent.md`](suitescript-inventory-agent.md) (source 028, destination `user`, idea only).

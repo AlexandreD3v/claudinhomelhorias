@@ -202,6 +202,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **025** — **inactive** `deny-netsuite-mcp-writes` fragment (fake server); `ns_*` names from a community source, confirm with `/mcp`.
 - **026** — `review-suitescript-governance` skill + `suitescript-governance-rules` rule (official limits/cost/performance tables; no numbers from memory).
 - **027** — `governance-reviewer` subagent (read-only, unit-risk table).
+- **028** — `suitescript-inventory-agent` subagent (idea only; the reference npm package has a 404 repository, not recommended).
 
 ## How to resume a session
 

@@ -60,6 +60,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 027 | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Subagente revisor de governança (somente leitura) | claude-code | Subagente `Read, Grep, Glob` que devolve tabela de riscos de unidades consultando as tabelas oficiais; triagem, não substitui teste com volume. | `claude/agents/revisor-governanca.md` (usuario) | parcial |
 
+| 028 | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Subagente de inventário de scripts (só ideia) | claude-code | Subagente `haiku` só leitura que tabela versão, tipo e `nlapi*` por linha; o pacote npm 0.x de referência teve repositório 404 e não é recomendado. | `claude/agents/inventariar-suitescripts.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **028**.
+Próximo número livre: **029**.

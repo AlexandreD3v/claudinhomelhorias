@@ -60,6 +60,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [027](027-governance-reviewer-subagent.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Governance reviewer subagent (read-only) | claude-code | A `Read, Grep, Glob` subagent that returns a unit-risk table using the official tables; triage, not a substitute for a volume test. | `en-us/claude/agents/governance-reviewer.md` (user) | parcial |
 
+| [028](028-suitescript-inventory-subagent.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Script inventory subagent (idea only) | claude-code | A read-only `haiku` subagent that tabulates version, type and `nlapi*` per line; the reference 0.x npm package had a 404 repository and is not recommended. | `en-us/claude/agents/suitescript-inventory-agent.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **028** (same numbering in both languages).
+Next free number: **029** (same numbering in both languages).
