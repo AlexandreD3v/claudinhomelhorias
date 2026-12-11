@@ -51,6 +51,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/037-licoes-aprendidas.md`](../fontes/037-licoes-aprendidas.md) | [`sources/037-lessons-learned.md`](sources/037-lessons-learned.md) |
 | [`fontes/038-hook-instructionsloaded.md`](../fontes/038-hook-instructionsloaded.md) | [`sources/038-instructionsloaded-hook.md`](sources/038-instructionsloaded-hook.md) |
 | [`fontes/039-subagente-memoria-de-projeto.md`](../fontes/039-subagente-memoria-de-projeto.md) | [`sources/039-project-memory-subagent.md`](sources/039-project-memory-subagent.md) |
+| [`fontes/040-oracle-consultas-paginadas.md`](../fontes/040-oracle-consultas-paginadas.md) | [`sources/040-oracle-paged-queries.md`](sources/040-oracle-paged-queries.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

@@ -23,3 +23,4 @@ Regras vindas de fontes externas:
 
 - [`regras-suitescript-21.md`](regras-suitescript-21.md) — convenções SuiteScript 2.1 para os `.js`/`.ts` de `FileCabinet/SuiteScripts/` (ajuste os globs); conteúdo da fonte 021 (destino: `projeto`; fonte 022).
 - [`governanca-suitescript.md`](governanca-suitescript.md) — governança (usage units) nos arquivos de `FileCabinet/SuiteScripts/` (destino: `projeto`; fonte 026).
+- [`consultas-suitescript.md`](consultas-suitescript.md) — consultas paginadas (SuiteQL, `N/query`, `runPaged`) pelos limites oficiais (destino: `projeto`; fonte 040).

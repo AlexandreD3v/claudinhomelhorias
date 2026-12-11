@@ -213,6 +213,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **037** — trecho `claude-md-licoes-aprendidas` (importa `@licoes-aprendidas.md`; prática pessoal, não oficial).
 - **038** — hook `registrar-instrucoes-carregadas` (InstructionsLoaded; só observa). Testado com JSON simulado: linha TSV gravada, exit 0.
 - **039** — subagente `revisor-conversao-memoria` (`memory: project`; conflito: memory acrescenta Write/Edit).
+- **040** — regra `consultas-suitescript` (limites oficiais de `runPaged`; peculiaridades comunitárias de SuiteQL fora).
 
 ## Como retomar uma sessão
 

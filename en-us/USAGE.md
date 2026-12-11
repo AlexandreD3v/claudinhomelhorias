@@ -71,6 +71,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 037 | snippet | `snippets/claude-md-lessons-learned.md` | `snippets/claude-md-licoes-aprendidas.md` |
 | 038 | hook | `hooks/log-loaded-instructions.sh`, `log-loaded-instructions-block.json` | `hooks/registrar-instrucoes-carregadas.sh`, `bloco-registrar-instrucoes-carregadas.json` |
 | 039 | subagent | `conversion-reviewer-memory` | `revisor-conversao-memoria` |
+| 040 | rule | `rules/suitescript-query-rules.md` | `rules/consultas-suitescript.md` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -567,6 +568,17 @@ The English names differ on purpose: both versions can be installed together in 
   ```
 - **Invoke:** "use conversion-reviewer-memory on x.js and check your memory".
 - **Test:** review two scripts with the same defect in different sessions and see if the second shows as "seen before"; check with `git status` that nothing outside memory changed. Not yet tested in a session; the source is `parcial`.
+
+## Source 040 — paged query rule
+
+- **What it does:** the `suitescript-query-rules` rule keeps the official `runPaged` limits and query practices in files under `FileCabinet/SuiteScripts/`.
+- **Install (project):**
+  ```bash
+  mkdir -p .claude/rules
+  cp "$REPO/en-us/claude/rules/suitescript-query-rules.md" .claude/rules/   # adjust the paths
+  ```
+- **Invoke:** loads on its own when a matching file is touched (check with `/memory`).
+- **Test:** ask for a query reading 5,000 records and see if Claude uses `runPaged` with a unique `ORDER BY`. Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 

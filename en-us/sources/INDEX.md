@@ -84,6 +84,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [039](039-project-memory-subagent.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Reviewer subagent with memory: project | claude-code | A conversion reviewer that reads and updates `.claude/agent-memory/`; the docs add Write/Edit (valid outside memory) and the field does nothing without auto memory. | `en-us/claude/agents/conversion-reviewer-memory.md` (user) | parcial |
 
+| [040](040-oracle-paged-queries.md) | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_157960491275.html | SuiteScript paged query rule | claude-code | `paths` rule: SuiteQL/N/query with bound parameters, single query, `customScriptId`, `runPaged` limits; community SuiteQL quirks left out. | `en-us/claude/rules/suitescript-query-rules.md` (project) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **040** (same numbering in both languages).
+Next free number: **041** (same numbering in both languages).

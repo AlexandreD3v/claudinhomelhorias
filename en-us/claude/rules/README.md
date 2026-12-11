@@ -23,3 +23,4 @@ Rules from external sources:
 
 - [`suitescript-21-rules.md`](suitescript-21-rules.md) (`regras-suitescript-21.md`) — SuiteScript 2.1 conventions for the `.js`/`.ts` files under `FileCabinet/SuiteScripts/` (adjust the globs); content from source 021 (destination: `project`; source 022).
 - [`suitescript-governance-rules.md`](suitescript-governance-rules.md) — governance (usage units) for files under `FileCabinet/SuiteScripts/` (destination: `project`; source 026).
+- [`suitescript-query-rules.md`](suitescript-query-rules.md) — paged queries (SuiteQL, `N/query`, `runPaged`) per the official limits (destination: `project`; source 040).

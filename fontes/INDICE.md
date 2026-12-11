@@ -84,6 +84,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 039 | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Subagente revisor com memory: project | claude-code | Revisor de conversão que lê e atualiza `.claude/agent-memory/`; a doc acrescenta Write/Edit (valem fora da memória) e o campo não funciona sem auto memory. | `claude/agents/revisor-conversao-memoria.md` (usuario) | parcial |
 
+| 040 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_157960491275.html | Regra de consultas paginadas SuiteScript | claude-code | Regra `paths`: SuiteQL/N/query com parâmetros ligados, consulta única, `customScriptId`, limites do `runPaged`; peculiaridades comunitárias de SuiteQL ficaram fora. | `claude/rules/consultas-suitescript.md` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **040**.
+Próximo número livre: **041**.

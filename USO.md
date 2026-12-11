@@ -71,6 +71,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 037 | snippet | `snippets/claude-md-licoes-aprendidas.md` | `snippets/claude-md-lessons-learned.md` |
 | 038 | hook | `hooks/registrar-instrucoes-carregadas.sh`, `bloco-registrar-instrucoes-carregadas.json` | `hooks/log-loaded-instructions.sh`, `log-loaded-instructions-block.json` |
 | 039 | subagente | `revisor-conversao-memoria` | `conversion-reviewer-memory` |
+| 040 | regra | `rules/consultas-suitescript.md` | `rules/suitescript-query-rules.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -567,6 +568,17 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
 - **Invocar:** "use o revisor-conversao-memoria em x.js e consulte sua memória".
 - **Testar:** revise dois scripts com o mesmo defeito em sessões diferentes e veja se o segundo aparece como "já visto"; confira com `git status` que nada fora da memória mudou. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 040 — regra de consultas paginadas
+
+- **O que faz:** a regra `consultas-suitescript` lembra os limites oficiais de `runPaged` e as boas práticas de consulta nos arquivos de `FileCabinet/SuiteScripts/`.
+- **Instalar (projeto):**
+  ```bash
+  mkdir -p .claude/rules
+  cp "$REPO/claude/rules/consultas-suitescript.md" .claude/rules/   # ajuste os paths
+  ```
+- **Invocar:** carrega sozinha ao mexer num arquivo que combina (confira com `/memory`).
+- **Testar:** peça uma consulta que lê 5.000 registros e veja se o Claude usa `runPaged` com `ORDER BY` único. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 
