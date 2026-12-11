@@ -73,6 +73,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 039 | subagent | `conversion-reviewer-memory` | `revisor-conversao-memoria` |
 | 040 | rule | `rules/suitescript-query-rules.md` | `rules/consultas-suitescript.md` |
 | 041 | app guide | `guides/netsuite-customtool-tools.md` | `guias/ferramentas-customtool-netsuite.md` |
+| 042 | skill | `modernize-with-proof` | `modernizar-com-prova` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -588,6 +589,17 @@ The English names differ on purpose: both versions can be installed together in 
 - **Invoke:** in the app or in Claude Code, through the connector tools.
 - **Test:** in the sandbox, create a query tool and ask Claude to use it. Not yet tested in a session; the source is `parcial`.
 
+## Source 042 — code-modernization plugin for conversion
+
+- **What it does:** the `modernize-with-proof` skill guides using the official plugin for conversion, with a pilot module, a 2.1 target in the brief and executable proof in verify.
+- **Install (user):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/en-us/claude/skills/modernize-with-proof" ~/.claude/skills/
+  ```
+- **Invoke:** `/modernize-with-proof`; the plugin via `/code-modernization:modernize`.
+- **Test:** on a small module, run the flow and check `analysis/` and that legacy code is untouched (`git status`). Not yet tested in a session; the source is `parcial`.
+
 ## The repository's own tools
 
 They do not come from an external source; they serve the pipeline. `process-source` (skill, user) and `source-extractor` (subagent, user) process a new link following the [guide](SITE-ANALYSIS-GUIDE.md): install with `cp -R "$REPO/en-us/claude/skills/process-source" ~/.claude/skills/` and `cp "$REPO/en-us/claude/agents/source-extractor.md" ~/.claude/agents/`, and invoke with `/process-source <url>` in this repository's checkout. The `concise-en-us` style (user) goes into `~/.claude/output-styles/` and is turned on with `/output-style` or `"outputStyle": "concise-en-us"` in settings.
@@ -596,7 +608,7 @@ They do not come from an external source; they serve the pipeline. `process-sour
 
 Goal: see, in your own use, whether the English version uses less context or is followed better than the Portuguese one. There is no official number on this; you have to measure.
 
-**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `use-suitecloud-plugin`/`usar-plugin-suitecloud`, `convert-suitescript-21`/`converter-suitescript-21`, `where-to-persist-instructions`/`onde-persistir-instrucoes`, `review-suitescript-governance`/`revisar-governanca-suitescript`, `test-suitescript-jest`/`testar-suitescript-jest`, `suitecloud-github-ci`/`ci-suitecloud-github`, `review-pr-with-claude-action`/`revisar-pr-com-claude-action`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
+**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `use-suitecloud-plugin`/`usar-plugin-suitecloud`, `convert-suitescript-21`/`converter-suitescript-21`, `where-to-persist-instructions`/`onde-persistir-instrucoes`, `review-suitescript-governance`/`revisar-governanca-suitescript`, `test-suitescript-jest`/`testar-suitescript-jest`, `suitecloud-github-ci`/`ci-suitecloud-github`, `review-pr-with-claude-action`/`revisar-pr-com-claude-action`, `modernize-with-proof`/`modernizar-com-prova`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # only the pt-BR artifacts installed here

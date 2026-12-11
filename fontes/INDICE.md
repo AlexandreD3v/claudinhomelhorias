@@ -88,6 +88,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 041 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_162020236.html | Ferramentas próprias CustomTool para o conector NetSuite | ambos | Guia: script `@NScriptType CustomTool` + objeto SDF `toolset` (`exposetoaiconnector="T"`) para expor só leitura; `tool` descontinuado; módulos não suportados. | `claude-app/guias/ferramentas-customtool-netsuite.md` (app-claude) | parcial |
 
+| 042 | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization | Plugin code-modernization na conversão SuiteScript | claude-code | Skill-guia: fluxo assess → brief (aprovação) → transform → verify, nada edita o legado; usar com a skill da Oracle (020) e Jest (031); começar com um módulo-piloto. | `claude/skills/modernizar-com-prova/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **042**.
+Próximo número livre: **043**.

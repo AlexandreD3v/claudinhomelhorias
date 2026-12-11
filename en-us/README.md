@@ -53,6 +53,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/039-subagente-memoria-de-projeto.md`](../fontes/039-subagente-memoria-de-projeto.md) | [`sources/039-project-memory-subagent.md`](sources/039-project-memory-subagent.md) |
 | [`fontes/040-oracle-consultas-paginadas.md`](../fontes/040-oracle-consultas-paginadas.md) | [`sources/040-oracle-paged-queries.md`](sources/040-oracle-paged-queries.md) |
 | [`fontes/041-oracle-customtool-netsuite.md`](../fontes/041-oracle-customtool-netsuite.md) | [`sources/041-oracle-netsuite-customtool.md`](sources/041-oracle-netsuite-customtool.md) |
+| [`fontes/042-plugin-code-modernization.md`](../fontes/042-plugin-code-modernization.md) | [`sources/042-code-modernization-plugin.md`](sources/042-code-modernization-plugin.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

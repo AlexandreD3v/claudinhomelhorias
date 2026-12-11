@@ -215,6 +215,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **039** — subagente `revisor-conversao-memoria` (`memory: project`; conflito: memory acrescenta Write/Edit).
 - **040** — regra `consultas-suitescript` (limites oficiais de `runPaged`; peculiaridades comunitárias de SuiteQL fora).
 - **041** — guia `ferramentas-customtool-netsuite` (`toolset`, não `tool`; só leitura).
+- **042** — skill-guia `modernizar-com-prova` (plugin oficial; piloto; prova executável).
 
 ## Como retomar uma sessão
 

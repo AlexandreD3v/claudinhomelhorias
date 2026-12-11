@@ -88,6 +88,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [041](041-oracle-netsuite-customtool.md) | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_162020236.html | Own CustomTool tools for the NetSuite connector | ambos | Guide: `@NScriptType CustomTool` script + SDF `toolset` object (`exposetoaiconnector="T"`) to expose reads only; `tool` deprecated; unsupported modules. | `en-us/claude-app/guides/netsuite-customtool-tools.md` (app-claude) | parcial |
 
+| [042](042-code-modernization-plugin.md) | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization | code-modernization plugin for SuiteScript conversion | claude-code | Guide skill: assess → brief (approval) → transform → verify flow, nothing edits legacy; use with Oracle's skill (020) and Jest (031); start with a pilot module. | `en-us/claude/skills/modernize-with-proof/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **042** (same numbering in both languages).
+Next free number: **043** (same numbering in both languages).

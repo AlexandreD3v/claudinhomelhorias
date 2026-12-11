@@ -33,3 +33,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`suitecloud-github-ci`](suitecloud-github-ci/SKILL.md) (`ci-suitecloud-github`) — guide + GitHub Actions template for SDF with official M2M, sandbox only (destination: user; workflow in project; source 033).
 - [`validate-suitecloud-project`](validate-suitecloud-project/SKILL.md) (`validar-projeto-suitecloud`) — runs `project:validate --json` on the sandbox only when called (destination: user; source 034).
 - [`review-pr-with-claude-action`](review-pr-with-claude-action/SKILL.md) (`revisar-pr-com-claude-action`) — guide to the Claude Code GitHub Action for conversion PR review (destination: user; workflow in project; source 035).
+- [`modernize-with-proof`](modernize-with-proof/SKILL.md) (`modernizar-com-prova`) — guide to the official `code-modernization` plugin for conversion, with executable proof (destination: user; source 042).
