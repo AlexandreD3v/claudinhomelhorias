@@ -35,3 +35,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`review-pr-with-claude-action`](review-pr-with-claude-action/SKILL.md) (`revisar-pr-com-claude-action`) — guide to the Claude Code GitHub Action for conversion PR review (destination: user; workflow in project; source 035).
 - [`modernize-with-proof`](modernize-with-proof/SKILL.md) (`modernizar-com-prova`) — guide to the official `code-modernization` plugin for conversion, with executable proof (destination: user; source 042).
 - [`verify-in-sandbox`](verify-in-sandbox/SKILL.md) (`verificar-em-sandbox`) — experimental guide to `suitescript-verify` (not audited; installs nothing; on demand) (destination: user; source 043).
+- [`suitescript-21-templates`](suitescript-21-templates/SKILL.md) (`modelos-suitescript-21`) — SuiteScript 2.1 skeletons per script type with valid tags and entry points (destination: user; source 045).

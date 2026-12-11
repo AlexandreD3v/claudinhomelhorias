@@ -218,6 +218,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **042** — skill-guia `modernizar-com-prova` (plugin oficial; piloto; prova executável).
 - **043** — skill-guia `verificar-em-sandbox` (pacote 3.0.0 de 9 dez, autor único, não auditado; não instala).
 - **044** — `claude-app/projetos/instrucoes-conversao-suitescript.md` (primeiro item de `projetos/`; limites de conhecimento não lidos).
+- **045** — skill `modelos-suitescript-21` (esqueletos próprios; tags e entry points pelas páginas oficiais).
 
 ## Como retomar uma sessão
 

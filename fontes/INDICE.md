@@ -94,6 +94,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 044 | 2026-12-11 17:59 | https://support.claude.com/en/articles/9517075-what-are-projects | Instruções de Projeto do claude.ai para conversão SuiteScript | claude-app | Texto colável de instruções (alvo 2.1, sem `nlapi*`, governança antes do código, não dizer que testou) e lista de arquivos de conhecimento. Primeiro item de `claude-app/projetos/`. | `claude-app/projetos/instrucoes-conversao-suitescript.md` (projeto-claudeai) | parcial |
 
+| 045 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_4387172495.html | Esqueletos SuiteScript 2.1 por tipo de script | claude-code | Skill com esqueletos mínimos (User Event, Scheduled, Map/Reduce, RESTlet) e entry points de Suitelet/Client, apontando as páginas oficiais; sem tags inventadas. | `claude/skills/modelos-suitescript-21/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **045**.
+Próximo número livre: **046**.

@@ -219,6 +219,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **042** — `modernize-with-proof` guide skill (official plugin; pilot; executable proof).
 - **043** — `verify-in-sandbox` guide skill (package 3.0.0 from Dec 9, single author, not audited; installs nothing).
 - **044** — `claude-app/projetos/instrucoes-conversao-suitescript.md` (first item in `projetos/`; knowledge limits not read).
+- **045** — `suitescript-21-templates` skill (own skeletons; tags and entry points per official pages).
 
 ## How to resume a session
 

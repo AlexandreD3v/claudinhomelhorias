@@ -56,6 +56,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/042-plugin-code-modernization.md`](../fontes/042-plugin-code-modernization.md) | [`sources/042-code-modernization-plugin.md`](sources/042-code-modernization-plugin.md) |
 | [`fontes/043-suitescript-verify.md`](../fontes/043-suitescript-verify.md) | [`sources/043-suitescript-verify.md`](sources/043-suitescript-verify.md) |
 | [`fontes/044-projeto-claudeai-conversao.md`](../fontes/044-projeto-claudeai-conversao.md) | [`sources/044-claudeai-conversion-project.md`](sources/044-claudeai-conversion-project.md) |
+| [`fontes/045-oracle-modelos-por-tipo-de-script.md`](../fontes/045-oracle-modelos-por-tipo-de-script.md) | [`sources/045-oracle-script-type-templates.md`](sources/045-oracle-script-type-templates.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

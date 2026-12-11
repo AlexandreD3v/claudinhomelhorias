@@ -76,6 +76,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 042 | skill | `modernizar-com-prova` | `modernize-with-proof` |
 | 043 | skill | `verificar-em-sandbox` | `verify-in-sandbox` |
 | 044 | projeto do app | `projetos/instrucoes-conversao-suitescript.md` | `projects/suitescript-conversion-instructions.md` |
+| 045 | skill | `modelos-suitescript-21` | `suitescript-21-templates` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -620,6 +621,17 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 - **Invocar:** converse dentro do Projeto.
 - **Testar:** peça a conversão de um script 1.0 curto e confira se a resposta segue as regras (tipo, limite, lista de APIs, o que testar). Ainda não testado na sessão; a fonte está `parcial`.
 
+## Fonte 045 — esqueletos SuiteScript 2.1 por tipo
+
+- **O que faz:** a skill `modelos-suitescript-21` dá esqueletos mínimos com as tags e entry points válidos por tipo de script.
+- **Instalar (usuario):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/claude/skills/modelos-suitescript-21" ~/.claude/skills/
+  ```
+- **Invocar:** `/modelos-suitescript-21` ou deixe o Claude chamar ao criar um script.
+- **Testar:** peça um Map/Reduce novo e confira as tags e os quatro entry points; faça upload no sandbox. Ainda não testado na sessão; a fonte está `parcial`.
+
 ## Ferramentas do próprio repositório
 
 Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuario) e `extrator-fonte` (subagente, usuario) processam um link novo seguindo o [guia](GUIA-ANALISE-SITE.md): instale com `cp -R "$REPO/claude/skills/processar-fonte" ~/.claude/skills/` e `cp "$REPO/claude/agents/extrator-fonte.md" ~/.claude/agents/`, e invoque com `/processar-fonte <url>` no checkout deste repositório. O estilo `conciso-ptbr` (usuario) vai para `~/.claude/output-styles/` e se liga com `/output-style` ou `"outputStyle": "conciso-ptbr"` no settings.
@@ -628,7 +640,7 @@ Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuari
 
 Objetivo: ver, no seu uso, se a versão em inglês gasta menos contexto ou é seguida melhor que a em português. Não há número oficial sobre isso; é preciso medir.
 
-**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `delegar-e-revisar`/`delegate-and-review`, `desviar-io-pesado`/`offload-heavy-io`, `usar-plugin-suitecloud`/`use-suitecloud-plugin`, `converter-suitescript-21`/`convert-suitescript-21`, `onde-persistir-instrucoes`/`where-to-persist-instructions`, `revisar-governanca-suitescript`/`review-suitescript-governance`, `testar-suitescript-jest`/`test-suitescript-jest`, `ci-suitecloud-github`/`suitecloud-github-ci`, `revisar-pr-com-claude-action`/`review-pr-with-claude-action`, `modernizar-com-prova`/`modernize-with-proof`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
+**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `delegar-e-revisar`/`delegate-and-review`, `desviar-io-pesado`/`offload-heavy-io`, `usar-plugin-suitecloud`/`use-suitecloud-plugin`, `converter-suitescript-21`/`convert-suitescript-21`, `onde-persistir-instrucoes`/`where-to-persist-instructions`, `revisar-governanca-suitescript`/`review-suitescript-governance`, `testar-suitescript-jest`/`test-suitescript-jest`, `ci-suitecloud-github`/`suitecloud-github-ci`, `revisar-pr-com-claude-action`/`review-pr-with-claude-action`, `modernizar-com-prova`/`modernize-with-proof`, `modelos-suitescript-21`/`suitescript-21-templates`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # só os artefatos pt-BR instalados aqui
