@@ -256,6 +256,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **M14** — `measurement/eval-builder.md` guide (Recall/Noise; subscription, telemetry, quota).
 - **M12** — `measure-improvements-in-the-app` app guide (no verified app telemetry; rubric + M3 grader).
 - **M10** — `measure-improvement` / `medir-melhoria` skill (metric per group; warns before using quota).
+- **M11** — `templates/measurement.md` template, `measurement/results/` and a "Measurement" section in `templates/source.md`.
 
 ## How to resume a session
 

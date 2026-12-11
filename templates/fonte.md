@@ -41,6 +41,14 @@ Se o site afirmar um caminho ou frontmatter diferente do oficial, descreva aqui.
 
 Se esta página discordar de outra fonte (oficial ou não), descreva **os dois lados** aqui, sem escolher silenciosamente. Uma recomendação (por exemplo, seguir a doc oficial vigente) pode aparecer, mas os dois lados permanecem visíveis.
 
+## Medição
+
+Preencha depois de medir (kit da fonte 066; modelo em `templates/medicao.md`). Vira a coluna `Medição` do índice.
+
+- **Veredito:** não medido | ajuda | neutro | piora | inconclusivo | não mensurável (motivo)
+- **Métrica e resultado:** (ex.: nlapi residual mediana 3 → 0 em 7 de 8 scripts)
+- **Registro:** link para `medicao/resultados/…`
+
 ## Pendências
 
 O que ficou para depois, se o status não for `publicado` (teste no Claude Code ou no app Claude, push no GitHub, captura incompleta, etc.).

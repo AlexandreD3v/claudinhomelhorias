@@ -39,3 +39,4 @@ Every artifact ships in pt-BR (`claude/`, `claude-app/`) and en-US (`en-us/claud
 | [`hook-settings.md`](hook-settings.md) + [`hook-settings.json`](hook-settings.json) | same names | `hooks` block to merge into settings |
 | [`mcp.md`](mcp.md) + [`mcp.json`](mcp.json) | same names | Skeleton of a project `.mcp.json` or a note for `~/.claude.json` |
 | [`claude-app-artifact.md`](claude-app-artifact.md) | `artefato-claude-app.md` | Guide, project instruction, style, prompt or setting in `en-us/claude-app/<subfolder>/` |
+| [`measurement.md`](measurement.md) | `medicao.md` | Record of one measurement in `measurement/results/` (source 066) |

@@ -44,6 +44,14 @@ If the site states a path or frontmatter different from the official one, descri
 
 If this page disagrees with another source (official or not), describe **both sides** here, without silently choosing. A recommendation (for example, follow the current official docs) may appear, but both sides stay visible.
 
+## Measurement
+
+Fill in after measuring (source 066 kit; template in `templates/measurement.md`). It becomes the index `Medição` column.
+
+- **Verdict:** not measured | helps | neutral | worse | inconclusive | not measurable (reason)
+- **Metric and result:** (e.g. median residual nlapi 3 → 0 in 7 of 8 scripts)
+- **Record:** link to `measurement/results/…`
+
 ## Open items
 
 What is left for later, if the status is not `publicado` (test in Claude Code or the Claude app, GitHub push, incomplete capture, etc.).

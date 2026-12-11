@@ -255,6 +255,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **M14** — guia `medicao/eval-builder.md` (Recall/Noise; assinatura, telemetria, cota).
 - **M12** — guia do app `medir-melhorias-no-app` (sem telemetria do app verificada; rubrica + avaliador M3).
 - **M10** — skill `medir-melhoria` / `measure-improvement` (métrica por grupo; avisa antes de gastar cota).
+- **M11** — modelo `templates/medicao.md`, `medicao/resultados/` e seção "Medição" em `templates/fonte.md`.
 
 ## Como retomar uma sessão
 

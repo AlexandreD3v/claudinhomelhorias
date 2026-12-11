@@ -39,3 +39,4 @@ Os modelos ficam em pt-BR. Ao gravar um artefato, grave também o espelho en-US 
 | [`hook-settings.md`](hook-settings.md) + [`hook-settings.json`](hook-settings.json) | Bloco `hooks` para mesclar em settings |
 | [`mcp.md`](mcp.md) + [`mcp.json`](mcp.json) | Esqueleto de `.mcp.json` de projeto ou nota para `~/.claude.json` |
 | [`artefato-claude-app.md`](artefato-claude-app.md) | Guia, instrução de projeto, estilo, prompt ou configuração em `claude-app/<subpasta>/` |
+| [`medicao.md`](medicao.md) | Registro de uma medição em `medicao/resultados/` (fonte 066) |

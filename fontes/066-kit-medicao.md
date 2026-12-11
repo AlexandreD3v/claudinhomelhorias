@@ -73,6 +73,7 @@ Cada item tem espelho en-US (nomes em [`USO.md`](../USO.md)).
 - **M14** — [`medicao/eval-builder.md`](../medicao/eval-builder.md) (projeto; Recall/Noise do `/code-review`; exige assinatura e telemetria; gasta cota)
 - **M12** — [`claude-app/guias/medir-melhorias-no-app.md`](../claude-app/guias/medir-melhorias-no-app.md) (app-claude; protocolo com 3 scripts do corpus, avaliador M3 e rubrica manual)
 - **M10** — [`claude/skills/medir-melhoria/SKILL.md`](../claude/skills/medir-melhoria/SKILL.md) (usuario; métrica por grupo de fontes, sinal rápido, A/B, registro)
+- **M11** — [`templates/medicao.md`](../templates/medicao.md), [`medicao/resultados/`](../medicao/resultados/README.md) com `RESUMO.md`, e a seção "Medição" em [`templates/fonte.md`](../templates/fonte.md) (repo)
 
 ## Conflitos
 

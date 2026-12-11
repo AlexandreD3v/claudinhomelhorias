@@ -110,6 +110,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | guide (M14) | `measurement/eval-builder.md` | `medicao/eval-builder.md` |
 | 066 | app guide (M12) | `guides/measure-improvements-in-the-app.md` | `guias/medir-melhorias-no-app.md` |
 | 066 | skill (M10) | `measure-improvement` | `medir-melhoria` |
+| 066 | template (M11) | `templates/measurement.md` | `templates/medicao.md` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -1036,6 +1037,13 @@ python3 "$REPO/en-us/measurement/collect-transcripts.py" --dir "$T"
 - **Install (user):** `cp -R "$REPO/en-us/claude/skills/measure-improvement" ~/.claude/skills/`.
 - **Invoke:** `/measure-improvement 022` or ask "is this helping?".
 - **Test:** `/measure-improvement 036` should propose adherence/retention as the metric, mention `events.jsonl` and the 038 log, and ask before running the harness. Not tested.
+
+### M11 — measurement template and results
+
+- **What it does:** `templates/measurement.md` standardizes each measurement (hypothesis, arms, baseline used, N, cost, result, verdict, threats); `measurement/results/` keeps the files and `SUMMARY.md`; `templates/source.md` gained the "Measurement" section.
+- **Install (repo):** already in the repository.
+- **Invoke:** copy the template to `measurement/results/YYYY-MM-DD-NNN-slug.md` after each measurement.
+- **Test:** `grep -c "^## Measurement" "$REPO/en-us/templates/source.md"` should print `1` and `ls "$REPO/en-us/measurement/results"` should list `README.md` and `SUMMARY.md`. Tested in this session.
 
 ## The repository's own tools
 

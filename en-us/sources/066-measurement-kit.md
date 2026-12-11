@@ -74,6 +74,7 @@ Each item has a pt-BR original (names in [`USAGE.md`](../USAGE.md)).
 - **M14** — [`en-us/measurement/eval-builder.md`](../measurement/eval-builder.md) (project; `/code-review` Recall/Noise; needs a subscription and telemetry; uses quota)
 - **M12** — [`en-us/claude-app/guides/measure-improvements-in-the-app.md`](../claude-app/guides/measure-improvements-in-the-app.md) (app-claude; protocol with 3 corpus scripts, the M3 grader and a manual rubric)
 - **M10** — [`en-us/claude/skills/measure-improvement/SKILL.md`](../claude/skills/measure-improvement/SKILL.md) (user; metric per source group, quick signal, A/B, record)
+- **M11** — [`en-us/templates/measurement.md`](../templates/measurement.md), [`en-us/measurement/results/`](../measurement/results/README.md) with `SUMMARY.md`, and the "Measurement" section in [`en-us/templates/source.md`](../templates/source.md) (repo)
 
 ## Conflicts
 

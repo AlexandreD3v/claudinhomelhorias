@@ -110,6 +110,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | guia (M14) | `medicao/eval-builder.md` | `measurement/eval-builder.md` |
 | 066 | guia do app (M12) | `guias/medir-melhorias-no-app.md` | `guides/measure-improvements-in-the-app.md` |
 | 066 | skill (M10) | `medir-melhoria` | `measure-improvement` |
+| 066 | modelo (M11) | `templates/medicao.md` | `templates/measurement.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -1036,6 +1037,13 @@ python3 "$REPO/medicao/coletar-transcritos.py" --dir "$T"
 - **Instalar (usuario):** `cp -R "$REPO/claude/skills/medir-melhoria" ~/.claude/skills/`.
 - **Invocar:** `/medir-melhoria 022` ou pergunte "isso está ajudando?".
 - **Testar:** `/medir-melhoria 036` deve propor aderência/retenção como métrica, citar `eventos.jsonl` e o log da 038, e perguntar antes de rodar o harness. Não testado.
+
+### M11 — modelo de medição e resultados
+
+- **O que faz:** `templates/medicao.md` padroniza cada medição (hipótese, braços, linha de base usada, N, custo, resultado, veredito, ameaças); `medicao/resultados/` guarda os arquivos e o `RESUMO.md`; `templates/fonte.md` ganhou a seção "Medição".
+- **Instalar (repo):** já está no repositório.
+- **Invocar:** copiar o modelo para `medicao/resultados/AAAA-MM-DD-NNN-slug.md` depois de cada medição.
+- **Testar:** `grep -c "^## Medição" "$REPO/templates/fonte.md"` deve dar `1` e `ls "$REPO/medicao/resultados"` deve listar `README.md` e `RESUMO.md`. Testado nesta sessão.
 
 ## Ferramentas do próprio repositório
 
