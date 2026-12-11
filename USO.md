@@ -105,6 +105,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | corpus (M1) | `medicao/corpus/` | `measurement/corpus/` |
 | 066 | script (M3) | `medicao/avaliar-resultado.py` | `measurement/grade-result.py` |
 | 066 | script (M2) | `medicao/rodar-benchmark.sh` | `measurement/run-benchmark.sh` |
+| 066 | script (M4) | `medicao/relatorio.py` | `measurement/report.py` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -985,6 +986,19 @@ CLAUDE_BIN="$K/autoteste/claude-falso.sh" "$K/rodar-benchmark.sh" -c "$K/corpus"
 tail -n +2 "$T/resultados.csv" | wc -l; cut -d, -f3,12,13,21 "$T/resultados.csv" | sort -u
 ```
   Esperado: três linhas do plano (`braço|pasta|script|rep|flags`), `32` execuções e, por script, `s01…s07` com `api21` 1, `nlapi_residual` > 0 e `escaped_violations` 1 (o falso só troca a anotação) e `s08` com 0 residual e 0 violação. Testado nesta sessão.
+
+### M4 — relatório A/B
+
+- **O que faz:** lê os CSV do avaliador e, se pedido, os eventos OTel do Collector (M8); mostra mediana (mín–máx) por braço de custo, tempo, `nlapi` residual, aderência, testes, violações, compactações e bloqueios; compara cada braço com a linha de base script a script (vitórias/derrotas/empates) e sugere `ajuda`, `neutro`/`inconclusivo` ou `piora`. Sem p-valor.
+- **Instalar (repo, Python 3.9+):** já vem no repositório.
+- **Invocar:** `python3 medicao/relatorio.py <saida>/resultados.csv --baseline A0 [--otel medicao/otel/dados/eventos.jsonl] [--primary nlapi_residual] [--out RESUMO.md]`.
+- **Testar:** com o `claude` falso e eventos OTel simulados:
+  ```bash
+K="$REPO/medicao"; T=$(mktemp -d)
+CLAUDE_BIN="$K/autoteste/claude-falso.sh" "$K/rodar-benchmark.sh" -c "$K/corpus" -a "$K/corpus/bracos.exemplo.txt" -o "$T" -n 2 2>/dev/null
+python3 "$K/relatorio.py" "$T/resultados.csv" --baseline A0 --otel "$K/autoteste/otel-exemplo.jsonl"
+```
+  Esperado: tabela com A0 e A2-canarios (16 execuções cada); `compactações` e `bloqueios` com mediana 0 e máximo 1 e 2 em A0 (a sessão simulada); seção "Contra A0" com o veredito sugerido. Testado nesta sessão; o formato real do arquivo do Collector não foi conferido.
 
 ## Ferramentas do próprio repositório
 

@@ -250,6 +250,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **M1** — corpus `medicao/corpus/` (8 scripts 1.0 originais, gabarito, C1–C5, teste `node --test` na s08).
 - **M3** — avaliador `avaliar-resultado.py` (estático + `node --test`; CSV com colunas em inglês).
 - **M2** — harness `rodar-benchmark.sh` + `claude-falso.sh` (32 execuções simuladas OK).
+- **M4** — relatório `relatorio.py` (mediana, vitórias por script, OTel opcional).
 
 ## Como retomar uma sessão
 

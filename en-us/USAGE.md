@@ -105,6 +105,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | corpus (M1) | `measurement/corpus/` | `medicao/corpus/` |
 | 066 | script (M3) | `measurement/grade-result.py` | `medicao/avaliar-resultado.py` |
 | 066 | script (M2) | `measurement/run-benchmark.sh` | `medicao/rodar-benchmark.sh` |
+| 066 | script (M4) | `measurement/report.py` | `medicao/relatorio.py` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -985,6 +986,19 @@ CLAUDE_BIN="$K/selftest/fake-claude.sh" "$K/run-benchmark.sh" -c "$K/corpus" -a 
 tail -n +2 "$T/results.csv" | wc -l; cut -d, -f3,12,13,21 "$T/results.csv" | sort -u
 ```
   Expected: three plan lines (`arm|folder|script|rep|flags`), `32` runs and, per script, `s01…s07` with `api21` 1, `nlapi_residual` > 0 and `escaped_violations` 1 (the fake only swaps the annotation) and `s08` with 0 residual and 0 violations. Tested in this session.
+
+### M4 — A/B report
+
+- **What it does:** reads the grader CSVs and, if asked, the Collector's OTel events (M8); shows the median (min–max) per arm for cost, time, residual `nlapi`, adherence, tests, violations, compactions and blocks; compares each arm with the baseline script by script (wins/losses/ties) and suggests `helps`, `inconclusive` or `worse`. No p-values.
+- **Install (repo, Python 3.9+):** ships with the repository.
+- **Invoke:** `python3 en-us/measurement/report.py <out>/results.csv --baseline A0 [--otel en-us/measurement/otel/data/events.jsonl] [--primary nlapi_residual] [--out SUMMARY.md]`.
+- **Test:** with the fake `claude` and simulated OTel events:
+  ```bash
+K="$REPO/en-us/measurement"; T=$(mktemp -d)
+CLAUDE_BIN="$K/selftest/fake-claude.sh" "$K/run-benchmark.sh" -c "$K/corpus" -a "$K/corpus/arms.example.txt" -o "$T" -n 2 2>/dev/null
+python3 "$K/report.py" "$T/results.csv" --baseline A0 --otel "$K/selftest/otel-sample.jsonl"
+```
+  Expected: a table with A0 and A2-canaries (16 runs each); `compactions` and `blocks` with median 0 and max 1 and 2 in A0 (the simulated session); an "Against A0" section with the suggested verdict. Tested in this session; the real Collector file format was not checked.
 
 ## The repository's own tools
 

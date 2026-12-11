@@ -68,6 +68,7 @@ Cada item tem espelho en-US (nomes em [`USO.md`](../USO.md)).
 - **M1** — [`medicao/corpus/`](../medicao/corpus/README.md) (repo; 8 scripts 1.0 originais, `gabarito.json`, prompt padrão, regras-canário C1–C5, braços de exemplo, teste `node --test` da s08)
 - **M3** — [`medicao/avaliar-resultado.py`](../medicao/avaliar-resultado.py) (repo; avaliador) e [`medicao/autoteste/lib_calc_21.js`](../medicao/autoteste/lib_calc_21.js) (conversão de referência da s08, para autoteste)
 - **M2** — [`medicao/rodar-benchmark.sh`](../medicao/rodar-benchmark.sh) (repo; harness A/B) e [`medicao/autoteste/claude-falso.sh`](../medicao/autoteste/claude-falso.sh) (teste sem API)
+- **M4** — [`medicao/relatorio.py`](../medicao/relatorio.py) (repo; mediana e faixa por braço, vitórias por script, compactações e bloqueios do OTel, veredito sugerido)
 
 ## Conflitos
 
