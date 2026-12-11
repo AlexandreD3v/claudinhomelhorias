@@ -31,3 +31,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`check-suitescript-compat`](check-suitescript-compat/SKILL.md) (`checar-compat-suitescript`) — guide to the `eslint-plugin-suitescript-compat` plugin (0.x, not audited; installs nothing; on demand) (destination: user; source 030).
 - [`test-suitescript-jest`](test-suitescript-jest/SKILL.md) (`testar-suitescript-jest`) — Jest tests with the official `@oracle/suitecloud-unit-testing` stubs (UPL, only linked; Node 22 × 24) (destination: user; source 031).
 - [`suitecloud-github-ci`](suitecloud-github-ci/SKILL.md) (`ci-suitecloud-github`) — guide + GitHub Actions template for SDF with official M2M, sandbox only (destination: user; workflow in project; source 033).
+- [`validate-suitecloud-project`](validate-suitecloud-project/SKILL.md) (`validar-projeto-suitecloud`) — runs `project:validate --json` on the sandbox only when called (destination: user; source 034).

@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 11, 2026, 18:21 (America/Sao_Paulo).
+Last updated: December 11, 2026, 18:23 (America/Sao_Paulo).
 
 ## Goal
 
@@ -208,6 +208,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **031** — `test-suitescript-jest` skill (official UPL stubs only linked; Node 22 × 24 conflict recorded).
 - **032** — `protect-compiled-js` hook (only with `tsconfig.json`; blocks compiled `.js`). Tested with simulated JSON: 3/3.
 - **033** — `suitecloud-github-ci` skill + `workflow-template.yml` (official M2M; server-side validate in CLI 4.0; `.suitecoud-sdk` typo recorded).
+- **034** — on-demand `validate-suitecloud-project` skill (`disable-model-invocation: true`; server-side validate in CLI 4.0).
 
 ## How to resume a session
 

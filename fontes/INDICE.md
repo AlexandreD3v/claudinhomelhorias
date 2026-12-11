@@ -72,6 +72,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 033 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_94164947835.html | CI SuiteCloud no GitHub Actions (M2M) | claude-code | Skill + modelo de workflow: Jest, ESLint, `project:validate --json` (no servidor no CLI 4.0) e `deploy --dryrun`, com M2M oficial, só sandbox. Registra o typo `.suitecoud-sdk` da página. | `claude/skills/ci-suitecloud-github/SKILL.md` (usuario); `modelo-workflow.yml` (projeto) | parcial |
 
+| 034 | 2026-12-11 17:59 | https://code.claude.com/docs/en/skills | Validar projeto SuiteCloud sob demanda | claude-code | Skill `disable-model-invocation: true` que roda `project:validate --json` (no servidor no CLI 4.0) com auth ID de sandbox e resume os erros. | `claude/skills/validar-projeto-suitecloud/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **034**.
+Próximo número livre: **035**.

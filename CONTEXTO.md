@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 11 de dezembro de 2026, 18:21 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 18:23 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -207,6 +207,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **031** — skill `testar-suitescript-jest` (stubs oficiais UPL só apontados; conflito Node 22 × 24 registrado).
 - **032** — hook `proteger-js-compilado` (só com `tsconfig.json`; bloqueia `.js` compilado). Testado com JSON simulado: 3/3.
 - **033** — skill `ci-suitecloud-github` + `modelo-workflow.yml` (M2M oficial; validate no servidor no CLI 4.0; typo `.suitecoud-sdk` registrado).
+- **034** — skill `validar-projeto-suitecloud` sob demanda (`disable-model-invocation: true`; validate no servidor no CLI 4.0).
 
 ## Como retomar uma sessão
 

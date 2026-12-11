@@ -65,6 +65,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 031 | skill | `test-suitescript-jest` | `testar-suitescript-jest` |
 | 032 | hook | `hooks/protect-compiled-js.sh`, `protect-compiled-js-block.json` | `hooks/proteger-js-compilado.sh`, `bloco-proteger-js-compilado.json` |
 | 033 | skill | `suitecloud-github-ci` (with `workflow-template.yml`) | `ci-suitecloud-github` (com `modelo-workflow.yml`) |
+| 034 | skill | `validate-suitecloud-project` | `validar-projeto-suitecloud` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -481,6 +482,17 @@ The English names differ on purpose: both versions can be installed together in 
   Workflow: `mkdir -p .github/workflows && cp "$REPO/en-us/claude/skills/suitecloud-github-ci/workflow-template.yml" .github/workflows/suitecloud-ci.yml`, then create the `SUITECLOUD_CI_PASSKEY` and `SUITECLOUD_CREDENTIALS_P12_B64` secrets (sandbox).
 - **Invoke:** `/suitecloud-github-ci`.
 - **Test:** open a PR in a test repository and watch the steps; `actionlint` helps check the YAML. Not yet tested in a session; the source is `parcial`.
+
+## Source 034 — validate SuiteCloud project on demand
+
+- **What it does:** the `validate-suitecloud-project` skill runs only when called; it confirms the sandbox auth ID, runs `project:validate --json` and summarizes errors.
+- **Install (user):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/en-us/claude/skills/validate-suitecloud-project" ~/.claude/skills/
+  ```
+- **Invoke:** `/validate-suitecloud-project` (Claude does not call it on its own).
+- **Test:** on an SDF project with a sandbox auth ID, call the skill and compare the summary with the raw JSON. Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 

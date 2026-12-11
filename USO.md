@@ -65,6 +65,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 031 | skill | `testar-suitescript-jest` | `test-suitescript-jest` |
 | 032 | hook | `hooks/proteger-js-compilado.sh`, `bloco-proteger-js-compilado.json` | `hooks/protect-compiled-js.sh`, `protect-compiled-js-block.json` |
 | 033 | skill | `ci-suitecloud-github` (com `modelo-workflow.yml`) | `suitecloud-github-ci` (with `workflow-template.yml`) |
+| 034 | skill | `validar-projeto-suitecloud` | `validate-suitecloud-project` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -481,6 +482,17 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   Workflow: `mkdir -p .github/workflows && cp "$REPO/claude/skills/ci-suitecloud-github/modelo-workflow.yml" .github/workflows/suitecloud-ci.yml`, depois crie os secrets `SUITECLOUD_CI_PASSKEY` e `SUITECLOUD_CREDENTIALS_P12_B64` (sandbox).
 - **Invocar:** `/ci-suitecloud-github`.
 - **Testar:** abra um PR num repositório de teste e veja os passos; `actionlint` ajuda a checar o YAML. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 034 — validar projeto SuiteCloud sob demanda
+
+- **O que faz:** a skill `validar-projeto-suitecloud` só roda quando chamada; confirma o auth ID de sandbox, roda `project:validate --json` e resume os erros.
+- **Instalar (usuario):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/claude/skills/validar-projeto-suitecloud" ~/.claude/skills/
+  ```
+- **Invocar:** `/validar-projeto-suitecloud` (o Claude não chama sozinho).
+- **Testar:** num projeto SDF com auth ID de sandbox, chame a skill e confira o resumo contra o JSON bruto. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 
