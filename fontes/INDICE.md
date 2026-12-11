@@ -58,6 +58,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 026 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N3351480.html | Governança SuiteScript (usage units): skill + regra | claude-code | Checklist que manda consultar as tabelas oficiais de limites e custo por API, evita load/save em laço, usa Map/Reduce e tempos-alvo; regra curta com `paths`. | `claude/skills/revisar-governanca-suitescript/SKILL.md` (usuario); `claude/rules/governanca-suitescript.md` (projeto) | parcial |
 
+| 027 | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Subagente revisor de governança (somente leitura) | claude-code | Subagente `Read, Grep, Glob` que devolve tabela de riscos de unidades consultando as tabelas oficiais; triagem, não substitui teste com volume. | `claude/agents/revisor-governanca.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **027**.
+Próximo número livre: **028**.

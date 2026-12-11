@@ -58,6 +58,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 025 | settings | `settings/deny-netsuite-mcp-writes.example.json` | `settings/negar-escrita-mcp-netsuite.exemplo.json` |
 | 026 | skill | `review-suitescript-governance` | `revisar-governanca-suitescript` |
 | 026 | rule | `rules/suitescript-governance-rules.md` | `rules/governanca-suitescript.md` |
+| 027 | subagent | `governance-reviewer` | `revisor-governanca` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -376,6 +377,17 @@ The English names differ on purpose: both versions can be installed together in 
   Rule: `mkdir -p .claude/rules && cp "$REPO/en-us/claude/rules/suitescript-governance-rules.md" .claude/rules/` (adjust the `paths`).
 - **Invoke:** `/review-suitescript-governance path/to/script.js`, or let Claude call it while converting.
 - **Test:** ask for a review of a script with `record.load` + `save` in a loop and check the skill points to `submitFields`/Map/Reduce and cites the table. Not yet tested in a session; the source is `parcial`.
+
+## Source 027 — governance reviewer subagent
+
+- **What it does:** the `governance-reviewer` subagent reads the converted script and returns a unit-risk table. It does not edit (only `Read, Grep, Glob`).
+- **Install (user):**
+  ```bash
+  mkdir -p ~/.claude/agents
+  cp "$REPO/en-us/claude/agents/governance-reviewer.md" ~/.claude/agents/
+  ```
+- **Invoke:** "use governance-reviewer on FileCabinet/SuiteScripts/x.js" or `/agents`.
+- **Test:** on a script with `record.load` in a loop, check the table flags the line and cites the official table. Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 

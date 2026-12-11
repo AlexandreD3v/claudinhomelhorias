@@ -58,6 +58,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [026](026-oracle-suitescript-governance.md) | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N3351480.html | SuiteScript governance (usage units): skill + rule | claude-code | A checklist that sends you to the official limits and API cost tables, avoids load/save in loops, uses Map/Reduce and target times; a short `paths` rule. | `en-us/claude/skills/review-suitescript-governance/SKILL.md` (user); `en-us/claude/rules/suitescript-governance-rules.md` (project) | parcial |
 
+| [027](027-governance-reviewer-subagent.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Governance reviewer subagent (read-only) | claude-code | A `Read, Grep, Glob` subagent that returns a unit-risk table using the official tables; triage, not a substitute for a volume test. | `en-us/claude/agents/governance-reviewer.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **027** (same numbering in both languages).
+Next free number: **028** (same numbering in both languages).

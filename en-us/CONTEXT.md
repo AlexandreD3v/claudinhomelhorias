@@ -201,6 +201,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **024** — `block-suitecloud-deploy` hook (deploy only with `--dryrun`; upload and setup blocked; deny for upload/setup). Tested with simulated JSON: 6/6.
 - **025** — **inactive** `deny-netsuite-mcp-writes` fragment (fake server); `ns_*` names from a community source, confirm with `/mcp`.
 - **026** — `review-suitescript-governance` skill + `suitescript-governance-rules` rule (official limits/cost/performance tables; no numbers from memory).
+- **027** — `governance-reviewer` subagent (read-only, unit-risk table).
 
 ## How to resume a session
 

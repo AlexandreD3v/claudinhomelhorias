@@ -38,6 +38,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/024-bloquear-deploy-suitecloud.md`](../fontes/024-bloquear-deploy-suitecloud.md) | [`sources/024-block-suitecloud-deploy.md`](sources/024-block-suitecloud-deploy.md) |
 | [`fontes/025-negar-escrita-mcp-netsuite.md`](../fontes/025-negar-escrita-mcp-netsuite.md) | [`sources/025-deny-netsuite-mcp-writes.md`](sources/025-deny-netsuite-mcp-writes.md) |
 | [`fontes/026-oracle-governanca-suitescript.md`](../fontes/026-oracle-governanca-suitescript.md) | [`sources/026-oracle-suitescript-governance.md`](sources/026-oracle-suitescript-governance.md) |
+| [`fontes/027-subagente-revisor-governanca.md`](../fontes/027-subagente-revisor-governanca.md) | [`sources/027-governance-reviewer-subagent.md`](sources/027-governance-reviewer-subagent.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

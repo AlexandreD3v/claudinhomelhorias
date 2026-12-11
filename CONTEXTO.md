@@ -200,6 +200,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **024** — hook `bloquear-deploy-suitecloud` (deploy só com `--dryrun`; upload e setup bloqueados; deny para upload/setup). Testado com JSON simulado: 6/6.
 - **025** — fragmento `negar-escrita-mcp-netsuite` **inativo** (servidor de mentira); nomes `ns_*` de fonte comunitária, confirmar com `/mcp`.
 - **026** — skill `revisar-governanca-suitescript` + regra `governanca-suitescript` (tabelas oficiais de limites/custo/desempenho; sem números de memória).
+- **027** — subagente `revisor-governanca` (somente leitura, tabela de riscos de unidades).
 
 ## Como retomar uma sessão
 

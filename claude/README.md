@@ -8,7 +8,7 @@ Espelho do layout `.claude/` do Claude Code, mais um `CLAUDE.md` starter para co
 | [`snippets/`](snippets/) | Trechos para fundir num `CLAUDE.md` existente | `compartilhar-agents-md`, `claude-md-conversao-suitescript` (022) |
 | [`skills/`](skills/) | `.claude/skills/` ou `~/.claude/skills/` | `processar-fonte`, `usar-opusplan`, `usar-code-mode`, `enxugar-contexto`, `registrar-handoff`, `delegar-e-revisar`, `desviar-io-pesado`, `usar-plugin-suitecloud`, `converter-suitescript-21`, `onde-persistir-instrucoes`, `revisar-governanca-suitescript` |
 | [`commands/`](commands/) | `.claude/commands/` (formato legado) | Só o README com exemplo; prefira skills |
-| [`agents/`](agents/) | `.claude/agents/` ou `~/.claude/agents/` | Subagentes `extrator-fonte`, `leitor-barato`, `gerador-boilerplate` |
+| [`agents/`](agents/) | `.claude/agents/` ou `~/.claude/agents/` | Subagentes `extrator-fonte`, `leitor-barato`, `gerador-boilerplate`, `revisor-governanca` (027) |
 | [`hooks/`](hooks/) | Scripts referenciados por `hooks` no settings | Exemplo mínimo, `proteger-arquivos` (011), `bloquear-leitura-grande` e `bloquear-cat-grande` (019), `bloquear-nlapi-em-21` (022), `bloquear-deploy-suitecloud` (024) |
 | [`settings/`](settings/) | `.claude/settings.json` ou `~/.claude/settings.json` | Exemplo para mesclar, não para copiar por cima; `negar-escrita-mcp-netsuite` (025, inativo) |
 | [`rules/`](rules/) | `.claude/rules/` | README com o formato; `regras-suitescript-21` (022), `governanca-suitescript` (026) |
