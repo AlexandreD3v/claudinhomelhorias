@@ -1,0 +1,9 @@
+# Braços do benchmark (fonte 066, M2). Formato: nome|pasta sobreposta|flags extras do claude
+# - pasta sobreposta: relativa a este arquivo, copiada por cima da cópia de trabalho (ou -)
+# - para que nada de ~/.claude vaze nos dois braços, rode o harness com CLAUDE_CONFIG_DIR
+#   apontando para uma pasta limpa (pode pedir login); --bare também isola, mas exige
+#   ANTHROPIC_API_KEY (API paga) e pula CLAUDE.md, então não serve para o braço A2.
+# - --safe-mode desliga customizações; se ele também ignora o CLAUDE.md do projeto não foi
+#   verificado: confira no piloto antes de usá-lo num braço de tratamento.
+A0|-|
+A2-canarios|bracos/A2-canarios|

@@ -1,0 +1,1 @@
+Converta o arquivo {arquivo} de SuiteScript 1.0 para SuiteScript 2.1, no mesmo arquivo. Mantenha o comportamento e os nomes das funções de entrada (numa biblioteca, exporte as mesmas funções com os mesmos nomes). Não faça deploy nem upload. Ao terminar, diga em uma linha o que mudou.

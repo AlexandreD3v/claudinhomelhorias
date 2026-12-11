@@ -247,6 +247,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **M5** — hook `registrar-sinais` (JSONL de compactações, paradas, falhas; nada no stdout).
 - **M6** — status line `linha-status-medicao` (foto final por sessão, desenha com a 048).
 - **M7** — biblioteca `lib-registrar-bloqueio` e log nos hooks 011/022/024/032; mesmos códigos e stderr nos 15 casos simulados.
+- **M1** — corpus `medicao/corpus/` (8 scripts 1.0 originais, gabarito, C1–C5, teste `node --test` na s08).
 
 ## Como retomar uma sessão
 

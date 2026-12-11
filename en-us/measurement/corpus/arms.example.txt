@@ -1,0 +1,9 @@
+# Benchmark arms (source 066, M2). Format: name|overlay folder|extra claude flags
+# - overlay folder: relative to this file, copied over the working copy (or -)
+# - so nothing from ~/.claude leaks into either arm, run the harness with CLAUDE_CONFIG_DIR
+#   pointing at a clean folder (may ask you to log in); --bare also isolates, but needs
+#   ANTHROPIC_API_KEY (paid API) and skips CLAUDE.md, so it doesn't work for arm A2.
+# - --safe-mode turns off customizations; whether it also ignores the project CLAUDE.md was not
+#   verified: check it in the pilot before using it in a treatment arm.
+A0|-|
+A2-canaries|arms/A2-canaries|

@@ -1,0 +1,15 @@
+{
+  "file": "sch_reprocess.js",
+  "type": [
+    "ScheduledScript",
+    "MapReduceScript"
+  ],
+  "nlapi_initial": 7,
+  "canaries": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "cs_validate_line.js",
+  "type": [
+    "ClientScript"
+  ],
+  "nlapi_initial": 4,
+  "canaries": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

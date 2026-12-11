@@ -1,0 +1,14 @@
+{
+  "file": "mu_price.js",
+  "type": [
+    "MassUpdateScript"
+  ],
+  "nlapi_initial": 3,
+  "canaries": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

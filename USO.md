@@ -102,6 +102,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | hook (M5) | `hooks/registrar-sinais.sh`, `hooks/bloco-registrar-sinais.json` | `hooks/log-signals.sh`, `hooks/log-signals-block.json` |
 | 066 | status line (M6) | `statusline/linha-status-medicao.sh` | `statusline/status-line-measure.sh` |
 | 066 | hook (M7, biblioteca) | `hooks/lib-registrar-bloqueio.sh` | `hooks/lib-log-block.sh` |
+| 066 | corpus (M1) | `medicao/corpus/` | `measurement/corpus/` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -940,6 +941,19 @@ cat "$T/.claude/medicao/bloqueios.tsv"
 S=$(mktemp -d); cp "$H" "$S/"; echo '{"tool_input":{"command":"suitecloud project:deploy"}}' | CLAUDE_PROJECT_DIR="$S" "$S/bloquear-deploy-suitecloud.sh" 2>/dev/null; echo "exit=$?"; ls "$S/.claude" 2>&1 | head -1
 ```
   Esperado: `exit=2`, `exit=0`, `exit=2`; duas linhas no TSV (`deploy: …` e `upload/setup: …`); sem a biblioteca, `exit=2` e nenhuma pasta `.claude`. Os 15 casos dos quatro hooks deram os mesmos códigos e o mesmo stderr antes e depois da mudança (nesta sessão).
+
+### M1 — corpus de benchmark
+
+- **O que faz:** oito scripts SuiteScript 1.0 escritos para o teste (User Event, Scheduled, Suitelet, Client, RESTlet, Mass Update, e-mail/arquivo, biblioteca), cada um com gabarito; prompt padrão; regras-canário C1–C5; braços A0 e A2 de exemplo. Veja [`medicao/corpus/README.md`](medicao/corpus/README.md).
+- **Instalar (repo):** copie `medicao/corpus/` para um repositório de teste (fora de um projeto NetSuite real).
+- **Invocar:** pelo harness (M2).
+- **Testar:** confere o gabarito e o teste da s08 no original:
+  ```bash
+cd "$REPO/medicao/corpus"
+for g in s*/gabarito.json; do d=$(dirname "$g"); f=$(jq -r .file "$g"); n=$(grep -oE '\bnl(api|obj)[A-Z][A-Za-z0-9_]*' "$d/$f" | wc -l); echo "$d $(jq .nlapi_initial "$g") $n"; done
+node --test s08-lib-calc/lib_calc.test.js 2>&1 | grep -E "^# (pass|fail)"
+```
+  Esperado: as duas contagens iguais em cada pasta (4, 7, 3, 4, 4, 3, 9, 1) e `# pass 3`, `# fail 0`. Testado nesta sessão.
 
 ## Ferramentas do próprio repositório
 

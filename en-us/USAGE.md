@@ -102,6 +102,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | hook (M5) | `hooks/log-signals.sh`, `hooks/log-signals-block.json` | `hooks/registrar-sinais.sh`, `hooks/bloco-registrar-sinais.json` |
 | 066 | status line (M6) | `statusline/status-line-measure.sh` | `statusline/linha-status-medicao.sh` |
 | 066 | hook (M7, library) | `hooks/lib-log-block.sh` | `hooks/lib-registrar-bloqueio.sh` |
+| 066 | corpus (M1) | `measurement/corpus/` | `medicao/corpus/` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -940,6 +941,19 @@ cat "$T/.claude/measurement/blocks.tsv"
 S=$(mktemp -d); cp "$H" "$S/"; echo '{"tool_input":{"command":"suitecloud project:deploy"}}' | CLAUDE_PROJECT_DIR="$S" "$S/block-suitecloud-deploy.sh" 2>/dev/null; echo "exit=$?"; ls "$S/.claude" 2>&1 | head -1
 ```
   Expected: `exit=2`, `exit=0`, `exit=2`; two TSV lines (`deploy: …` and `upload/setup: …`); without the library, `exit=2` and no `.claude` folder. The 15 cases across the four hooks gave the same exit codes and stderr before and after the change (in this session).
+
+### M1 — benchmark corpus
+
+- **What it does:** eight SuiteScript 1.0 scripts written for testing (User Event, Scheduled, Suitelet, Client, RESTlet, Mass Update, email/file, library), each with an answer key; a standard prompt; canary rules C1–C5; example arms A0 and A2. See [`measurement/corpus/README.md`](measurement/corpus/README.md).
+- **Install (repo):** copy `en-us/measurement/corpus/` into a test repository (not a real NetSuite project).
+- **Invoke:** through the harness (M2).
+- **Test:** checks the answer keys and the s08 test on the original:
+  ```bash
+cd "$REPO/en-us/measurement/corpus"
+for g in s*/answer-key.json; do d=$(dirname "$g"); f=$(jq -r .file "$g"); n=$(grep -oE '\bnl(api|obj)[A-Z][A-Za-z0-9_]*' "$d/$f" | wc -l); echo "$d $(jq .nlapi_initial "$g") $n"; done
+node --test s08-lib-calc/lib_calc.test.js 2>&1 | grep -E "^# (pass|fail)"
+```
+  Expected: both counts equal in each folder (4, 7, 3, 4, 4, 3, 9, 1) and `# pass 3`, `# fail 0`. Tested in this session.
 
 ## The repository's own tools
 

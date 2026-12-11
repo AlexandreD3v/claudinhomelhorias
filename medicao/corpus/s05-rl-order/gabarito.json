@@ -1,0 +1,14 @@
+{
+  "file": "rl_order.js",
+  "type": [
+    "Restlet"
+  ],
+  "nlapi_initial": 4,
+  "canaries": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

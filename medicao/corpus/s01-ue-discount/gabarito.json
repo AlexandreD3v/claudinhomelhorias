@@ -1,0 +1,14 @@
+{
+  "file": "ue_discount.js",
+  "type": [
+    "UserEventScript"
+  ],
+  "nlapi_initial": 4,
+  "canaries": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

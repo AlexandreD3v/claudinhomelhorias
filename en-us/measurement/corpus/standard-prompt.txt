@@ -1,0 +1,1 @@
+Convert the file {file} from SuiteScript 1.0 to SuiteScript 2.1, in the same file. Keep the behavior and the entry point function names (in a library, export the same functions with the same names). Do not deploy or upload. When done, say in one line what changed.

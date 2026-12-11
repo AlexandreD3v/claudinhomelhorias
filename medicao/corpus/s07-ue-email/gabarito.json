@@ -1,0 +1,14 @@
+{
+  "file": "ue_email.js",
+  "type": [
+    "UserEventScript"
+  ],
+  "nlapi_initial": 9,
+  "canaries": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "sl_balance.js",
+  "type": [
+    "Suitelet"
+  ],
+  "nlapi_initial": 3,
+  "canaries": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

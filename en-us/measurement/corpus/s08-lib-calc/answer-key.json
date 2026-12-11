@@ -1,0 +1,12 @@
+{
+  "file": "lib_calc.js",
+  "type": [],
+  "nlapi_initial": 1,
+  "canaries": [
+    "C1",
+    "C2",
+    "C4",
+    "C5"
+  ],
+  "test": "lib_calc.test.js"
+}
