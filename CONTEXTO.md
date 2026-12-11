@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 11 de dezembro de 2026, 18:35 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 18:36 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -236,6 +236,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **060** — skill-guia `gerenciar-sessoes` (`--from-pr`, `/recap`, `/btw`).
 - **061** — skill-guia `medir-custo-de-skills` (`/skill-doctor` v2.1.252+; session-report só descrição). Leitura parcial.
 - **062** — skill-guia `ajustar-autocompact` (precedência; mínimo 100K; subagente v2.1.296+).
+- **063** — esqueleto `claude/opcional/plugin-esqueleto/` (inativo; rules `paths`, snippets e settings fora do plugin).
 
 ## Como retomar uma sessão
 

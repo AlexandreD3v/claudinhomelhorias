@@ -94,6 +94,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 060 | skill | `gerenciar-sessoes` | `manage-sessions` |
 | 061 | skill | `medir-custo-de-skills` | `measure-skill-cost` |
 | 062 | skill | `ajustar-autocompact` | `tune-autocompact` |
+| 063 | esqueleto de plugin | `opcional/plugin-esqueleto/` | `opcional/plugin-skeleton/` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -842,6 +843,13 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
 - **Invocar:** `/ajustar-autocompact`.
 - **Testar:** rode `/autocompact 300k`, confira o valor salvo e volte com `/autocompact auto`. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 063 — esqueleto de plugin + marketplace
+
+- **O que faz:** guia e manifestos-exemplo para, no futuro, instalar o pacote com `/plugin`. **Inativo:** nada é lido pelo Claude Code.
+- **Instalar (repo):** nada a instalar agora. Se Alexandre decidir: criar `.claude-plugin/marketplace.json` a partir de [`marketplace.exemplo.json`](claude/opcional/plugin-esqueleto/marketplace.exemplo.json) e a pasta do plugin a partir de [`plugin.exemplo.json`](claude/opcional/plugin-esqueleto/plugin.exemplo.json).
+- **Invocar:** `/plugin marketplace add AlexandreD3v/claudinhomelhorias` (só depois de aplicado).
+- **Testar:** num clone de teste, monte a estrutura e rode `claude plugin validate .`. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

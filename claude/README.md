@@ -14,6 +14,6 @@ Espelho do layout `.claude/` do Claude Code, mais um `CLAUDE.md` starter para co
 | [`rules/`](rules/) | `.claude/rules/` | README com o formato; `regras-suitescript-21` (022), `governanca-suitescript` (026), `consultas-suitescript` (040) |
 | [`output-styles/`](output-styles/) | `.claude/output-styles/` | Estilos `conciso-ptbr` e `relatorio-conversao-ss21` (022) |
 | [`statusline/`](statusline/) | Script referenciado por `statusLine` no `~/.claude/settings.json` | `linha-status` (048) |
-| [`opcional/`](opcional/) | Nada: o Claude Code não lê esta pasta. Copie à mão, quando quiser, para `.claude/skills/` ou `~/.claude/skills/` | Cópia sem alterações da skill `cline-delegate` de terceiro (MIT), só para quem usa o Cline CLI |
+| [`opcional/`](opcional/) | Nada: o Claude Code não lê esta pasta. Copie à mão, quando quiser, para `.claude/skills/` ou `~/.claude/skills/` | Cópia sem alterações da skill `cline-delegate` de terceiro (MIT), só para quem usa o Cline CLI, [`plugin-esqueleto/`](opcional/plugin-esqueleto/README.md) (063: guia + manifestos-exemplo de plugin/marketplace, inativos) |
 
 Ao instalar settings ou hooks, **mescle** com o arquivo existente. Não substitua `settings.json` de um projeto no escuro.

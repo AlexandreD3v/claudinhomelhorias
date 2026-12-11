@@ -130,6 +130,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [062](062-anthropic-autocompact.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/model-config | /autocompact: choose when automatic compaction happens | claude-code | Guide skill: `/autocompact <tokens|auto>`, `autoCompactWindow`, `--autocompact`, `CLAUDE_CODE_AUTO_COMPACT_WINDOW`; subagent `autoCompactWindow`; minimum 100K. | `en-us/claude/skills/tune-autocompact/SKILL.md` (user) | parcial |
 
+| [063](063-anthropic-plugin-marketplace.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/plugins/create-marketplace | Plugin + marketplace skeleton (not applied) | claude-code | Guide and example manifests (`plugin.json`, `marketplace.json`) in `claude/opcional/`, inactive; `paths` rules, snippets and settings stay outside the plugin; namespace changes names. | `en-us/claude/opcional/plugin-skeleton/` (repo) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **063** (same numbering in both languages).
+Next free number: **064** (same numbering in both languages).

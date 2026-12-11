@@ -130,6 +130,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 062 | 2026-12-11 17:59 | https://code.claude.com/docs/en/model-config | /autocompact: escolher quando a compactação automática acontece | claude-code | Skill-guia: `/autocompact <tokens|auto>`, `autoCompactWindow`, `--autocompact`, `CLAUDE_CODE_AUTO_COMPACT_WINDOW`; subagente com `autoCompactWindow`; mínimo 100K. | `claude/skills/ajustar-autocompact/SKILL.md` (usuario) | parcial |
 
+| 063 | 2026-12-11 17:59 | https://code.claude.com/docs/en/plugins/create-marketplace | Esqueleto de plugin + marketplace (não aplicado) | claude-code | Guia e manifestos-exemplo (`plugin.json`, `marketplace.json`) em `claude/opcional/`, inativos; regras `paths`, snippets e settings ficam fora do plugin; namespace muda nomes. | `claude/opcional/plugin-esqueleto/` (repo) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **063**.
+Próximo número livre: **064**.

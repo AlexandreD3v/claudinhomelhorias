@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 11, 2026, 18:35 (America/Sao_Paulo).
+Last updated: December 11, 2026, 18:36 (America/Sao_Paulo).
 
 ## Goal
 
@@ -237,6 +237,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **060** — `manage-sessions` guide skill (`--from-pr`, `/recap`, `/btw`).
 - **061** — `measure-skill-cost` guide skill (`/skill-doctor` v2.1.252+; session-report description only). Partial read.
 - **062** — `tune-autocompact` guide skill (precedence; minimum 100K; subagent v2.1.296+).
+- **063** — `claude/opcional/plugin-esqueleto/` skeleton (inactive; `paths` rules, snippets and settings outside the plugin).
 
 ## How to resume a session
 

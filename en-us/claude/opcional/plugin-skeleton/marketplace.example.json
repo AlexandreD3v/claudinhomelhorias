@@ -1,0 +1,14 @@
+{
+  "name": "claudinhomelhorias",
+  "description": "claudinhomelhorias repository marketplace (skeleton, not active).",
+  "owner": {
+    "name": "AlexandreD3v"
+  },
+  "plugins": [
+    {
+      "name": "claudinho-suitescript-en",
+      "source": "./plugins/claudinho-suitescript-en",
+      "description": "Skills, subagents, hooks and styles of the en-US package."
+    }
+  ]
+}
