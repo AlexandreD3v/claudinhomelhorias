@@ -78,6 +78,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 036 | 2026-12-11 17:59 | https://code.claude.com/docs/en/hooks | Memória de sessão com hooks SessionStart/PreCompact | claude-code | Hook `SessionStart` (`resume|compact`) reinjeta o começo do HANDOFF.md via `additionalContext` (corte em 9.000 caracteres); `PreCompact` imprime instruções do resumo. Testados com JSON simulado. | `claude/hooks/reinjetar-handoff.sh`, `claude/hooks/instrucoes-precompact.sh` (projeto) | parcial |
 
+| 037 | 2026-12-11 17:59 | https://www.linkedin.com/posts/florencia-meil%C3%A1n-65b74512_claudecode-ai-netsuitedev-activity-7424098385919401984-Bk4E | Arquivo de lições aprendidas importado no CLAUDE.md | claude-code | Trecho de CLAUDE.md que importa `@licoes-aprendidas.md` e manda registrar erro repetido; lição que vira regra vai para `rules/` ou hook. Prática pessoal de PM da Oracle. | `claude/snippets/claude-md-licoes-aprendidas.md` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **037**.
+Próximo número livre: **038**.

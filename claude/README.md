@@ -5,7 +5,7 @@ Espelho do layout `.claude/` do Claude Code, mais um `CLAUDE.md` starter para co
 | Subpasta | Equivale a | O que há hoje |
 | --- | --- | --- |
 | [`CLAUDE.md`](CLAUDE.md) | `./CLAUDE.md`, `./.claude/CLAUDE.md` ou `~/.claude/CLAUDE.md` | Starter curto baseado nas práticas oficiais |
-| [`snippets/`](snippets/) | Trechos para fundir num `CLAUDE.md` existente | `compartilhar-agents-md`, `claude-md-conversao-suitescript` (022) |
+| [`snippets/`](snippets/) | Trechos para fundir num `CLAUDE.md` existente | `compartilhar-agents-md`, `claude-md-conversao-suitescript` (022), `claude-md-licoes-aprendidas` (037) |
 | [`skills/`](skills/) | `.claude/skills/` ou `~/.claude/skills/` | `processar-fonte`, `usar-opusplan`, `usar-code-mode`, `enxugar-contexto`, `registrar-handoff`, `delegar-e-revisar`, `desviar-io-pesado`, `usar-plugin-suitecloud`, `converter-suitescript-21`, `onde-persistir-instrucoes`, `revisar-governanca-suitescript`, `checar-compat-suitescript`, `testar-suitescript-jest`, `ci-suitecloud-github`, `validar-projeto-suitecloud`, `revisar-pr-com-claude-action` |
 | [`commands/`](commands/) | `.claude/commands/` (formato legado) | Só o README com exemplo; prefira skills |
 | [`agents/`](agents/) | `.claude/agents/` ou `~/.claude/agents/` | Subagentes `extrator-fonte`, `leitor-barato`, `gerador-boilerplate`, `revisor-governanca` (027), `inventariar-suitescripts` (028) |

@@ -211,6 +211,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **034** — on-demand `validate-suitecloud-project` skill (`disable-model-invocation: true`; server-side validate in CLI 4.0).
 - **035** — `review-pr-with-claude-action` guide skill (official action; cost per PR; not a test).
 - **036** — `reinject-handoff` (SessionStart `resume|compact`, `additionalContext` ≤ 9,000 characters) and `precompact-instructions` (PreCompact) hooks. Tested with simulated JSON: valid JSON, cut at 9,053 bytes, default text and own file.
+- **037** — `claude-md-lessons-learned` snippet (imports `@lessons-learned.md`; personal practice, not official).
 
 ## How to resume a session
 

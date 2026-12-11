@@ -68,6 +68,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 034 | skill | `validar-projeto-suitecloud` | `validate-suitecloud-project` |
 | 035 | skill | `revisar-pr-com-claude-action` | `review-pr-with-claude-action` |
 | 036 | hook | `hooks/reinjetar-handoff.sh`, `hooks/instrucoes-precompact.sh`, `bloco-memoria-de-sessao.json` | `hooks/reinject-handoff.sh`, `hooks/precompact-instructions.sh`, `session-memory-block.json` |
+| 037 | snippet | `snippets/claude-md-licoes-aprendidas.md` | `snippets/claude-md-lessons-learned.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -528,6 +529,13 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   mkdir -p "$P/.claude"; echo "Preserve X" > "$P/.claude/instrucoes-compactacao.md"; echo "{}" | CLAUDE_PROJECT_DIR="$P" "$B"   # Preserve X
   ```
   Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 037 — lições aprendidas importadas no CLAUDE.md
+
+- **O que faz:** o trecho `claude-md-licoes-aprendidas` importa `@licoes-aprendidas.md` e manda o Claude registrar erro repetido.
+- **Instalar (projeto):** cole o bloco de [`claude/snippets/claude-md-licoes-aprendidas.md`](claude/snippets/claude-md-licoes-aprendidas.md) no `CLAUDE.md` e crie `licoes-aprendidas.md` vazio na raiz.
+- **Invocar:** não há invocação; carrega com o CLAUDE.md (confira com `/memory`).
+- **Testar:** corrija o mesmo erro duas vezes e veja se o Claude acrescenta a linha. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

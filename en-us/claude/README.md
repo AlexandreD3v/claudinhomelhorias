@@ -7,7 +7,7 @@ Skills, agents and the output style here have **English names** that differ from
 | Subfolder | Maps to | What is there today |
 | --- | --- | --- |
 | [`CLAUDE.md`](CLAUDE.md) | `./CLAUDE.md`, `./.claude/CLAUDE.md` or `~/.claude/CLAUDE.md` | Short starter based on the official practices |
-| [`snippets/`](snippets/) | Pieces to merge into an existing `CLAUDE.md` | `share-agents-md`, `claude-md-suitescript-conversion` (022) |
+| [`snippets/`](snippets/) | Pieces to merge into an existing `CLAUDE.md` | `share-agents-md`, `claude-md-suitescript-conversion` (022), `claude-md-lessons-learned` (037) |
 | [`skills/`](skills/) | `.claude/skills/` or `~/.claude/skills/` | `process-source`, `use-opusplan`, `use-code-mode`, `trim-context`, `write-handoff`, `delegate-and-review`, `offload-heavy-io`, `use-suitecloud-plugin`, `convert-suitescript-21`, `where-to-persist-instructions`, `review-suitescript-governance`, `check-suitescript-compat`, `test-suitescript-jest`, `suitecloud-github-ci`, `validate-suitecloud-project`, `review-pr-with-claude-action` |
 | [`commands/`](commands/) | `.claude/commands/` (legacy format) | README with an example only; prefer skills |
 | [`agents/`](agents/) | `.claude/agents/` or `~/.claude/agents/` | Subagents `source-extractor`, `cheap-reader`, `boilerplate-writer`, `governance-reviewer` (027), `suitescript-inventory-agent` (028) |

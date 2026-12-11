@@ -210,6 +210,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **034** — skill `validar-projeto-suitecloud` sob demanda (`disable-model-invocation: true`; validate no servidor no CLI 4.0).
 - **035** — skill-guia `revisar-pr-com-claude-action` (action oficial; custo por PR; não é teste).
 - **036** — hooks `reinjetar-handoff` (SessionStart `resume|compact`, `additionalContext` ≤ 9.000 caracteres) e `instrucoes-precompact` (PreCompact). Testados com JSON simulado: JSON válido, corte em 9.053 bytes, texto padrão e arquivo próprio.
+- **037** — trecho `claude-md-licoes-aprendidas` (importa `@licoes-aprendidas.md`; prática pessoal, não oficial).
 
 ## Como retomar uma sessão
 
