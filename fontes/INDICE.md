@@ -102,6 +102,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 048 | 2026-12-11 17:59 | https://code.claude.com/docs/en/statusline | Status line com % de contexto e custo estimado | claude-code | Script `statusLine` (jq): modelo, `used_percentage`, `total_cost_usd` (estimado a preço de tabela) e branch. Testado com JSON simulado. | `claude/statusline/linha-status.sh` (usuario) | parcial |
 
+| 049 | 2026-12-11 17:59 | https://code.claude.com/docs/en/large-codebases | Configurar o Claude Code para repositório grande ou monorepo | claude-code | Skill-guia: `claudeMdExcludes`, deny de `Read` para gerado/vendor, `worktree.sparsePaths`, inteligência de código (fonte 065). | `claude/skills/configurar-repo-grande/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **049**.
+Próximo número livre: **050**.

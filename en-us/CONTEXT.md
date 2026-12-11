@@ -223,6 +223,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **046** — `use-goal` guide skill (the evaluator only reads the conversation; stop clause).
 - **047** — `debug-config` skill (official checklist: loaded? → well written?).
 - **048** — `status-line` script (statusLine; estimated cost). Tested with simulated JSON, including empty JSON.
+- **049** — `setup-large-repo` guide skill (`claudeMdExcludes`, read deny, `sparsePaths`).
 
 ## How to resume a session
 

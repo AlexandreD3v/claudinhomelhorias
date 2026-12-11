@@ -102,6 +102,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [048](048-anthropic-statusline.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/statusline | Status line with context % and estimated cost | claude-code | `statusLine` script (jq): model, `used_percentage`, `total_cost_usd` (estimate at list price) and branch. Tested with simulated JSON. | `en-us/claude/statusline/status-line.sh` (user) | parcial |
 
+| [049](049-anthropic-large-codebases.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/large-codebases | Set up Claude Code for a large repository or monorepo | claude-code | Guide skill: `claudeMdExcludes`, `Read` deny for generated/vendor, `worktree.sparsePaths`, code intelligence (source 065). | `en-us/claude/skills/setup-large-repo/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **049** (same numbering in both languages).
+Next free number: **050** (same numbering in both languages).

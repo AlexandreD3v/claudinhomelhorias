@@ -60,6 +60,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/046-anthropic-goal.md`](../fontes/046-anthropic-goal.md) | [`sources/046-anthropic-goal.md`](sources/046-anthropic-goal.md) |
 | [`fontes/047-anthropic-diagnosticar-config.md`](../fontes/047-anthropic-diagnosticar-config.md) | [`sources/047-anthropic-debug-config.md`](sources/047-anthropic-debug-config.md) |
 | [`fontes/048-anthropic-statusline.md`](../fontes/048-anthropic-statusline.md) | [`sources/048-anthropic-statusline.md`](sources/048-anthropic-statusline.md) |
+| [`fontes/049-anthropic-repositorio-grande.md`](../fontes/049-anthropic-repositorio-grande.md) | [`sources/049-anthropic-large-codebases.md`](sources/049-anthropic-large-codebases.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

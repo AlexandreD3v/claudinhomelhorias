@@ -38,3 +38,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`modelos-suitescript-21`](modelos-suitescript-21/SKILL.md) — esqueletos SuiteScript 2.1 por tipo de script com tags e entry points válidos (destino: usuario; fonte 045).
 - [`usar-goal`](usar-goal/SKILL.md) — como escrever uma condição de `/goal` verificável, com cláusula de parada (destino: usuario; fonte 046).
 - [`diagnosticar-config`](diagnosticar-config/SKILL.md) — roteiro oficial para instrução ignorada: carregou? depois, está bem escrita? (destino: usuario; fonte 047).
+- [`configurar-repo-grande`](configurar-repo-grande/SKILL.md) — ajustes oficiais para monorepo: `claudeMdExcludes`, deny de leitura, `worktree.sparsePaths` (destino: usuario; fonte 049).

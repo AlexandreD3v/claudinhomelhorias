@@ -222,6 +222,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **046** — skill-guia `usar-goal` (avaliador só lê a conversa; cláusula de parada).
 - **047** — skill `diagnosticar-config` (roteiro oficial: carregou? → bem escrita?).
 - **048** — script `linha-status` (statusLine; custo estimado). Testado com JSON simulado, inclusive JSON vazio.
+- **049** — skill-guia `configurar-repo-grande` (`claudeMdExcludes`, deny de leitura, `sparsePaths`).
 
 ## Como retomar uma sessão
 
