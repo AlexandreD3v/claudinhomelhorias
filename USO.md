@@ -101,6 +101,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | receita OTel (M8) | `medicao/otel/` | `measurement/otel/` |
 | 066 | hook (M5) | `hooks/registrar-sinais.sh`, `hooks/bloco-registrar-sinais.json` | `hooks/log-signals.sh`, `hooks/log-signals-block.json` |
 | 066 | status line (M6) | `statusline/linha-status-medicao.sh` | `statusline/status-line-measure.sh` |
+| 066 | hook (M7, biblioteca) | `hooks/lib-registrar-bloqueio.sh` | `hooks/lib-log-block.sh` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -923,6 +924,22 @@ echo "$J" | MEDICAO_DIR="$T" LINHA_STATUS_BASE=/nao/existe "$H"
 jq -r .cost.total_cost_usd "$T/ultimo-abc-1.json"
 ```
   Esperado: `[Opus] ctx 42% | US$ 1.23` (mais o branch, se houver), depois `ctx 42% | US$ 1.23` (sem a 048) e `1.234`. Testado nesta sessão com dados simulados.
+
+### M7 — log de bloqueios (011, 022, 024, 032)
+
+- **O que faz:** cada vez que um desses hooks bloqueia, grava `hora<TAB>hook<TAB>motivo` em `.claude/medicao/bloqueios.tsv`. É a métrica "violações capturadas"; as que escaparam vêm do avaliador (M3). Sem a biblioteca, os hooks agem como antes.
+- **Instalar (projeto):** recopie os hooks atualizados (`proteger-arquivos.sh`, `bloquear-nlapi-em-21.sh`, `bloquear-deploy-suitecloud.sh`, `proteger-js-compilado.sh`) e copie `lib-registrar-bloqueio.sh` para a mesma pasta `.claude/hooks/`. Os blocos de settings não mudam. Ponha `.claude/medicao/` no `.gitignore`. Alternativa sem log local: `num_blocking` do evento OTel `hook_execution_complete` (M8).
+- **Invocar:** automático.
+- **Testar:** com dados simulados:
+  ```bash
+T=$(mktemp -d); H="$REPO/claude/hooks/bloquear-deploy-suitecloud.sh"
+for c in "suitecloud project:deploy" "suitecloud project:deploy --dryrun" "suitecloud file:upload x"; do
+  printf '{"tool_input":{"command":"%s"}}' "$c" | CLAUDE_PROJECT_DIR="$T" "$H" 2>/dev/null; echo "exit=$?"; done
+cat "$T/.claude/medicao/bloqueios.tsv"
+# sem a biblioteca: mesma saída, nenhum log
+S=$(mktemp -d); cp "$H" "$S/"; echo '{"tool_input":{"command":"suitecloud project:deploy"}}' | CLAUDE_PROJECT_DIR="$S" "$S/bloquear-deploy-suitecloud.sh" 2>/dev/null; echo "exit=$?"; ls "$S/.claude" 2>&1 | head -1
+```
+  Esperado: `exit=2`, `exit=0`, `exit=2`; duas linhas no TSV (`deploy: …` e `upload/setup: …`); sem a biblioteca, `exit=2` e nenhuma pasta `.claude`. Os 15 casos dos quatro hooks deram os mesmos códigos e o mesmo stderr antes e depois da mudança (nesta sessão).
 
 ## Ferramentas do próprio repositório
 

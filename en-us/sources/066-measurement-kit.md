@@ -65,6 +65,7 @@ Each item has a pt-BR original (names in [`USAGE.md`](../USAGE.md)).
 - **M8** — [`en-us/claude/settings/local-telemetry.example.json`](../claude/settings/local-telemetry.example.json) (user; inactive; no `OTEL_LOG_USER_PROMPTS`) and [`en-us/measurement/otel/`](../measurement/otel/README.md) (repo; local Collector with a file exporter)
 - **M5** — [`en-us/claude/hooks/log-signals.sh`](../claude/hooks/log-signals.sh) + [`log-signals-block.json`](../claude/hooks/log-signals-block.json) (project; JSONL of SessionStart, PreCompact, Stop, PostToolUseFailure and SessionEnd)
 - **M6** — [`en-us/claude/statusline/status-line-measure.sh`](../claude/statusline/status-line-measure.sh) (user; saves `~/.claude/measurement/last-<session>.json` and draws with 048)
+- **M7** — [`en-us/claude/hooks/lib-log-block.sh`](../claude/hooks/lib-log-block.sh) (project) and one log line before each `exit 2` in `protect-files`, `block-nlapi-in-21`, `block-suitecloud-deploy` and `protect-compiled-js`; same exit codes and messages (retested)
 
 ## Conflicts
 

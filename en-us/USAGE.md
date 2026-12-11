@@ -101,6 +101,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | OTel recipe (M8) | `measurement/otel/` | `medicao/otel/` |
 | 066 | hook (M5) | `hooks/log-signals.sh`, `hooks/log-signals-block.json` | `hooks/registrar-sinais.sh`, `hooks/bloco-registrar-sinais.json` |
 | 066 | status line (M6) | `statusline/status-line-measure.sh` | `statusline/linha-status-medicao.sh` |
+| 066 | hook (M7, library) | `hooks/lib-log-block.sh` | `hooks/lib-registrar-bloqueio.sh` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -923,6 +924,22 @@ echo "$J" | MEASURE_DIR="$T" STATUS_LINE_BASE=/nao/existe "$H"
 jq -r .cost.total_cost_usd "$T/last-abc-1.json"
 ```
   Expected: `[Opus] ctx 42% | $1.23` (plus the branch, if any), then `ctx 42% | $1.23` (without 048) and `1.234`. Tested in this session with simulated data.
+
+### M7 — block log (011, 022, 024, 032)
+
+- **What it does:** every time one of these hooks blocks, writes `time<TAB>hook<TAB>reason` to `.claude/measurement/blocks.tsv`. It's the "violations caught" metric; the ones that slipped through come from the grader (M3). Without the library, the hooks act as before.
+- **Install (project):** recopy the updated hooks (`protect-files.sh`, `block-nlapi-in-21.sh`, `block-suitecloud-deploy.sh`, `protect-compiled-js.sh`) and copy `lib-log-block.sh` into the same `.claude/hooks/` folder. The settings blocks don't change. Put `.claude/measurement/` in `.gitignore`. Alternative without a local log: `num_blocking` from the OTel `hook_execution_complete` event (M8).
+- **Invoke:** automatic.
+- **Test:** with simulated data:
+  ```bash
+T=$(mktemp -d); H="$REPO/en-us/claude/hooks/block-suitecloud-deploy.sh"
+for c in "suitecloud project:deploy" "suitecloud project:deploy --dryrun" "suitecloud file:upload x"; do
+  printf '{"tool_input":{"command":"%s"}}' "$c" | CLAUDE_PROJECT_DIR="$T" "$H" 2>/dev/null; echo "exit=$?"; done
+cat "$T/.claude/measurement/blocks.tsv"
+# without the library: same exit codes, no log
+S=$(mktemp -d); cp "$H" "$S/"; echo '{"tool_input":{"command":"suitecloud project:deploy"}}' | CLAUDE_PROJECT_DIR="$S" "$S/block-suitecloud-deploy.sh" 2>/dev/null; echo "exit=$?"; ls "$S/.claude" 2>&1 | head -1
+```
+  Expected: `exit=2`, `exit=0`, `exit=2`; two TSV lines (`deploy: …` and `upload/setup: …`); without the library, `exit=2` and no `.claude` folder. The 15 cases across the four hooks gave the same exit codes and stderr before and after the change (in this session).
 
 ## The repository's own tools
 

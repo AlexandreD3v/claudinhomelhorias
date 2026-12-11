@@ -64,6 +64,7 @@ Cada item tem espelho en-US (nomes em [`USO.md`](../USO.md)).
 - **M8** — [`claude/settings/telemetria-local.exemplo.json`](../claude/settings/telemetria-local.exemplo.json) (usuario; inativo; sem `OTEL_LOG_USER_PROMPTS`) e [`medicao/otel/`](../medicao/otel/README.md) (repo; Collector local com exporter de arquivo)
 - **M5** — [`claude/hooks/registrar-sinais.sh`](../claude/hooks/registrar-sinais.sh) + [`bloco-registrar-sinais.json`](../claude/hooks/bloco-registrar-sinais.json) (projeto; JSONL de SessionStart, PreCompact, Stop, PostToolUseFailure e SessionEnd)
 - **M6** — [`claude/statusline/linha-status-medicao.sh`](../claude/statusline/linha-status-medicao.sh) (usuario; grava `~/.claude/medicao/ultimo-<sessão>.json` e desenha com a 048)
+- **M7** — [`claude/hooks/lib-registrar-bloqueio.sh`](../claude/hooks/lib-registrar-bloqueio.sh) (projeto) e uma linha de log antes de cada `exit 2` em `proteger-arquivos`, `bloquear-nlapi-em-21`, `bloquear-deploy-suitecloud` e `proteger-js-compilado`; códigos de saída e mensagens iguais (retestado)
 
 ## Conflitos
 

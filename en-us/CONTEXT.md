@@ -247,6 +247,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **M8** — local OTel recipe: inactive user settings (no `OTEL_LOG_USER_PROMPTS`) + Collector with a file exporter in `measurement/otel/`.
 - **M5** — `log-signals` hook (JSONL of compactions, stops, failures; nothing on stdout).
 - **M6** — `status-line-measure` status line (final snapshot per session, draws with 048).
+- **M7** — `lib-log-block` library and logging in hooks 011/022/024/032; same exit codes and stderr in the 15 simulated cases.
 
 ## How to resume a session
 

@@ -7,6 +7,12 @@
 # casa com um padrão protegido; o stderr volta ao Claude como motivo.
 # Requer jq. Não cobre comandos de shell: combine com permissions.deny e o
 # sandbox (fonte 012).
+# Fonte 066 (M7): se lib-registrar-bloqueio.sh estiver ao lado, cada bloqueio vira
+# uma linha em .claude/medicao/bloqueios.tsv. Sem a biblioteca, nada muda.
+LIB_BLOQUEIO="$(dirname "$0")/lib-registrar-bloqueio.sh"
+# shellcheck source=/dev/null
+[ -f "$LIB_BLOQUEIO" ] && . "$LIB_BLOQUEIO"
+command -v registrar_bloqueio >/dev/null 2>&1 || registrar_bloqueio() { :; }
 
 INPUT=$(cat)
 FILE_PATH=$(echo "$INPUT" | jq -r '.tool_input.file_path // empty')
@@ -20,6 +26,7 @@ PROTECTED_PATTERNS=(".env" "package-lock.json" ".git/")
 for pattern in "${PROTECTED_PATTERNS[@]}"; do
   if [[ "$FILE_PATH" == *"$pattern"* ]]; then
     echo "Blocked: $FILE_PATH matches protected pattern '$pattern'" >&2
+    registrar_bloqueio "proteger-arquivos" "$FILE_PATH ($pattern)"
     exit 2
   fi
 done

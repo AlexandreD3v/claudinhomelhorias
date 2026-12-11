@@ -9,9 +9,16 @@
 # annotation), a clean 2.1 file and any other file type through. For Edit,
 # the result is approximated: current file without old_string, plus
 # new_string. Requires jq.
+# Source 066 (M7): if lib-log-block.sh sits next to this file, each block becomes a
+# line in .claude/measurement/blocks.tsv. Without the library, nothing changes.
+LIB_BLOCK="$(dirname "$0")/lib-log-block.sh"
+# shellcheck source=/dev/null
+[ -f "$LIB_BLOCK" ] && . "$LIB_BLOCK"
+command -v log_block >/dev/null 2>&1 || log_block() { :; }
 
 if ! command -v jq >/dev/null 2>&1; then
   echo "Blocked: this hook requires jq (install jq and retry)." >&2
+  log_block "block-nlapi-in-21" "jq missing"
   exit 2
 fi
 
@@ -48,6 +55,7 @@ fi
 FOUND=$(printf '%s' "$RESULT" | grep -oE '\bnl(api|obj)[A-Z][A-Za-z0-9_]*' | sort -u | head -5 | tr '\n' ' ')
 if [ -n "$FOUND" ]; then
   echo "Blocked: $FILE_PATH declares @NApiVersion 2.1 but still uses SuiteScript 1.0: ${FOUND}. A 2.1 script cannot call 1.0 APIs. Convert those calls to N/ modules (official 1.0 -> 2.1 map, or the netsuite-suitescript-upgrade skill) and switch the annotation to 2.1 last." >&2
+  log_block "block-nlapi-in-21" "$FILE_PATH: $FOUND"
   exit 2
 fi
 exit 0

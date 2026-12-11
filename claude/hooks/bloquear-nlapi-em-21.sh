@@ -9,9 +9,16 @@
 # arquivo 1.0 intocado (sem anotação 2.1), o 2.1 limpo e qualquer outro tipo
 # de arquivo. Para Edit, o resultado é aproximado: arquivo atual sem o
 # old_string, mais o new_string. Requer jq.
+# Fonte 066 (M7): se lib-registrar-bloqueio.sh estiver ao lado, cada bloqueio vira
+# uma linha em .claude/medicao/bloqueios.tsv. Sem a biblioteca, nada muda.
+LIB_BLOQUEIO="$(dirname "$0")/lib-registrar-bloqueio.sh"
+# shellcheck source=/dev/null
+[ -f "$LIB_BLOQUEIO" ] && . "$LIB_BLOQUEIO"
+command -v registrar_bloqueio >/dev/null 2>&1 || registrar_bloqueio() { :; }
 
 if ! command -v jq >/dev/null 2>&1; then
   echo "Blocked: este hook requer jq (instale jq e tente de novo)." >&2
+  registrar_bloqueio "bloquear-nlapi-em-21" "jq ausente"
   exit 2
 fi
 
@@ -48,6 +55,7 @@ fi
 ACHADOS=$(printf '%s' "$RESULT" | grep -oE '\bnl(api|obj)[A-Z][A-Za-z0-9_]*' | sort -u | head -5 | tr '\n' ' ')
 if [ -n "$ACHADOS" ]; then
   echo "Blocked: $FILE_PATH declara @NApiVersion 2.1 mas ainda usa SuiteScript 1.0: ${ACHADOS}. Um script 2.1 não pode chamar APIs 1.0. Converta essas chamadas para módulos N/ (mapa oficial 1.0 -> 2.1, ou a skill netsuite-suitescript-upgrade) e troque a anotação para 2.1 por último." >&2
+  registrar_bloqueio "bloquear-nlapi-em-21" "$FILE_PATH: $ACHADOS"
   exit 2
 fi
 exit 0
