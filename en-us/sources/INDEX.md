@@ -124,6 +124,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [059](059-anthropic-agent-view.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/agent-view | Agent view: one dashboard for background sessions | claude-code | Guide skill: `claude agents`, `/bg`, `←`, `/fork`; research preview; version/plan requirements not read. Partial read. | `en-us/claude/skills/use-agent-view/SKILL.md` (user) | parcial |
 
+| [060](060-anthropic-sessions.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/sessions | Manage sessions: resume, name, resume by PR, /recap and /btw | claude-code | Guide skill: `--continue`, `--resume [name|id|path]`, `--from-pr`; `/recap` (one-line summary), `/btw` (question outside the conversation). | `en-us/claude/skills/manage-sessions/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **060** (same numbering in both languages).
+Next free number: **061** (same numbering in both languages).

@@ -49,3 +49,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`usar-workflows-dinamicos`](usar-workflows-dinamicos/SKILL.md) — guia de dynamic workflows (`/workflows`, verificadores, custo) (destino: usuario; fonte 057).
 - [`usar-batch`](usar-batch/SKILL.md) — guia do `/batch` (unidades independentes, worktrees, custo em paralelo) (destino: usuario; fonte 058).
 - [`usar-agent-view`](usar-agent-view/SKILL.md) — guia do agent view (`claude agents`, `/bg`, `/fork`; research preview; leitura parcial) (destino: usuario; fonte 059).
+- [`gerenciar-sessoes`](gerenciar-sessoes/SKILL.md) — guia de sessões (`--continue`, `--resume`, `--from-pr`, `/recap`, `/btw`) (destino: usuario; fonte 060).
