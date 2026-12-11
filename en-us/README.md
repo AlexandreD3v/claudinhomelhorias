@@ -72,6 +72,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/058-anthropic-batch.md`](../fontes/058-anthropic-batch.md) | [`sources/058-anthropic-batch.md`](sources/058-anthropic-batch.md) |
 | [`fontes/059-anthropic-agent-view.md`](../fontes/059-anthropic-agent-view.md) | [`sources/059-anthropic-agent-view.md`](sources/059-anthropic-agent-view.md) |
 | [`fontes/060-anthropic-sessoes.md`](../fontes/060-anthropic-sessoes.md) | [`sources/060-anthropic-sessions.md`](sources/060-anthropic-sessions.md) |
+| [`fontes/061-anthropic-medir-custo-de-skills.md`](../fontes/061-anthropic-medir-custo-de-skills.md) | [`sources/061-anthropic-measure-skill-cost.md`](sources/061-anthropic-measure-skill-cost.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

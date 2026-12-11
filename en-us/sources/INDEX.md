@@ -126,6 +126,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [060](060-anthropic-sessions.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/sessions | Manage sessions: resume, name, resume by PR, /recap and /btw | claude-code | Guide skill: `--continue`, `--resume [name|id|path]`, `--from-pr`; `/recap` (one-line summary), `/btw` (question outside the conversation). | `en-us/claude/skills/manage-sessions/SKILL.md` (user) | parcial |
 
+| [061](061-anthropic-measure-skill-cost.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | Measure skills' context cost and usage: /skill-doctor, /insights, /stats | claude-code | Guide skill: `/skill-doctor` (cost and usage per skill; v2.1.252+), `/insights` (HTML), `/stats`; `session-report` from description only. Partial read. | `en-us/claude/skills/measure-skill-cost/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **061** (same numbering in both languages).
+Next free number: **062** (same numbering in both languages).

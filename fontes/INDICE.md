@@ -126,6 +126,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 060 | 2026-12-11 17:59 | https://code.claude.com/docs/en/sessions | Gerenciar sessões: retomar, nomear, retomar por PR, /recap e /btw | claude-code | Skill-guia: `--continue`, `--resume [nome|id|caminho]`, `--from-pr`; `/recap` (resumo de uma linha), `/btw` (pergunta fora da conversa). | `claude/skills/gerenciar-sessoes/SKILL.md` (usuario) | parcial |
 
+| 061 | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | Medir o custo de contexto das skills e o uso: /skill-doctor, /insights, /stats | claude-code | Skill-guia: `/skill-doctor` (custo e uso por skill; v2.1.252+), `/insights` (HTML), `/stats`; `session-report` só pela descrição. Leitura parcial. | `claude/skills/medir-custo-de-skills/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **061**.
+Próximo número livre: **062**.

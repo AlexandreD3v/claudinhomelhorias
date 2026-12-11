@@ -234,6 +234,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **058** — skill-guia `usar-batch` (5–30 unidades; worktree por unidade; cota em paralelo).
 - **059** — skill-guia `usar-agent-view` (research preview). Leitura parcial.
 - **060** — skill-guia `gerenciar-sessoes` (`--from-pr`, `/recap`, `/btw`).
+- **061** — skill-guia `medir-custo-de-skills` (`/skill-doctor` v2.1.252+; session-report só descrição). Leitura parcial.
 
 ## Como retomar uma sessão
 
