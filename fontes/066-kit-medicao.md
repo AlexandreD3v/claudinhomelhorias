@@ -62,6 +62,7 @@ O kit tem número de fonte (066) porque a convenção do repositório numera cad
 
 Cada item tem espelho en-US (nomes em [`USO.md`](../USO.md)).
 - **M8** — [`claude/settings/telemetria-local.exemplo.json`](../claude/settings/telemetria-local.exemplo.json) (usuario; inativo; sem `OTEL_LOG_USER_PROMPTS`) e [`medicao/otel/`](../medicao/otel/README.md) (repo; Collector local com exporter de arquivo)
+- **M5** — [`claude/hooks/registrar-sinais.sh`](../claude/hooks/registrar-sinais.sh) + [`bloco-registrar-sinais.json`](../claude/hooks/bloco-registrar-sinais.json) (projeto; JSONL de SessionStart, PreCompact, Stop, PostToolUseFailure e SessionEnd)
 
 ## Conflitos
 

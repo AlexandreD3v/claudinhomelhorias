@@ -63,6 +63,7 @@ The kit has a source number (066) because the repository convention numbers ever
 
 Each item has a pt-BR original (names in [`USAGE.md`](../USAGE.md)).
 - **M8** — [`en-us/claude/settings/local-telemetry.example.json`](../claude/settings/local-telemetry.example.json) (user; inactive; no `OTEL_LOG_USER_PROMPTS`) and [`en-us/measurement/otel/`](../measurement/otel/README.md) (repo; local Collector with a file exporter)
+- **M5** — [`en-us/claude/hooks/log-signals.sh`](../claude/hooks/log-signals.sh) + [`log-signals-block.json`](../claude/hooks/log-signals-block.json) (project; JSONL of SessionStart, PreCompact, Stop, PostToolUseFailure and SessionEnd)
 
 ## Conflicts
 

@@ -99,6 +99,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 065 | skill | `use-typescript-lsp` | `usar-typescript-lsp` |
 | 066 | settings (M8) | `settings/local-telemetry.example.json` | `settings/telemetria-local.exemplo.json` |
 | 066 | OTel recipe (M8) | `measurement/otel/` | `medicao/otel/` |
+| 066 | hook (M5) | `hooks/log-signals.sh`, `hooks/log-signals-block.json` | `hooks/registrar-sinais.sh`, `hooks/bloco-registrar-sinais.json` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -892,6 +893,20 @@ jq -e .env "$REPO/en-us/claude/settings/local-telemetry.example.json" >/dev/null
 python3 -c "import yaml,sys; [yaml.safe_load(open(f)) for f in sys.argv[1:]]; print('yaml-ok')" "$REPO"/en-us/measurement/otel/*.y*ml
 ```
   Expected: `json-ok` and `yaml-ok`. With Docker and telemetry on, `data/metrics.jsonl` should get `claude_code.session.count` when a session opens. Not tested.
+
+### M5 — signals hook
+
+- **What it does:** writes one line to `.claude/measurement/events.jsonl` per session start (with `source`, e.g. `compact`), compaction (`trigger` auto/manual), stop, tool failure and session end. Answers "how many compactions?" and "was the 036 handoff reinjected?" without OTel.
+- **Install (project, needs `jq`):** `cp "$REPO/en-us/claude/hooks/log-signals.sh" .claude/hooks/ && chmod +x .claude/hooks/log-signals.sh` and merge [`log-signals-block.json`](claude/hooks/log-signals-block.json) into `.claude/settings.json`. Coexists with the 036 hooks (same events: the arrays add up). Put `.claude/measurement/` in `.gitignore`.
+- **Invoke:** automatic.
+- **Test:** with simulated data:
+  ```bash
+H="$REPO/en-us/claude/hooks/log-signals.sh"; T=$(mktemp -d)
+for j in '{"hook_event_name":"SessionStart","session_id":"s1","source":"compact"}' '{"hook_event_name":"PreCompact","session_id":"s1","trigger":"auto"}' '{"hook_event_name":"PostToolUseFailure","session_id":"s1","tool_name":"Bash"}' '{"hook_event_name":"SessionEnd","session_id":"s1","reason":"clear"}'; do
+  out=$(echo "$j" | CLAUDE_PROJECT_DIR="$T" "$H"); echo "exit=$? stdout=[$out]"; done
+cat "$T/.claude/measurement/events.jsonl"
+```
+  Expected: `exit=0 stdout=[]` four times and four JSON lines with `event`, `session_id` and each event's field. Tested in this session with simulated data; not yet in Claude Code.
 
 ## The repository's own tools
 

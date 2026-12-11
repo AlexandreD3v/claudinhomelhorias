@@ -244,6 +244,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 
 - Alexandre aprovou o plano de medição (pergunta t28u) e pediu os 14 artefatos, um commit cada. Decisão: o kit leva o número 066 (convenção: todo site processado tem número; o kit nasce das páginas oficiais de monitoring, costs, statusline, headless, cli-reference, env-vars, hooks, sessions, eval-builder e analytics). Arquivos em `medicao/` (destino `repo`), `claude/` e `claude-app/`. Status `parcial`.
 - **M8** — receita OTel local: settings de usuário inativo (sem `OTEL_LOG_USER_PROMPTS`) + Collector com exporter de arquivo em `medicao/otel/`.
+- **M5** — hook `registrar-sinais` (JSONL de compactações, paradas, falhas; nada no stdout).
 
 ## Como retomar uma sessão
 

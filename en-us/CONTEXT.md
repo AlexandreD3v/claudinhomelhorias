@@ -245,6 +245,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 
 - Alexandre approved the measurement plan (question t28u) and asked for the 14 artifacts, one commit each. Decision: the kit gets number 066 (convention: every processed site has a number; the kit comes from the official monitoring, costs, statusline, headless, cli-reference, env-vars, hooks, sessions, eval-builder and analytics pages). Files in `medicao/` (destination `repo`), `claude/` and `claude-app/`. Status `parcial`.
 - **M8** — local OTel recipe: inactive user settings (no `OTEL_LOG_USER_PROMPTS`) + Collector with a file exporter in `measurement/otel/`.
+- **M5** — `log-signals` hook (JSONL of compactions, stops, failures; nothing on stdout).
 
 ## How to resume a session
 

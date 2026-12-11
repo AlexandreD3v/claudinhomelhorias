@@ -136,7 +136,7 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [065](065-anthropic-typescript-lsp.md) | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/typescript-lsp | typescript-lsp plugin: diagnostics and go-to-definition in .ts and .js | claude-code | Guide skill: `npm install -g typescript-language-server typescript` + `/plugin install typescript-lsp@claude-plugins-official`; diagnostics and navigation; not in the cloud. | `en-us/claude/skills/use-typescript-lsp/SKILL.md` (user) | parcial |
 
-| [066](066-measurement-kit.md) | 2026-12-11 18:50 | https://code.claude.com/docs/en/monitoring-usage | Measurement kit: proving whether the improvements work (M1–M14) | ambos | Official telemetry (OTel, `/usage`, status line, `claude -p --output-format json`), baseline (`--bare`/`--safe-mode`), SuiteScript 1.0 corpus, objective grader, A/B report and per-source measurement record. | `en-us/claude/settings/local-telemetry.example.json` (user, inactive); `en-us/measurement/` (repo) | parcial |
+| [066](066-measurement-kit.md) | 2026-12-11 18:50 | https://code.claude.com/docs/en/monitoring-usage | Measurement kit: proving whether the improvements work (M1–M14) | ambos | Official telemetry (OTel, `/usage`, status line, `claude -p --output-format json`), baseline (`--bare`/`--safe-mode`), SuiteScript 1.0 corpus, objective grader, A/B report and per-source measurement record. | `en-us/claude/settings/local-telemetry.example.json` (user, inactive); `en-us/measurement/` (repo); `en-us/claude/hooks/log-signals.sh` (project) | parcial |
 
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
