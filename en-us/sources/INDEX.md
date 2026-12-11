@@ -56,6 +56,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [025](025-deny-netsuite-mcp-writes.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/permissions | Deny NetSuite MCP write tools (inactive) | claude-code | `permissions.deny` fragment with `mcp__<server>__ns_createRecord`/`ns_updateRecord`; names from a community source, fake server: confirm with `/mcp` before enabling. | `en-us/claude/settings/deny-netsuite-mcp-writes.example.json` (project) | parcial |
 
+| [026](026-oracle-suitescript-governance.md) | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N3351480.html | SuiteScript governance (usage units): skill + rule | claude-code | A checklist that sends you to the official limits and API cost tables, avoids load/save in loops, uses Map/Reduce and target times; a short `paths` rule. | `en-us/claude/skills/review-suitescript-governance/SKILL.md` (user); `en-us/claude/rules/suitescript-governance-rules.md` (project) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **026** (same numbering in both languages).
+Next free number: **027** (same numbering in both languages).

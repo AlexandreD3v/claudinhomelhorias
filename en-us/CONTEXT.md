@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 11, 2026, 18:16 (America/Sao_Paulo).
+Last updated: December 11, 2026, 18:18 (America/Sao_Paulo).
 
 ## Goal
 
@@ -200,6 +200,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - Alexandre chose the 42 candidates from the Dec 11 research (A1–A22 SuiteScript package → 024–045; B1–B20 general Claude Code → 046–065) and asked for **one commit per source**, an explicit exception to the batch premise. All `parcial`.
 - **024** — `block-suitecloud-deploy` hook (deploy only with `--dryrun`; upload and setup blocked; deny for upload/setup). Tested with simulated JSON: 6/6.
 - **025** — **inactive** `deny-netsuite-mcp-writes` fragment (fake server); `ns_*` names from a community source, confirm with `/mcp`.
+- **026** — `review-suitescript-governance` skill + `suitescript-governance-rules` rule (official limits/cost/performance tables; no numbers from memory).
 
 ## How to resume a session
 

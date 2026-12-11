@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 11 de dezembro de 2026, 18:16 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 18:18 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -199,6 +199,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - Alexandre escolheu os 42 candidatos da pesquisa de 11/12 (A1–A22 pacote SuiteScript → 024–045; B1–B20 Claude Code geral → 046–065) e pediu **um commit por fonte**, exceção explícita à premissa de lote. Todas `parcial`.
 - **024** — hook `bloquear-deploy-suitecloud` (deploy só com `--dryrun`; upload e setup bloqueados; deny para upload/setup). Testado com JSON simulado: 6/6.
 - **025** — fragmento `negar-escrita-mcp-netsuite` **inativo** (servidor de mentira); nomes `ns_*` de fonte comunitária, confirmar com `/mcp`.
+- **026** — skill `revisar-governanca-suitescript` + regra `governanca-suitescript` (tabelas oficiais de limites/custo/desempenho; sem números de memória).
 
 ## Como retomar uma sessão
 

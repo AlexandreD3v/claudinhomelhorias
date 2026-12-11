@@ -27,3 +27,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`usar-plugin-suitecloud`](usar-plugin-suitecloud/SKILL.md) — guia do plugin oficial `netsuite-suitecloud` da Oracle: instalar, qual das 8 skills usar e a ordem analyze → convert → validate → sandbox; não copia as skills (destino: `usuario`; fonte 020).
 - [`converter-suitescript-21`](converter-suitescript-21/SKILL.md) — checklist oficial da Oracle para converter SuiteScript 1.0 (ou 2.0/2.x) em 2.1 (destino: `usuario`; fonte 021).
 - [`onde-persistir-instrucoes`](onde-persistir-instrucoes/SKILL.md) — onde guardar uma instrução (CLAUDE.md, regra com `paths`, skill, hook, estilo, auto memory, HANDOFF.md); instrução não é garantia (destino: `usuario`; fonte 022).
+- [`revisar-governanca-suitescript`](revisar-governanca-suitescript/SKILL.md) — checklist de governança (usage units) que manda consultar as tabelas oficiais da Oracle (destino: usuario; fonte 026).

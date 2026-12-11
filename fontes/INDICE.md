@@ -56,6 +56,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 025 | 2026-12-11 17:59 | https://code.claude.com/docs/en/permissions | Deny das ferramentas de escrita do MCP NetSuite (inativo) | claude-code | Fragmento `permissions.deny` com `mcp__<servidor>__ns_createRecord`/`ns_updateRecord`; nomes de fonte comunitária, servidor de mentira: confirmar com `/mcp` antes de ativar. | `claude/settings/negar-escrita-mcp-netsuite.exemplo.json` (projeto) | parcial |
 
+| 026 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N3351480.html | Governança SuiteScript (usage units): skill + regra | claude-code | Checklist que manda consultar as tabelas oficiais de limites e custo por API, evita load/save em laço, usa Map/Reduce e tempos-alvo; regra curta com `paths`. | `claude/skills/revisar-governanca-suitescript/SKILL.md` (usuario); `claude/rules/governanca-suitescript.md` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **026**.
+Próximo número livre: **027**.

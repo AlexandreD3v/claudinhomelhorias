@@ -56,6 +56,8 @@ The English names differ on purpose: both versions can be installed together in 
 | 023 | app guide | `guides/netsuite-connector-and-conversion-project.md` | `guias/conector-netsuite-e-projeto-de-conversao.md` |
 | 024 | hook | `hooks/block-suitecloud-deploy.sh`, `block-suitecloud-deploy-block.json` | `hooks/bloquear-deploy-suitecloud.sh`, `bloco-bloquear-deploy-suitecloud.json` |
 | 025 | settings | `settings/deny-netsuite-mcp-writes.example.json` | `settings/negar-escrita-mcp-netsuite.exemplo.json` |
+| 026 | skill | `review-suitescript-governance` | `revisar-governanca-suitescript` |
+| 026 | rule | `rules/suitescript-governance-rules.md` | `rules/governanca-suitescript.md` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -363,6 +365,18 @@ The English names differ on purpose: both versions can be installed together in 
 - **Invoke:** nothing to invoke; deny applies in every permission mode.
 - **Test:** after enabling, ask Claude to create a test record in the sandbox: the tool should be gone or denied; a metadata query should still work. Not yet tested in a session; the source is `parcial`.
 
+## Source 026 — SuiteScript governance (usage units)
+
+- **What it does:** the `review-suitescript-governance` skill costs the script from the official tables (no numbers from memory) and returns a risk table; the `suitescript-governance-rules` rule keeps the essentials in files under `FileCabinet/SuiteScripts/`.
+- **Install (skill user; rule project):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/en-us/claude/skills/review-suitescript-governance" ~/.claude/skills/
+  ```
+  Rule: `mkdir -p .claude/rules && cp "$REPO/en-us/claude/rules/suitescript-governance-rules.md" .claude/rules/` (adjust the `paths`).
+- **Invoke:** `/review-suitescript-governance path/to/script.js`, or let Claude call it while converting.
+- **Test:** ask for a review of a script with `record.load` + `save` in a loop and check the skill points to `submitFields`/Map/Reduce and cites the table. Not yet tested in a session; the source is `parcial`.
+
 ## The repository's own tools
 
 They do not come from an external source; they serve the pipeline. `process-source` (skill, user) and `source-extractor` (subagent, user) process a new link following the [guide](SITE-ANALYSIS-GUIDE.md): install with `cp -R "$REPO/en-us/claude/skills/process-source" ~/.claude/skills/` and `cp "$REPO/en-us/claude/agents/source-extractor.md" ~/.claude/agents/`, and invoke with `/process-source <url>` in this repository's checkout. The `concise-en-us` style (user) goes into `~/.claude/output-styles/` and is turned on with `/output-style` or `"outputStyle": "concise-en-us"` in settings.
@@ -371,7 +385,7 @@ They do not come from an external source; they serve the pipeline. `process-sour
 
 Goal: see, in your own use, whether the English version uses less context or is followed better than the Portuguese one. There is no official number on this; you have to measure.
 
-**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `use-suitecloud-plugin`/`usar-plugin-suitecloud`, `convert-suitescript-21`/`converter-suitescript-21`, `where-to-persist-instructions`/`onde-persistir-instrucoes`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
+**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `use-suitecloud-plugin`/`usar-plugin-suitecloud`, `convert-suitescript-21`/`converter-suitescript-21`, `where-to-persist-instructions`/`onde-persistir-instrucoes`, `review-suitescript-governance`/`revisar-governanca-suitescript`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # only the pt-BR artifacts installed here

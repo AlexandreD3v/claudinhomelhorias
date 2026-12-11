@@ -56,6 +56,8 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 023 | guia do app | `guias/conector-netsuite-e-projeto-de-conversao.md` | `guides/netsuite-connector-and-conversion-project.md` |
 | 024 | hook | `hooks/bloquear-deploy-suitecloud.sh`, `bloco-bloquear-deploy-suitecloud.json` | `hooks/block-suitecloud-deploy.sh`, `block-suitecloud-deploy-block.json` |
 | 025 | settings | `settings/negar-escrita-mcp-netsuite.exemplo.json` | `settings/deny-netsuite-mcp-writes.example.json` |
+| 026 | skill | `revisar-governanca-suitescript` | `review-suitescript-governance` |
+| 026 | regra | `rules/governanca-suitescript.md` | `rules/suitescript-governance-rules.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -363,6 +365,18 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 - **Invocar:** não há invocação; o deny vale em todo modo de permissão.
 - **Testar:** depois de ativar, peça ao Claude para criar um registro de teste no sandbox: a ferramenta deve sumir ou ser negada; uma consulta de metadados deve continuar funcionando. Ainda não testado na sessão; a fonte está `parcial`.
 
+## Fonte 026 — governança (usage units) de SuiteScript
+
+- **O que faz:** a skill `revisar-governanca-suitescript` custeia o script pelas tabelas oficiais (sem números de memória) e devolve uma tabela de riscos; a regra `governanca-suitescript` lembra o essencial nos arquivos de `FileCabinet/SuiteScripts/`.
+- **Instalar (skill usuario; regra projeto):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/claude/skills/revisar-governanca-suitescript" ~/.claude/skills/
+  ```
+  Regra: `mkdir -p .claude/rules && cp "$REPO/claude/rules/governanca-suitescript.md" .claude/rules/` (ajuste os `paths`).
+- **Invocar:** `/revisar-governanca-suitescript caminho/do/script.js`, ou deixe o Claude chamar ao converter.
+- **Testar:** peça a revisão de um script com `record.load` + `save` num laço e veja se a skill aponta `submitFields`/Map/Reduce e cita a tabela. Ainda não testado na sessão; a fonte está `parcial`.
+
 ## Ferramentas do próprio repositório
 
 Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuario) e `extrator-fonte` (subagente, usuario) processam um link novo seguindo o [guia](GUIA-ANALISE-SITE.md): instale com `cp -R "$REPO/claude/skills/processar-fonte" ~/.claude/skills/` e `cp "$REPO/claude/agents/extrator-fonte.md" ~/.claude/agents/`, e invoque com `/processar-fonte <url>` no checkout deste repositório. O estilo `conciso-ptbr` (usuario) vai para `~/.claude/output-styles/` e se liga com `/output-style` ou `"outputStyle": "conciso-ptbr"` no settings.
@@ -371,7 +385,7 @@ Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuari
 
 Objetivo: ver, no seu uso, se a versão em inglês gasta menos contexto ou é seguida melhor que a em português. Não há número oficial sobre isso; é preciso medir.
 
-**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `delegar-e-revisar`/`delegate-and-review`, `desviar-io-pesado`/`offload-heavy-io`, `usar-plugin-suitecloud`/`use-suitecloud-plugin`, `converter-suitescript-21`/`convert-suitescript-21`, `onde-persistir-instrucoes`/`where-to-persist-instructions`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
+**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `delegar-e-revisar`/`delegate-and-review`, `desviar-io-pesado`/`offload-heavy-io`, `usar-plugin-suitecloud`/`use-suitecloud-plugin`, `converter-suitescript-21`/`convert-suitescript-21`, `onde-persistir-instrucoes`/`where-to-persist-instructions`, `revisar-governanca-suitescript`/`review-suitescript-governance`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # só os artefatos pt-BR instalados aqui
