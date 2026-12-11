@@ -110,6 +110,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [052](052-anthropic-claude-md-management.md) | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management | claude-md-management plugin: audit CLAUDE.md and capture session lessons | claude-code | Guide skill: `claude-md-improver` audits CLAUDE.md against code; `/revise-claude-md` captures lessons; review the diff (target < 200 lines). | `en-us/claude/skills/maintain-claude-md/SKILL.md` (user) | parcial |
 
+| [053](053-anthropic-code-review-local.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/code-review-local | Local /code-review with REVIEW.md and /eval-builder to tune the review | claude-code | Guide skill + `REVIEW.md` template: `/code-review` follows `REVIEW.md` from origin's default branch (v2.1.333+); `/eval-builder` measures past bugs. | `en-us/claude/skills/review-with-code-review/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **053** (same numbering in both languages).
+Next free number: **054** (same numbering in both languages).

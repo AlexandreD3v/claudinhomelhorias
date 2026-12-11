@@ -42,3 +42,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`use-security-guidance`](use-security-guidance/SKILL.md) (`usar-security-guidance`) — guide to the official `security-guidance` plugin (requirements, venv/pip, cost) (destination: user; source 050).
 - [`use-hookify`](use-hookify/SKILL.md) (`usar-hookify`) — guide to the official `hookify` plugin (regex rules, `warn`/`block`) (destination: user; source 051).
 - [`maintain-claude-md`](maintain-claude-md/SKILL.md) (`manter-claude-md`) — guide to the official `claude-md-management` plugin (audit CLAUDE.md, capture lessons, review the diff) (destination: user; source 052).
+- [`review-with-code-review`](review-with-code-review/SKILL.md) (`revisar-com-code-review`) — guide to local `/code-review`, `REVIEW.md` (template included) and `/eval-builder` (destination: user; source 053).

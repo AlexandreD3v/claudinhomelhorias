@@ -227,6 +227,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **050** — `use-security-guidance` guide skill (venv and pip on first run; per-turn review uses tokens).
 - **051** — `use-hookify` guide skill (regex rules, `warn`/`block`).
 - **052** — `maintain-claude-md` guide skill (`claude-md-improver`, `/revise-claude-md`; review the diff).
+- **053** — `review-with-code-review` guide skill + `review-template.md` (REVIEW.md from the default branch; v2.1.333+).
 
 ## How to resume a session
 

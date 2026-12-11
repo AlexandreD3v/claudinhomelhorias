@@ -64,6 +64,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/050-anthropic-security-guidance.md`](../fontes/050-anthropic-security-guidance.md) | [`sources/050-anthropic-security-guidance.md`](sources/050-anthropic-security-guidance.md) |
 | [`fontes/051-anthropic-hookify.md`](../fontes/051-anthropic-hookify.md) | [`sources/051-anthropic-hookify.md`](sources/051-anthropic-hookify.md) |
 | [`fontes/052-anthropic-claude-md-management.md`](../fontes/052-anthropic-claude-md-management.md) | [`sources/052-anthropic-claude-md-management.md`](sources/052-anthropic-claude-md-management.md) |
+| [`fontes/053-anthropic-code-review-local.md`](../fontes/053-anthropic-code-review-local.md) | [`sources/053-anthropic-code-review-local.md`](sources/053-anthropic-code-review-local.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |
