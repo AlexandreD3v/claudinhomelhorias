@@ -36,3 +36,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`modernize-with-proof`](modernize-with-proof/SKILL.md) (`modernizar-com-prova`) — guide to the official `code-modernization` plugin for conversion, with executable proof (destination: user; source 042).
 - [`verify-in-sandbox`](verify-in-sandbox/SKILL.md) (`verificar-em-sandbox`) — experimental guide to `suitescript-verify` (not audited; installs nothing; on demand) (destination: user; source 043).
 - [`suitescript-21-templates`](suitescript-21-templates/SKILL.md) (`modelos-suitescript-21`) — SuiteScript 2.1 skeletons per script type with valid tags and entry points (destination: user; source 045).
+- [`use-goal`](use-goal/SKILL.md) (`usar-goal`) — how to write a verifiable `/goal` condition, with a stop clause (destination: user; source 046).

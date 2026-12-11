@@ -96,6 +96,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 045 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_4387172495.html | Esqueletos SuiteScript 2.1 por tipo de script | claude-code | Skill com esqueletos mínimos (User Event, Scheduled, Map/Reduce, RESTlet) e entry points de Suitelet/Client, apontando as páginas oficiais; sem tags inventadas. | `claude/skills/modelos-suitescript-21/SKILL.md` (usuario) | parcial |
 
+| 046 | 2026-12-11 17:59 | https://code.claude.com/docs/en/goal | /goal: condição de conclusão que mantém o Claude trabalhando | claude-code | Skill-guia: condição demonstrável na conversa, cláusula de turnos, `/goal clear`; avaliador não roda comandos; hook `Stop` para regra permanente. | `claude/skills/usar-goal/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **046**.
+Próximo número livre: **047**.

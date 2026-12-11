@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 11, 2026, 18:27 (America/Sao_Paulo).
+Last updated: December 11, 2026, 18:30 (America/Sao_Paulo).
 
 ## Goal
 
@@ -220,6 +220,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **043** — `verify-in-sandbox` guide skill (package 3.0.0 from Dec 9, single author, not audited; installs nothing).
 - **044** — `claude-app/projetos/instrucoes-conversao-suitescript.md` (first item in `projetos/`; knowledge limits not read).
 - **045** — `suitescript-21-templates` skill (own skeletons; tags and entry points per official pages).
+- **046** — `use-goal` guide skill (the evaluator only reads the conversation; stop clause).
 
 ## How to resume a session
 

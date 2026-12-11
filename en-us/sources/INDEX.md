@@ -96,6 +96,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [045](045-oracle-script-type-templates.md) | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_4387172495.html | SuiteScript 2.1 skeletons per script type | claude-code | A skill with minimal skeletons (User Event, Scheduled, Map/Reduce, RESTlet) and Suitelet/Client entry points, pointing to the official pages; no invented tags. | `en-us/claude/skills/suitescript-21-templates/SKILL.md` (user) | parcial |
 
+| [046](046-anthropic-goal.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/goal | /goal: a completion condition that keeps Claude working | claude-code | Guide skill: a condition demonstrable in the conversation, a turn clause, `/goal clear`; the evaluator runs no commands; a `Stop` hook for a permanent rule. | `en-us/claude/skills/use-goal/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **046** (same numbering in both languages).
+Next free number: **047** (same numbering in both languages).

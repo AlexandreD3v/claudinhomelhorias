@@ -36,3 +36,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`modernizar-com-prova`](modernizar-com-prova/SKILL.md) — guia do plugin oficial `code-modernization` na conversão, com prova executável (destino: usuario; fonte 042).
 - [`verificar-em-sandbox`](verificar-em-sandbox/SKILL.md) — guia experimental do `suitescript-verify` (não auditado; não instala; sob demanda) (destino: usuario; fonte 043).
 - [`modelos-suitescript-21`](modelos-suitescript-21/SKILL.md) — esqueletos SuiteScript 2.1 por tipo de script com tags e entry points válidos (destino: usuario; fonte 045).
+- [`usar-goal`](usar-goal/SKILL.md) — como escrever uma condição de `/goal` verificável, com cláusula de parada (destino: usuario; fonte 046).
