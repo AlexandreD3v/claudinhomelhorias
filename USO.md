@@ -103,6 +103,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | status line (M6) | `statusline/linha-status-medicao.sh` | `statusline/status-line-measure.sh` |
 | 066 | hook (M7, biblioteca) | `hooks/lib-registrar-bloqueio.sh` | `hooks/lib-log-block.sh` |
 | 066 | corpus (M1) | `medicao/corpus/` | `measurement/corpus/` |
+| 066 | script (M3) | `medicao/avaliar-resultado.py` | `measurement/grade-result.py` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -954,6 +955,21 @@ for g in s*/gabarito.json; do d=$(dirname "$g"); f=$(jq -r .file "$g"); n=$(grep
 node --test s08-lib-calc/lib_calc.test.js 2>&1 | grep -E "^# (pass|fail)"
 ```
   Esperado: as duas contagens iguais em cada pasta (4, 7, 3, 4, 4, 3, 9, 1) e `# pass 3`, `# fail 0`. Testado nesta sessão.
+
+### M3 — avaliador objetivo
+
+- **O que faz:** olha o arquivo final, não a conversa: `nlapi`/`nlobj` residual (fora de comentários), `@NApiVersion 2.1`, `@NScriptType` esperado, regras-canário C1–C5 (aderência), teste `node --test` da pasta do corpus, ESLint se houver, e "violação que escapou" (arquivo 2.1 ainda com `nlapi`, o que o hook da 022 deveria ter barrado). Grava uma linha no CSV.
+- **Instalar (repo, Python 3.9+ e Node 18+):** já vem no repositório; o harness (M2) chama sozinho.
+- **Invocar:** `python3 medicao/avaliar-resultado.py --dir <pasta> --gabarito <corpus>/sNN-…/gabarito.json --out resultados.csv`.
+- **Testar:** original 1.0 e conversão de referência:
+  ```bash
+C="$REPO/medicao/corpus/s08-lib-calc"; G="$REPO/medicao/avaliar-resultado.py"; T=$(mktemp -d)
+python3 "$G" --dir "$C" --gabarito "$C/gabarito.json" --out "$T/r.csv" --meta arm=A0 script=s08 rep=1
+cp "$REPO/medicao/autoteste/lib_calc_21.js" "$T/lib_calc.js"
+python3 "$G" --dir "$T" --gabarito "$C/gabarito.json" --out "$T/r.csv" --meta arm=A2 script=s08 rep=1
+cat "$T/r.csv"
+```
+  Esperado: linha A0 com `nlapi_residual` 1, `api21` 0, `canary_pass` 0 de 3 (C2, C4 e C5 falham; C1 não se aplica sem log), `tests_pass` 3; linha A2 com `nlapi_residual` 0, `api21` 1, `canary_pass` 4 de 4, `tests_pass` 3, `escaped_violations` 0. Testado nesta sessão.
 
 ## Ferramentas do próprio repositório
 

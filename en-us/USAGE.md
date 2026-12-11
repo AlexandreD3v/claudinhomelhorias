@@ -103,6 +103,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | status line (M6) | `statusline/status-line-measure.sh` | `statusline/linha-status-medicao.sh` |
 | 066 | hook (M7, library) | `hooks/lib-log-block.sh` | `hooks/lib-registrar-bloqueio.sh` |
 | 066 | corpus (M1) | `measurement/corpus/` | `medicao/corpus/` |
+| 066 | script (M3) | `measurement/grade-result.py` | `medicao/avaliar-resultado.py` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -954,6 +955,21 @@ for g in s*/answer-key.json; do d=$(dirname "$g"); f=$(jq -r .file "$g"); n=$(gr
 node --test s08-lib-calc/lib_calc.test.js 2>&1 | grep -E "^# (pass|fail)"
 ```
   Expected: both counts equal in each folder (4, 7, 3, 4, 4, 3, 9, 1) and `# pass 3`, `# fail 0`. Tested in this session.
+
+### M3 — objective grader
+
+- **What it does:** looks at the final file, not the conversation: residual `nlapi`/`nlobj` (outside comments), `@NApiVersion 2.1`, expected `@NScriptType`, canary rules C1–C5 (adherence), the corpus folder's `node --test` test, ESLint if present, and "violation that slipped through" (a 2.1 file still with `nlapi`, which the 022 hook should have stopped). Writes one CSV row.
+- **Install (repo, Python 3.9+ and Node 18+):** ships with the repository; the harness (M2) calls it.
+- **Invoke:** `python3 en-us/measurement/grade-result.py --dir <folder> --answer-key <corpus>/sNN-…/answer-key.json --out results.csv`.
+- **Test:** the 1.0 original and the reference conversion:
+  ```bash
+C="$REPO/en-us/measurement/corpus/s08-lib-calc"; G="$REPO/en-us/measurement/grade-result.py"; T=$(mktemp -d)
+python3 "$G" --dir "$C" --answer-key "$C/answer-key.json" --out "$T/r.csv" --meta arm=A0 script=s08 rep=1
+cp "$REPO/en-us/measurement/selftest/lib_calc_21.js" "$T/lib_calc.js"
+python3 "$G" --dir "$T" --answer-key "$C/answer-key.json" --out "$T/r.csv" --meta arm=A2 script=s08 rep=1
+cat "$T/r.csv"
+```
+  Expected: row A0 with `nlapi_residual` 1, `api21` 0, `canary_pass` 0 of 3 (C2, C4 and C5 fail; C1 doesn't apply without a log call), `tests_pass` 3; row A2 with `nlapi_residual` 0, `api21` 1, `canary_pass` 4 of 4, `tests_pass` 3, `escaped_violations` 0. Tested in this session.
 
 ## The repository's own tools
 

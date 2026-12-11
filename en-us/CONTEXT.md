@@ -249,6 +249,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **M6** — `status-line-measure` status line (final snapshot per session, draws with 048).
 - **M7** — `lib-log-block` library and logging in hooks 011/022/024/032; same exit codes and stderr in the 15 simulated cases.
 - **M1** — `measurement/corpus/` corpus (8 original 1.0 scripts, answer keys, C1–C5, `node --test` on s08).
+- **M3** — `grade-result.py` grader (static + `node --test`; CSV with English columns).
 
 ## How to resume a session
 
