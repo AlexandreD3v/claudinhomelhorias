@@ -70,6 +70,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/056-anthropic-tarefas-agendadas.md`](../fontes/056-anthropic-tarefas-agendadas.md) | [`sources/056-anthropic-scheduled-tasks.md`](sources/056-anthropic-scheduled-tasks.md) |
 | [`fontes/057-anthropic-dynamic-workflows.md`](../fontes/057-anthropic-dynamic-workflows.md) | [`sources/057-anthropic-dynamic-workflows.md`](sources/057-anthropic-dynamic-workflows.md) |
 | [`fontes/058-anthropic-batch.md`](../fontes/058-anthropic-batch.md) | [`sources/058-anthropic-batch.md`](sources/058-anthropic-batch.md) |
+| [`fontes/059-anthropic-agent-view.md`](../fontes/059-anthropic-agent-view.md) | [`sources/059-anthropic-agent-view.md`](sources/059-anthropic-agent-view.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

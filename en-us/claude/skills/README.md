@@ -48,3 +48,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`schedule-tasks`](schedule-tasks/SKILL.md) (`agendar-tarefas`) — guide to `/loop`, Desktop tasks and cloud scheduled tasks (destination: user; source 056).
 - [`use-dynamic-workflows`](use-dynamic-workflows/SKILL.md) (`usar-workflows-dinamicos`) — guide to dynamic workflows (`/workflows`, verifiers, cost) (destination: user; source 057).
 - [`use-batch`](use-batch/SKILL.md) (`usar-batch`) — guide to `/batch` (independent units, worktrees, parallel cost) (destination: user; source 058).
+- [`use-agent-view`](use-agent-view/SKILL.md) (`usar-agent-view`) — guide to agent view (`claude agents`, `/bg`, `/fork`; research preview; partial read) (destination: user; source 059).

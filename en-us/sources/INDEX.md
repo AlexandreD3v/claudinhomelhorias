@@ -122,6 +122,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [058](058-anthropic-batch.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | /batch: large-scale change in parallel, one worktree per unit | claude-code | Guide skill: `/batch` splits into 5–30 units, approved plan, one subagent per worktree with tests and PR; needs git; spends quota in parallel. | `en-us/claude/skills/use-batch/SKILL.md` (user) | parcial |
 
+| [059](059-anthropic-agent-view.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/agent-view | Agent view: one dashboard for background sessions | claude-code | Guide skill: `claude agents`, `/bg`, `←`, `/fork`; research preview; version/plan requirements not read. Partial read. | `en-us/claude/skills/use-agent-view/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **059** (same numbering in both languages).
+Next free number: **060** (same numbering in both languages).

@@ -232,6 +232,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **056** — skill-guia `agendar-tarefas` (`/loop` expira em 30 dias; nuvem em research preview).
 - **057** — skill-guia `usar-workflows-dinamicos` (verificadores; custo alto; Pro liga em `/config`).
 - **058** — skill-guia `usar-batch` (5–30 unidades; worktree por unidade; cota em paralelo).
+- **059** — skill-guia `usar-agent-view` (research preview). Leitura parcial.
 
 ## Como retomar uma sessão
 

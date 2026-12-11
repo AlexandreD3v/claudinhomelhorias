@@ -122,6 +122,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 058 | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | /batch: mudança em larga escala em paralelo, uma worktree por unidade | claude-code | Skill-guia: `/batch` divide em 5–30 unidades, plano aprovado, um subagente por worktree com testes e PR; exige git; gasta cota em paralelo. | `claude/skills/usar-batch/SKILL.md` (usuario) | parcial |
 
+| 059 | 2026-12-11 17:59 | https://code.claude.com/docs/en/agent-view | Agent view: um painel para sessões em segundo plano | claude-code | Skill-guia: `claude agents`, `/bg`, `←`, `/fork`; research preview; requisito de versão/plano não lido. Leitura parcial. | `claude/skills/usar-agent-view/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **059**.
+Próximo número livre: **060**.

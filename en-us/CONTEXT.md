@@ -233,6 +233,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **056** — `schedule-tasks` guide skill (`/loop` expires in 30 days; cloud in research preview).
 - **057** — `use-dynamic-workflows` guide skill (verifiers; high cost; Pro enables in `/config`).
 - **058** — `use-batch` guide skill (5–30 units; worktree per unit; parallel quota).
+- **059** — `use-agent-view` guide skill (research preview). Partial read.
 
 ## How to resume a session
 
