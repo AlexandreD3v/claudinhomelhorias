@@ -120,6 +120,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [057](057-anthropic-dynamic-workflows.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/workflows | Dynamic workflows: many subagents driven by a rerunnable script | claude-code | Guide skill: a script orchestrating agents with verifiers; `/workflows` to follow; save as a command; paid plans (Pro enables in `/config`); high cost. | `en-us/claude/skills/use-dynamic-workflows/SKILL.md` (user) | parcial |
 
+| [058](058-anthropic-batch.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | /batch: large-scale change in parallel, one worktree per unit | claude-code | Guide skill: `/batch` splits into 5–30 units, approved plan, one subagent per worktree with tests and PR; needs git; spends quota in parallel. | `en-us/claude/skills/use-batch/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **058** (same numbering in both languages).
+Next free number: **059** (same numbering in both languages).

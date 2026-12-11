@@ -69,6 +69,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/055-anthropic-modos-de-permissao.md`](../fontes/055-anthropic-modos-de-permissao.md) | [`sources/055-anthropic-permission-modes.md`](sources/055-anthropic-permission-modes.md) |
 | [`fontes/056-anthropic-tarefas-agendadas.md`](../fontes/056-anthropic-tarefas-agendadas.md) | [`sources/056-anthropic-scheduled-tasks.md`](sources/056-anthropic-scheduled-tasks.md) |
 | [`fontes/057-anthropic-dynamic-workflows.md`](../fontes/057-anthropic-dynamic-workflows.md) | [`sources/057-anthropic-dynamic-workflows.md`](sources/057-anthropic-dynamic-workflows.md) |
+| [`fontes/058-anthropic-batch.md`](../fontes/058-anthropic-batch.md) | [`sources/058-anthropic-batch.md`](sources/058-anthropic-batch.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

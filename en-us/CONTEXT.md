@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 11, 2026, 18:33 (America/Sao_Paulo).
+Last updated: December 11, 2026, 18:35 (America/Sao_Paulo).
 
 ## Goal
 
@@ -232,6 +232,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **055** — `choose-permission-mode` guide skill (modes; Auto mode; classifier counts as usage).
 - **056** — `schedule-tasks` guide skill (`/loop` expires in 30 days; cloud in research preview).
 - **057** — `use-dynamic-workflows` guide skill (verifiers; high cost; Pro enables in `/config`).
+- **058** — `use-batch` guide skill (5–30 units; worktree per unit; parallel quota).
 
 ## How to resume a session
 

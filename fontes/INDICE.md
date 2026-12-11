@@ -120,6 +120,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 057 | 2026-12-11 17:59 | https://code.claude.com/docs/en/workflows | Dynamic workflows: muitos subagentes guiados por um script reexecutável | claude-code | Skill-guia: script que orquestra agentes com verificadores; `/workflows` para acompanhar; salvar como comando; planos pagos (Pro liga em `/config`); custo alto. | `claude/skills/usar-workflows-dinamicos/SKILL.md` (usuario) | parcial |
 
+| 058 | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | /batch: mudança em larga escala em paralelo, uma worktree por unidade | claude-code | Skill-guia: `/batch` divide em 5–30 unidades, plano aprovado, um subagente por worktree com testes e PR; exige git; gasta cota em paralelo. | `claude/skills/usar-batch/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **058**.
+Próximo número livre: **059**.

@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 11 de dezembro de 2026, 18:33 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 18:35 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -231,6 +231,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **055** — skill-guia `escolher-modo-permissao` (modos; Auto mode; classificador conta como uso).
 - **056** — skill-guia `agendar-tarefas` (`/loop` expira em 30 dias; nuvem em research preview).
 - **057** — skill-guia `usar-workflows-dinamicos` (verificadores; custo alto; Pro liga em `/config`).
+- **058** — skill-guia `usar-batch` (5–30 unidades; worktree por unidade; cota em paralelo).
 
 ## Como retomar uma sessão
 
