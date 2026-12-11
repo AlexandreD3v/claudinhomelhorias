@@ -64,6 +64,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 029 | 2026-12-11 17:59 | https://github.com/acdvs/eslint-plugin-suitescript | ESLint SuiteScript como feedback (hook PostToolUse) | claude-code | Hook roda o ESLint do projeto no `.js`/`.ts` gravado e devolve o erro ao Claude (exit 2); plugin comunitário `eslint-plugin-suitescript` 3.0.0. Testado com ESLint falso. | `claude/hooks/rodar-eslint-suitescript.sh` (projeto) | parcial |
 
+| 030 | 2026-12-11 17:59 | https://github.com/hannasdev/eslint-plugin-suitescript-compat | Compatibilidade 2.0/2.x × 2.1 (plugin ESLint 0.x, só guia) | claude-code | Skill-guia para avaliar `eslint-plugin-suitescript-compat` 0.2.6 (preview, não auditado) num branch; cobre arquivos 2.0/2.x que o hook da 022 não vê. | `claude/skills/checar-compat-suitescript/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **030**.
+Próximo número livre: **031**.

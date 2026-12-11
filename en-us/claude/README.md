@@ -8,7 +8,7 @@ Skills, agents and the output style here have **English names** that differ from
 | --- | --- | --- |
 | [`CLAUDE.md`](CLAUDE.md) | `./CLAUDE.md`, `./.claude/CLAUDE.md` or `~/.claude/CLAUDE.md` | Short starter based on the official practices |
 | [`snippets/`](snippets/) | Pieces to merge into an existing `CLAUDE.md` | `share-agents-md`, `claude-md-suitescript-conversion` (022) |
-| [`skills/`](skills/) | `.claude/skills/` or `~/.claude/skills/` | `process-source`, `use-opusplan`, `use-code-mode`, `trim-context`, `write-handoff`, `delegate-and-review`, `offload-heavy-io`, `use-suitecloud-plugin`, `convert-suitescript-21`, `where-to-persist-instructions`, `review-suitescript-governance` |
+| [`skills/`](skills/) | `.claude/skills/` or `~/.claude/skills/` | `process-source`, `use-opusplan`, `use-code-mode`, `trim-context`, `write-handoff`, `delegate-and-review`, `offload-heavy-io`, `use-suitecloud-plugin`, `convert-suitescript-21`, `where-to-persist-instructions`, `review-suitescript-governance`, `check-suitescript-compat` |
 | [`commands/`](commands/) | `.claude/commands/` (legacy format) | README with an example only; prefer skills |
 | [`agents/`](agents/) | `.claude/agents/` or `~/.claude/agents/` | Subagents `source-extractor`, `cheap-reader`, `boilerplate-writer`, `governance-reviewer` (027), `suitescript-inventory-agent` (028) |
 | [`hooks/`](hooks/) | Scripts referenced by `hooks` in settings | Minimal example, `protect-files` (011), `block-large-read` and `block-bash-large-read` (019), `block-nlapi-in-21` (022), `block-suitecloud-deploy` (024), `run-suitescript-eslint` (029) |

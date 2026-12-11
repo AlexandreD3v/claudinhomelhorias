@@ -61,6 +61,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 027 | subagent | `governance-reviewer` | `revisor-governanca` |
 | 028 | subagent | `suitescript-inventory-agent` | `inventariar-suitescripts` |
 | 029 | hook | `hooks/run-suitescript-eslint.sh`, `run-suitescript-eslint-block.json` | `hooks/rodar-eslint-suitescript.sh`, `bloco-rodar-eslint-suitescript.json` |
+| 030 | skill | `check-suitescript-compat` | `checar-compat-suitescript` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -422,6 +423,17 @@ The English names differ on purpose: both versions can be installed together in 
   echo "{\"tool_input\":{\"file_path\":\"$P/a.js\"}}" | CLAUDE_PROJECT_DIR=/tmp "$H"; echo $?   # 0 (no eslint in project)
   ```
   Not yet tested in a session; the source is `parcial`.
+
+## Source 030 — 2.0/2.x × 2.1 compatibility (guide only)
+
+- **What it does:** the `check-suitescript-compat` skill explains how to evaluate `eslint-plugin-suitescript-compat` (0.x, not audited) on a branch. **It installs nothing.**
+- **Install (user):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/en-us/claude/skills/check-suitescript-compat" ~/.claude/skills/
+  ```
+- **Invoke:** `/check-suitescript-compat`.
+- **Test:** read the skill and follow the steps on a test branch; compare with a manual review. Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 

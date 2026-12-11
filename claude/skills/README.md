@@ -28,3 +28,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`converter-suitescript-21`](converter-suitescript-21/SKILL.md) — checklist oficial da Oracle para converter SuiteScript 1.0 (ou 2.0/2.x) em 2.1 (destino: `usuario`; fonte 021).
 - [`onde-persistir-instrucoes`](onde-persistir-instrucoes/SKILL.md) — onde guardar uma instrução (CLAUDE.md, regra com `paths`, skill, hook, estilo, auto memory, HANDOFF.md); instrução não é garantia (destino: `usuario`; fonte 022).
 - [`revisar-governanca-suitescript`](revisar-governanca-suitescript/SKILL.md) — checklist de governança (usage units) que manda consultar as tabelas oficiais da Oracle (destino: usuario; fonte 026).
+- [`checar-compat-suitescript`](checar-compat-suitescript/SKILL.md) — guia do plugin `eslint-plugin-suitescript-compat` (0.x, não auditado; não instala; sob demanda) (destino: usuario; fonte 030).

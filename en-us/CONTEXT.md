@@ -204,6 +204,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **027** — `governance-reviewer` subagent (read-only, unit-risk table).
 - **028** — `suitescript-inventory-agent` subagent (idea only; the reference npm package has a 404 repository, not recommended).
 - **029** — `run-suitescript-eslint` hook (PostToolUse; uses the project's ESLint; exit 2 sends the error to Claude). Tested with a fake ESLint: 4/4.
+- **030** — `check-suitescript-compat` guide skill (0.x plugin, not audited; not installed by default).
 
 ## How to resume a session
 

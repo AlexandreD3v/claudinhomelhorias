@@ -64,6 +64,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [029](029-eslint-plugin-suitescript.md) | 2026-12-11 17:59 | https://github.com/acdvs/eslint-plugin-suitescript | SuiteScript ESLint as feedback (PostToolUse hook) | claude-code | The hook runs the project's ESLint on the written `.js`/`.ts` and returns the error to Claude (exit 2); community plugin `eslint-plugin-suitescript` 3.0.0. Tested with a fake ESLint. | `en-us/claude/hooks/run-suitescript-eslint.sh` (project) | parcial |
 
+| [030](030-eslint-plugin-suitescript-compat.md) | 2026-12-11 17:59 | https://github.com/hannasdev/eslint-plugin-suitescript-compat | 2.0/2.x × 2.1 compatibility (0.x ESLint plugin, guide only) | claude-code | A guide skill to evaluate `eslint-plugin-suitescript-compat` 0.2.6 (preview, not audited) on a branch; covers 2.0/2.x files the 022 hook does not see. | `en-us/claude/skills/check-suitescript-compat/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **030** (same numbering in both languages).
+Next free number: **031** (same numbering in both languages).

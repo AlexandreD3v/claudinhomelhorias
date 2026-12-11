@@ -203,6 +203,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **027** — subagente `revisor-governanca` (somente leitura, tabela de riscos de unidades).
 - **028** — subagente `inventariar-suitescripts` (só a ideia; pacote npm de referência com repositório 404, não recomendado).
 - **029** — hook `rodar-eslint-suitescript` (PostToolUse; usa o ESLint do projeto; exit 2 leva o erro ao Claude). Testado com ESLint falso: 4/4.
+- **030** — skill-guia `checar-compat-suitescript` (plugin 0.x não auditado; não instala por padrão).
 
 ## Como retomar uma sessão
 
