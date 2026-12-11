@@ -85,6 +85,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 051 | skill | `use-hookify` | `usar-hookify` |
 | 052 | skill | `maintain-claude-md` | `manter-claude-md` |
 | 053 | skill | `review-with-code-review` | `revisar-com-code-review` |
+| 054 | skill | `reduce-permission-prompts` | `reduzir-prompts-permissao` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -735,6 +736,17 @@ The English names differ on purpose: both versions can be installed together in 
 - **Invoke:** `/review-with-code-review`; the review via `/code-review`.
 - **Test:** commit `REVIEW.md` on the default branch, run `git fetch` and `/code-review` on a branch with `nlapi` in a 2.1 file. Not yet tested in a session; the source is `parcial`.
 
+## Source 054 — /fewer-permission-prompts and /update-config: fewer permission prompts, with review
+
+- **What it does:** the `reduce-permission-prompts` skill explains both bundled skills and how to review what they write.
+- **Install (user):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/en-us/claude/skills/reduce-permission-prompts" ~/.claude/skills/
+  ```
+- **Invoke:** `/reduce-permission-prompts`.
+- **Test:** run `/fewer-permission-prompts` on a project with history and check the `.claude/settings.json` diff before accepting. Not yet tested in a session; the source is `parcial`.
+
 ## The repository's own tools
 
 They do not come from an external source; they serve the pipeline. `process-source` (skill, user) and `source-extractor` (subagent, user) process a new link following the [guide](SITE-ANALYSIS-GUIDE.md): install with `cp -R "$REPO/en-us/claude/skills/process-source" ~/.claude/skills/` and `cp "$REPO/en-us/claude/agents/source-extractor.md" ~/.claude/agents/`, and invoke with `/process-source <url>` in this repository's checkout. The `concise-en-us` style (user) goes into `~/.claude/output-styles/` and is turned on with `/output-style` or `"outputStyle": "concise-en-us"` in settings.
@@ -743,7 +755,7 @@ They do not come from an external source; they serve the pipeline. `process-sour
 
 Goal: see, in your own use, whether the English version uses less context or is followed better than the Portuguese one. There is no official number on this; you have to measure.
 
-**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `use-suitecloud-plugin`/`usar-plugin-suitecloud`, `convert-suitescript-21`/`converter-suitescript-21`, `where-to-persist-instructions`/`onde-persistir-instrucoes`, `review-suitescript-governance`/`revisar-governanca-suitescript`, `test-suitescript-jest`/`testar-suitescript-jest`, `suitecloud-github-ci`/`ci-suitecloud-github`, `review-pr-with-claude-action`/`revisar-pr-com-claude-action`, `modernize-with-proof`/`modernizar-com-prova`, `suitescript-21-templates`/`modelos-suitescript-21`, `use-goal`/`usar-goal`, `debug-config`/`diagnosticar-config`, `setup-large-repo`/`configurar-repo-grande`, `use-security-guidance`/`usar-security-guidance`, `use-hookify`/`usar-hookify`, `maintain-claude-md`/`manter-claude-md`, `review-with-code-review`/`revisar-com-code-review`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
+**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `use-suitecloud-plugin`/`usar-plugin-suitecloud`, `convert-suitescript-21`/`converter-suitescript-21`, `where-to-persist-instructions`/`onde-persistir-instrucoes`, `review-suitescript-governance`/`revisar-governanca-suitescript`, `test-suitescript-jest`/`testar-suitescript-jest`, `suitecloud-github-ci`/`ci-suitecloud-github`, `review-pr-with-claude-action`/`revisar-pr-com-claude-action`, `modernize-with-proof`/`modernizar-com-prova`, `suitescript-21-templates`/`modelos-suitescript-21`, `use-goal`/`usar-goal`, `debug-config`/`diagnosticar-config`, `setup-large-repo`/`configurar-repo-grande`, `use-security-guidance`/`usar-security-guidance`, `use-hookify`/`usar-hookify`, `maintain-claude-md`/`manter-claude-md`, `review-with-code-review`/`revisar-com-code-review`, `reduce-permission-prompts`/`reduzir-prompts-permissao`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # only the pt-BR artifacts installed here

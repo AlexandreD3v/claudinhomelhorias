@@ -227,6 +227,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **051** — skill-guia `usar-hookify` (regras regex `warn`/`block`).
 - **052** — skill-guia `manter-claude-md` (`claude-md-improver`, `/revise-claude-md`; revisar o diff).
 - **053** — skill-guia `revisar-com-code-review` + `modelo-review.md` (REVIEW.md da branch padrão; v2.1.333+).
+- **054** — skill-guia `reduzir-prompts-permissao` (revisar allowlist; manter deny).
 
 ## Como retomar uma sessão
 

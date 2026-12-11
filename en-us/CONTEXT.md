@@ -228,6 +228,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **051** — `use-hookify` guide skill (regex rules, `warn`/`block`).
 - **052** — `maintain-claude-md` guide skill (`claude-md-improver`, `/revise-claude-md`; review the diff).
 - **053** — `review-with-code-review` guide skill + `review-template.md` (REVIEW.md from the default branch; v2.1.333+).
+- **054** — `reduce-permission-prompts` guide skill (review the allowlist; keep deny).
 
 ## How to resume a session
 

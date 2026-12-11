@@ -112,6 +112,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 053 | 2026-12-11 17:59 | https://code.claude.com/docs/en/code-review-local | /code-review local com REVIEW.md e /eval-builder para afinar a revisão | claude-code | Skill-guia + modelo de `REVIEW.md`: `/code-review` segue o `REVIEW.md` da branch padrão do origin (v2.1.333+); `/eval-builder` mede bugs passados. | `claude/skills/revisar-com-code-review/SKILL.md` (usuario) | parcial |
 
+| 054 | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | /fewer-permission-prompts e /update-config: menos pedidos de permissão, com revisão | claude-code | Skill-guia: `/fewer-permission-prompts` propõe allowlist de leituras repetidas; `/update-config` edita settings por pedido; revisar item a item, manter deny. | `claude/skills/reduzir-prompts-permissao/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **054**.
+Próximo número livre: **055**.
