@@ -73,3 +73,9 @@ Ao converter, troque a anotação para 2.1 por último. Combina com a regra [`re
 **Destino de instalação:** `projeto` (script em `.claude/hooks/`, bloco mesclado em `.claude/settings.json`). Requer `jq`.
 
 - [`rodar-eslint-suitescript.sh`](rodar-eslint-suitescript.sh) + [`bloco-rodar-eslint-suitescript.json`](bloco-rodar-eslint-suitescript.json) — `PostToolUse` em `Write|Edit`, só `.js`/`.ts`; roda o `node_modules/.bin/eslint` do projeto e sai 2 se o lint falhar (a gravação já aconteceu; o Claude corrige). Sem ESLint instalado, não faz nada. Plugin sugerido: `eslint-plugin-suitescript` (comunitário).
+
+## Hooks da fonte 032
+
+**Destino de instalação:** `projeto` (script em `.claude/hooks/`, bloco mesclado em `.claude/settings.json`). Requer `jq`.
+
+- [`proteger-js-compilado.sh`](proteger-js-compilado.sh) + [`bloco-proteger-js-compilado.json`](bloco-proteger-js-compilado.json) — `PreToolUse` em `Write|Edit`; com `tsconfig.json` na raiz, sai 2 em `.js` dentro de `FileCabinet/SuiteScripts/` (saída do compilador). Pasta ajustável por `PASTA_COMPILADA`.

@@ -68,6 +68,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [031](031-oracle-suitecloud-unit-testing.md) | 2026-12-11 17:59 | https://github.com/oracle/netsuite-suitecloud-sdk/tree/master/packages/unit-testing | Jest tests with @oracle/suitecloud-unit-testing | claude-code | A skill that sets up Jest with the official 2.x stubs (UPL, only linked) and requires green output; Node 22 (README) × 24 (CLI 4.0) conflict. | `en-us/claude/skills/test-suitescript-jest/SKILL.md` (user) | parcial |
 
+| [032](032-typescript-netsuite-types.md) | 2026-12-11 17:59 | https://github.com/headintheclouddev/typings-suitescript-2.1 | TypeScript types and compiled-JS protection | claude-code | A `PreToolUse` hook that, with `tsconfig.json`, blocks `.js` edits under `FileCabinet/SuiteScripts/`; `@hitc/netsuite-types` types (community). Tested with simulated JSON. | `en-us/claude/hooks/protect-compiled-js.sh` (project) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **032** (same numbering in both languages).
+Next free number: **033** (same numbering in both languages).

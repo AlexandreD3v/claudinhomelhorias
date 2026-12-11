@@ -205,6 +205,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **029** — hook `rodar-eslint-suitescript` (PostToolUse; usa o ESLint do projeto; exit 2 leva o erro ao Claude). Testado com ESLint falso: 4/4.
 - **030** — skill-guia `checar-compat-suitescript` (plugin 0.x não auditado; não instala por padrão).
 - **031** — skill `testar-suitescript-jest` (stubs oficiais UPL só apontados; conflito Node 22 × 24 registrado).
+- **032** — hook `proteger-js-compilado` (só com `tsconfig.json`; bloqueia `.js` compilado). Testado com JSON simulado: 3/3.
 
 ## Como retomar uma sessão
 

@@ -73,3 +73,9 @@ When converting, switch the annotation to 2.1 last. Pairs with the [`suitescript
 **Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
 
 - [`run-suitescript-eslint.sh`](run-suitescript-eslint.sh) + [`run-suitescript-eslint-block.json`](run-suitescript-eslint-block.json) — `PostToolUse` on `Write|Edit`, `.js`/`.ts` only; runs the project's `node_modules/.bin/eslint` and exits 2 if lint fails (the write already happened; Claude fixes it). Without ESLint installed, it does nothing. Suggested plugin: `eslint-plugin-suitescript` (community).
+
+## Source 032 hooks
+
+**Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
+
+- [`protect-compiled-js.sh`](protect-compiled-js.sh) + [`protect-compiled-js-block.json`](protect-compiled-js-block.json) — `PreToolUse` on `Write|Edit`; with `tsconfig.json` at the root, exits 2 on `.js` under `FileCabinet/SuiteScripts/` (compiler output). Folder adjustable via `COMPILED_DIR`.

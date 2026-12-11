@@ -11,7 +11,7 @@ Skills, agents and the output style here have **English names** that differ from
 | [`skills/`](skills/) | `.claude/skills/` or `~/.claude/skills/` | `process-source`, `use-opusplan`, `use-code-mode`, `trim-context`, `write-handoff`, `delegate-and-review`, `offload-heavy-io`, `use-suitecloud-plugin`, `convert-suitescript-21`, `where-to-persist-instructions`, `review-suitescript-governance`, `check-suitescript-compat`, `test-suitescript-jest` |
 | [`commands/`](commands/) | `.claude/commands/` (legacy format) | README with an example only; prefer skills |
 | [`agents/`](agents/) | `.claude/agents/` or `~/.claude/agents/` | Subagents `source-extractor`, `cheap-reader`, `boilerplate-writer`, `governance-reviewer` (027), `suitescript-inventory-agent` (028) |
-| [`hooks/`](hooks/) | Scripts referenced by `hooks` in settings | Minimal example, `protect-files` (011), `block-large-read` and `block-bash-large-read` (019), `block-nlapi-in-21` (022), `block-suitecloud-deploy` (024), `run-suitescript-eslint` (029) |
+| [`hooks/`](hooks/) | Scripts referenced by `hooks` in settings | Minimal example, `protect-files` (011), `block-large-read` and `block-bash-large-read` (019), `block-nlapi-in-21` (022), `block-suitecloud-deploy` (024), `run-suitescript-eslint` (029), `protect-compiled-js` (032) |
 | [`settings/`](settings/) | `.claude/settings.json` or `~/.claude/settings.json` | Examples to merge, not to copy over; `deny-netsuite-mcp-writes` (025, inactive) |
 | [`rules/`](rules/) | `.claude/rules/` | README with the format; `suitescript-21-rules` (022), `suitescript-governance-rules` (026) |
 | [`output-styles/`](output-styles/) | `.claude/output-styles/` | Styles `concise-en-us` and `ss21-conversion-report` (022) |

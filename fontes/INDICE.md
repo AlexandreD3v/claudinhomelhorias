@@ -68,6 +68,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 031 | 2026-12-11 17:59 | https://github.com/oracle/netsuite-suitecloud-sdk/tree/master/packages/unit-testing | Testes Jest com @oracle/suitecloud-unit-testing | claude-code | Skill que monta Jest com os stubs oficiais 2.x (UPL, só apontado) e exige saída verde; conflito Node 22 (README) × 24 (CLI 4.0). | `claude/skills/testar-suitescript-jest/SKILL.md` (usuario) | parcial |
 
+| 032 | 2026-12-11 17:59 | https://github.com/headintheclouddev/typings-suitescript-2.1 | Tipos TypeScript e proteção do JS compilado | claude-code | Hook `PreToolUse` que, com `tsconfig.json`, bloqueia edição de `.js` em `FileCabinet/SuiteScripts/`; tipos `@hitc/netsuite-types` (comunitário). Testado com JSON simulado. | `claude/hooks/proteger-js-compilado.sh` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **032**.
+Próximo número livre: **033**.

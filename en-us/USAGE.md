@@ -63,6 +63,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 029 | hook | `hooks/run-suitescript-eslint.sh`, `run-suitescript-eslint-block.json` | `hooks/rodar-eslint-suitescript.sh`, `bloco-rodar-eslint-suitescript.json` |
 | 030 | skill | `check-suitescript-compat` | `checar-compat-suitescript` |
 | 031 | skill | `test-suitescript-jest` | `testar-suitescript-jest` |
+| 032 | hook | `hooks/protect-compiled-js.sh`, `protect-compiled-js-block.json` | `hooks/proteger-js-compilado.sh`, `bloco-proteger-js-compilado.json` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -446,6 +447,27 @@ The English names differ on purpose: both versions can be installed together in 
   ```
 - **Invoke:** `/test-suitescript-jest` or let Claude call it while converting.
 - **Test:** on a test project, run the skill and check `npx jest` runs with the stubs. Not yet tested in a session; the source is `parcial`.
+
+## Source 032 — TypeScript types and compiled-JS protection
+
+- **What it does:** the `protect-compiled-js` hook blocks `Write`/`Edit` of `.js` under `FileCabinet/SuiteScripts/` when `tsconfig.json` is at the root; Claude edits the `.ts`.
+- **Install (project, requires `jq`):**
+  ```bash
+  npm install --save-dev typescript @hitc/netsuite-types   # optional, your choice
+  mkdir -p .claude/hooks
+  cp "$REPO/en-us/claude/hooks/protect-compiled-js.sh" .claude/hooks/ && chmod +x .claude/hooks/protect-compiled-js.sh
+  ```
+  Merge `protect-compiled-js-block.json` into `.claude/settings.json`.
+- **Invoke:** fires on its own; check with `/hooks`.
+- **Test:** without Claude Code:
+  ```bash
+  H="$REPO/en-us/claude/hooks/protect-compiled-js.sh"; P=$(mktemp -d)
+  echo "{\"tool_input\":{\"file_path\":\"$P/FileCabinet/SuiteScripts/a.js\"}}" | CLAUDE_PROJECT_DIR="$P" "$H"; echo $?   # 0 (no tsconfig.json)
+  touch "$P/tsconfig.json"
+  echo "{\"tool_input\":{\"file_path\":\"$P/FileCabinet/SuiteScripts/a.js\"}}" | CLAUDE_PROJECT_DIR="$P" "$H"; echo $?   # 2
+  echo "{\"tool_input\":{\"file_path\":\"$P/ts/a.ts\"}}" | CLAUDE_PROJECT_DIR="$P" "$H"; echo $?   # 0
+  ```
+  Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 
