@@ -44,3 +44,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`maintain-claude-md`](maintain-claude-md/SKILL.md) (`manter-claude-md`) — guide to the official `claude-md-management` plugin (audit CLAUDE.md, capture lessons, review the diff) (destination: user; source 052).
 - [`review-with-code-review`](review-with-code-review/SKILL.md) (`revisar-com-code-review`) — guide to local `/code-review`, `REVIEW.md` (template included) and `/eval-builder` (destination: user; source 053).
 - [`reduce-permission-prompts`](reduce-permission-prompts/SKILL.md) (`reduzir-prompts-permissao`) — guide to `/fewer-permission-prompts` and `/update-config`, with item-by-item review (destination: user; source 054).
+- [`choose-permission-mode`](choose-permission-mode/SKILL.md) (`escolher-modo-permissao`) — guide to permission modes and Auto mode (`autoMode.environment`, classifier cost) (destination: user; source 055).

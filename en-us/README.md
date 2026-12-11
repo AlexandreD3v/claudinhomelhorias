@@ -66,6 +66,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/052-anthropic-claude-md-management.md`](../fontes/052-anthropic-claude-md-management.md) | [`sources/052-anthropic-claude-md-management.md`](sources/052-anthropic-claude-md-management.md) |
 | [`fontes/053-anthropic-code-review-local.md`](../fontes/053-anthropic-code-review-local.md) | [`sources/053-anthropic-code-review-local.md`](sources/053-anthropic-code-review-local.md) |
 | [`fontes/054-anthropic-menos-prompts-de-permissao.md`](../fontes/054-anthropic-menos-prompts-de-permissao.md) | [`sources/054-anthropic-fewer-permission-prompts.md`](sources/054-anthropic-fewer-permission-prompts.md) |
+| [`fontes/055-anthropic-modos-de-permissao.md`](../fontes/055-anthropic-modos-de-permissao.md) | [`sources/055-anthropic-permission-modes.md`](sources/055-anthropic-permission-modes.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

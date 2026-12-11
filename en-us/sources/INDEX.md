@@ -114,6 +114,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [054](054-anthropic-fewer-permission-prompts.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | /fewer-permission-prompts and /update-config: fewer permission prompts, with review | claude-code | Guide skill: `/fewer-permission-prompts` proposes an allowlist of repeated reads; `/update-config` edits settings on request; review item by item, keep deny. | `en-us/claude/skills/reduce-permission-prompts/SKILL.md` (user) | parcial |
 
+| [055](055-anthropic-permission-modes.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/permission-modes | Choose the permission mode and configure Auto mode | claude-code | Guide skill: mode table, `defaultMode`, deny applies in all; Auto mode with `autoMode.environment` and `/auto-mode-setup`; classifier counts as usage. | `en-us/claude/skills/choose-permission-mode/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **055** (same numbering in both languages).
+Next free number: **056** (same numbering in both languages).

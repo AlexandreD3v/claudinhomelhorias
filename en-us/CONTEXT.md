@@ -229,6 +229,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **052** — `maintain-claude-md` guide skill (`claude-md-improver`, `/revise-claude-md`; review the diff).
 - **053** — `review-with-code-review` guide skill + `review-template.md` (REVIEW.md from the default branch; v2.1.333+).
 - **054** — `reduce-permission-prompts` guide skill (review the allowlist; keep deny).
+- **055** — `choose-permission-mode` guide skill (modes; Auto mode; classifier counts as usage).
 
 ## How to resume a session
 
