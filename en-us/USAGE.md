@@ -64,6 +64,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 030 | skill | `check-suitescript-compat` | `checar-compat-suitescript` |
 | 031 | skill | `test-suitescript-jest` | `testar-suitescript-jest` |
 | 032 | hook | `hooks/protect-compiled-js.sh`, `protect-compiled-js-block.json` | `hooks/proteger-js-compilado.sh`, `bloco-proteger-js-compilado.json` |
+| 033 | skill | `suitecloud-github-ci` (with `workflow-template.yml`) | `ci-suitecloud-github` (com `modelo-workflow.yml`) |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -469,6 +470,18 @@ The English names differ on purpose: both versions can be installed together in 
   ```
   Not yet tested in a session; the source is `parcial`.
 
+## Source 033 — SuiteCloud CI in GitHub Actions (M2M)
+
+- **What it does:** the `suitecloud-github-ci` skill explains M2M auth and the `workflow-template.yml` template runs Jest, ESLint, validate and deploy `--dryrun` against a sandbox.
+- **Install (skill user; workflow project):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/en-us/claude/skills/suitecloud-github-ci" ~/.claude/skills/
+  ```
+  Workflow: `mkdir -p .github/workflows && cp "$REPO/en-us/claude/skills/suitecloud-github-ci/workflow-template.yml" .github/workflows/suitecloud-ci.yml`, then create the `SUITECLOUD_CI_PASSKEY` and `SUITECLOUD_CREDENTIALS_P12_B64` secrets (sandbox).
+- **Invoke:** `/suitecloud-github-ci`.
+- **Test:** open a PR in a test repository and watch the steps; `actionlint` helps check the YAML. Not yet tested in a session; the source is `parcial`.
+
 ## The repository's own tools
 
 They do not come from an external source; they serve the pipeline. `process-source` (skill, user) and `source-extractor` (subagent, user) process a new link following the [guide](SITE-ANALYSIS-GUIDE.md): install with `cp -R "$REPO/en-us/claude/skills/process-source" ~/.claude/skills/` and `cp "$REPO/en-us/claude/agents/source-extractor.md" ~/.claude/agents/`, and invoke with `/process-source <url>` in this repository's checkout. The `concise-en-us` style (user) goes into `~/.claude/output-styles/` and is turned on with `/output-style` or `"outputStyle": "concise-en-us"` in settings.
@@ -477,7 +490,7 @@ They do not come from an external source; they serve the pipeline. `process-sour
 
 Goal: see, in your own use, whether the English version uses less context or is followed better than the Portuguese one. There is no official number on this; you have to measure.
 
-**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `use-suitecloud-plugin`/`usar-plugin-suitecloud`, `convert-suitescript-21`/`converter-suitescript-21`, `where-to-persist-instructions`/`onde-persistir-instrucoes`, `review-suitescript-governance`/`revisar-governanca-suitescript`, `test-suitescript-jest`/`testar-suitescript-jest`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
+**Isolate the two versions.** With both installed together, the descriptions of the auto-invoked skills (`use-opusplan`/`usar-opusplan`, `use-code-mode`/`usar-code-mode`, `use-mcp-skills`/`usar-skills-pelo-mcp`, `protect-session-cache`/`cuidar-cache-da-sessao`, `clean-session`/`limpar-sessao`, `use-rewind`/`usar-rewind`, `use-worktree`/`usar-worktree`, `use-auto-memory`/`usar-auto-memory`, `hunt-logic-bugs`/`encontrar-bugs-de-logica`, `delegate-and-review`/`delegar-e-revisar`, `offload-heavy-io`/`desviar-io-pesado`, `use-suitecloud-plugin`/`usar-plugin-suitecloud`, `convert-suitescript-21`/`converter-suitescript-21`, `where-to-persist-instructions`/`onde-persistir-instrucoes`, `review-suitescript-governance`/`revisar-governanca-suitescript`, `test-suitescript-jest`/`testar-suitescript-jest`, `suitecloud-github-ci`/`ci-suitecloud-github`, `process-source`/`processar-fonte`) enter the skill list twice, and Claude may pick either one. To compare, install one language at a time, or use one config directory for each (it may ask you to log in again):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # only the pt-BR artifacts installed here

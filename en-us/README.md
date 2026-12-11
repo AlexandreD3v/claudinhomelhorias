@@ -44,6 +44,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/030-eslint-plugin-suitescript-compat.md`](../fontes/030-eslint-plugin-suitescript-compat.md) | [`sources/030-eslint-plugin-suitescript-compat.md`](sources/030-eslint-plugin-suitescript-compat.md) |
 | [`fontes/031-oracle-suitecloud-unit-testing.md`](../fontes/031-oracle-suitecloud-unit-testing.md) | [`sources/031-oracle-suitecloud-unit-testing.md`](sources/031-oracle-suitecloud-unit-testing.md) |
 | [`fontes/032-typescript-netsuite-types.md`](../fontes/032-typescript-netsuite-types.md) | [`sources/032-typescript-netsuite-types.md`](sources/032-typescript-netsuite-types.md) |
+| [`fontes/033-oracle-ci-suitecloud-m2m.md`](../fontes/033-oracle-ci-suitecloud-m2m.md) | [`sources/033-oracle-suitecloud-ci-m2m.md`](sources/033-oracle-suitecloud-ci-m2m.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

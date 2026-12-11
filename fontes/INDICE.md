@@ -70,6 +70,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 032 | 2026-12-11 17:59 | https://github.com/headintheclouddev/typings-suitescript-2.1 | Tipos TypeScript e proteção do JS compilado | claude-code | Hook `PreToolUse` que, com `tsconfig.json`, bloqueia edição de `.js` em `FileCabinet/SuiteScripts/`; tipos `@hitc/netsuite-types` (comunitário). Testado com JSON simulado. | `claude/hooks/proteger-js-compilado.sh` (projeto) | parcial |
 
+| 033 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_94164947835.html | CI SuiteCloud no GitHub Actions (M2M) | claude-code | Skill + modelo de workflow: Jest, ESLint, `project:validate --json` (no servidor no CLI 4.0) e `deploy --dryrun`, com M2M oficial, só sandbox. Registra o typo `.suitecoud-sdk` da página. | `claude/skills/ci-suitecloud-github/SKILL.md` (usuario); `modelo-workflow.yml` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **033**.
+Próximo número livre: **034**.

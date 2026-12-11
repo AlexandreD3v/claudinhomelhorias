@@ -206,6 +206,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **030** — skill-guia `checar-compat-suitescript` (plugin 0.x não auditado; não instala por padrão).
 - **031** — skill `testar-suitescript-jest` (stubs oficiais UPL só apontados; conflito Node 22 × 24 registrado).
 - **032** — hook `proteger-js-compilado` (só com `tsconfig.json`; bloqueia `.js` compilado). Testado com JSON simulado: 3/3.
+- **033** — skill `ci-suitecloud-github` + `modelo-workflow.yml` (M2M oficial; validate no servidor no CLI 4.0; typo `.suitecoud-sdk` registrado).
 
 ## Como retomar uma sessão
 

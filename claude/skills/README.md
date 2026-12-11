@@ -30,3 +30,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`revisar-governanca-suitescript`](revisar-governanca-suitescript/SKILL.md) — checklist de governança (usage units) que manda consultar as tabelas oficiais da Oracle (destino: usuario; fonte 026).
 - [`checar-compat-suitescript`](checar-compat-suitescript/SKILL.md) — guia do plugin `eslint-plugin-suitescript-compat` (0.x, não auditado; não instala; sob demanda) (destino: usuario; fonte 030).
 - [`testar-suitescript-jest`](testar-suitescript-jest/SKILL.md) — testes Jest com os stubs oficiais `@oracle/suitecloud-unit-testing` (UPL, só apontado; Node 22 × 24) (destino: usuario; fonte 031).
+- [`ci-suitecloud-github`](ci-suitecloud-github/SKILL.md) — guia + modelo de GitHub Actions para SDF com M2M oficial, só sandbox (destino: usuario; workflow em projeto; fonte 033).

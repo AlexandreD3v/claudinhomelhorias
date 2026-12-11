@@ -207,6 +207,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **030** — `check-suitescript-compat` guide skill (0.x plugin, not audited; not installed by default).
 - **031** — `test-suitescript-jest` skill (official UPL stubs only linked; Node 22 × 24 conflict recorded).
 - **032** — `protect-compiled-js` hook (only with `tsconfig.json`; blocks compiled `.js`). Tested with simulated JSON: 3/3.
+- **033** — `suitecloud-github-ci` skill + `workflow-template.yml` (official M2M; server-side validate in CLI 4.0; `.suitecoud-sdk` typo recorded).
 
 ## How to resume a session
 

@@ -1,0 +1,29 @@
+# Install destination: project (.github/workflows/suitecloud-ci.yml). Source 033. NOT tested.
+# Use SANDBOX credentials only. A person runs account:setup:ci locally (Oracle, article_94164947835).
+# project.json needs "defaultAuthId" equal to the auth ID in credentials_ci.p12.
+name: suitecloud-ci
+on:
+  pull_request:
+    paths: ["src/**", "package.json"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      SUITECLOUD_CI: "1"
+      SUITECLOUD_CI_PASSKEY: ${{ secrets.SUITECLOUD_CI_PASSKEY }}
+      # SUITECLOUD_CLI_ACCEPT_LICENSE: "true"   # a person decides to accept Oracle's license; uncomment only then
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"   # CLI 4.0 requires Node 24; the unit-testing README asks for 22 (conflict, source 031)
+      - run: npm ci
+      - run: npx jest --ci
+      - run: npx eslint src
+      - name: M2M credentials (file created by account:setup:ci)
+        run: |
+          mkdir -p ~/.suitecloud-sdk
+          echo "${{ secrets.SUITECLOUD_CREDENTIALS_P12_B64 }}" | base64 -d > ~/.suitecloud-sdk/credentials_ci.p12
+      - run: npm install -g @oracle/suitecloud-cli
+      - run: suitecloud project:validate --json   # CLI 4.0: validates on the server, uses the account
+      - run: suitecloud project:deploy --dryrun   # never run a real deploy in this template's CI

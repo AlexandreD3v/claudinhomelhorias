@@ -70,6 +70,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [032](032-typescript-netsuite-types.md) | 2026-12-11 17:59 | https://github.com/headintheclouddev/typings-suitescript-2.1 | TypeScript types and compiled-JS protection | claude-code | A `PreToolUse` hook that, with `tsconfig.json`, blocks `.js` edits under `FileCabinet/SuiteScripts/`; `@hitc/netsuite-types` types (community). Tested with simulated JSON. | `en-us/claude/hooks/protect-compiled-js.sh` (project) | parcial |
 
+| [033](033-oracle-suitecloud-ci-m2m.md) | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_94164947835.html | SuiteCloud CI in GitHub Actions (M2M) | claude-code | Skill + workflow template: Jest, ESLint, `project:validate --json` (server-side in CLI 4.0) and `deploy --dryrun`, with official M2M, sandbox only. Records the page's `.suitecoud-sdk` typo. | `en-us/claude/skills/suitecloud-github-ci/SKILL.md` (user); `workflow-template.yml` (project) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **033** (same numbering in both languages).
+Next free number: **034** (same numbering in both languages).
