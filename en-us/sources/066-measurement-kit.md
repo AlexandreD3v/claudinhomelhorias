@@ -71,6 +71,7 @@ Each item has a pt-BR original (names in [`USAGE.md`](../USAGE.md)).
 - **M2** — [`en-us/measurement/run-benchmark.sh`](../measurement/run-benchmark.sh) (repo; A/B harness) and [`en-us/measurement/selftest/fake-claude.sh`](../measurement/selftest/fake-claude.sh) (test without the API)
 - **M4** — [`en-us/measurement/report.py`](../measurement/report.py) (repo; median and range per arm, wins per script, OTel compactions and blocks, suggested verdict)
 - **M9** — [`en-us/measurement/collect-transcripts.py`](../measurement/collect-transcripts.py) (repo; cross-check only; internal format)
+- **M14** — [`en-us/measurement/eval-builder.md`](../measurement/eval-builder.md) (project; `/code-review` Recall/Noise; needs a subscription and telemetry; uses quota)
 
 ## Conflicts
 

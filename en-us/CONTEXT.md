@@ -253,6 +253,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **M2** — `run-benchmark.sh` harness + `fake-claude.sh` (32 simulated runs OK).
 - **M4** — `report.py` report (median, wins per script, optional OTel).
 - **M9** — `collect-transcripts.py` collector (dedups like ccusage; cross-check only).
+- **M14** — `measurement/eval-builder.md` guide (Recall/Noise; subscription, telemetry, quota).
 
 ## How to resume a session
 

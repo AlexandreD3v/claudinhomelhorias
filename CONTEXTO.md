@@ -252,6 +252,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **M2** — harness `rodar-benchmark.sh` + `claude-falso.sh` (32 execuções simuladas OK).
 - **M4** — relatório `relatorio.py` (mediana, vitórias por script, OTel opcional).
 - **M9** — coletor `coletar-transcritos.py` (deduplica como o ccusage; só conferência).
+- **M14** — guia `medicao/eval-builder.md` (Recall/Noise; assinatura, telemetria, cota).
 
 ## Como retomar uma sessão
 

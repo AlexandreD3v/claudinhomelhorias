@@ -107,6 +107,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | script (M2) | `measurement/run-benchmark.sh` | `medicao/rodar-benchmark.sh` |
 | 066 | script (M4) | `measurement/report.py` | `medicao/relatorio.py` |
 | 066 | script (M9) | `measurement/collect-transcripts.py` | `medicao/coletar-transcritos.py` |
+| 066 | guide (M14) | `measurement/eval-builder.md` | `medicao/eval-builder.md` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -1012,6 +1013,13 @@ T=$(mktemp -d); mkdir -p "$T/-tmp-proj"; cp "$REPO/en-us/measurement/selftest/tr
 python3 "$REPO/en-us/measurement/collect-transcripts.py" --dir "$T"
 ```
   Expected: one session `s-1` with `input` 15, `output` 27, `cache_read` 1000, `cache_creation` 50, `assistant_msgs` 2, `tool_uses` 1, times `2026-12-11 18:00:00` to `18:01:00` (UTC−3). Tested in this session.
+
+### M14 — `/code-review` eval
+
+- **What it does:** a guide to measure review (group 017/027/035/053) with `/eval-builder`: Recall (past bugs caught) and Noise (comments on a healthy PR), before and after changing `REVIEW.md`. See [`measurement/eval-builder.md`](measurement/eval-builder.md).
+- **Install (project):** nothing to copy; the command is built in (beta, v2.1.346+). Needs a subscription (not an API key) and telemetry on.
+- **Invoke:** `/eval-builder` at the conversion repository root. **Uses plan quota.**
+- **Test:** only in Claude Code: run once without `REVIEW.md` and check that the `Recall` and `Noise` lines appear. Not tested.
 
 ## The repository's own tools
 

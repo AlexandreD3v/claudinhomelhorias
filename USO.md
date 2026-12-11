@@ -107,6 +107,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | script (M2) | `medicao/rodar-benchmark.sh` | `measurement/run-benchmark.sh` |
 | 066 | script (M4) | `medicao/relatorio.py` | `measurement/report.py` |
 | 066 | script (M9) | `medicao/coletar-transcritos.py` | `measurement/collect-transcripts.py` |
+| 066 | guia (M14) | `medicao/eval-builder.md` | `measurement/eval-builder.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -1012,6 +1013,13 @@ T=$(mktemp -d); mkdir -p "$T/-tmp-proj"; cp "$REPO/medicao/autoteste/transcrito-
 python3 "$REPO/medicao/coletar-transcritos.py" --dir "$T"
 ```
   Esperado: uma sessão `s-1` com `input` 15, `output` 27, `cache_read` 1000, `cache_creation` 50, `assistant_msgs` 2, `tool_uses` 1, horários `2026-12-11 18:00:00` a `18:01:00` (UTC−3). Testado nesta sessão.
+
+### M14 — eval do `/code-review`
+
+- **O que faz:** guia para medir a revisão (grupo 017/027/035/053) com `/eval-builder`: Recall (bugs antigos pegos) e Noise (comentários em PR saudável), antes e depois de mexer no `REVIEW.md`. Veja [`medicao/eval-builder.md`](medicao/eval-builder.md).
+- **Instalar (projeto):** nada a copiar; o comando é embutido (beta, v2.1.346+). Exige assinatura (não API key) e telemetria ligada.
+- **Invocar:** `/eval-builder` na raiz do repositório de conversão. **Gasta cota do plano.**
+- **Testar:** só no Claude Code: rodar uma vez sem `REVIEW.md` e conferir que aparecem as linhas `Recall` e `Noise`. Não testado.
 
 ## Ferramentas do próprio repositório
 

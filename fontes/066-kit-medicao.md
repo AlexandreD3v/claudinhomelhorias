@@ -70,6 +70,7 @@ Cada item tem espelho en-US (nomes em [`USO.md`](../USO.md)).
 - **M2** — [`medicao/rodar-benchmark.sh`](../medicao/rodar-benchmark.sh) (repo; harness A/B) e [`medicao/autoteste/claude-falso.sh`](../medicao/autoteste/claude-falso.sh) (teste sem API)
 - **M4** — [`medicao/relatorio.py`](../medicao/relatorio.py) (repo; mediana e faixa por braço, vitórias por script, compactações e bloqueios do OTel, veredito sugerido)
 - **M9** — [`medicao/coletar-transcritos.py`](../medicao/coletar-transcritos.py) (repo; só conferência; formato interno)
+- **M14** — [`medicao/eval-builder.md`](../medicao/eval-builder.md) (projeto; Recall/Noise do `/code-review`; exige assinatura e telemetria; gasta cota)
 
 ## Conflitos
 
