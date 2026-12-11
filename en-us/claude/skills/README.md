@@ -37,3 +37,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`verify-in-sandbox`](verify-in-sandbox/SKILL.md) (`verificar-em-sandbox`) — experimental guide to `suitescript-verify` (not audited; installs nothing; on demand) (destination: user; source 043).
 - [`suitescript-21-templates`](suitescript-21-templates/SKILL.md) (`modelos-suitescript-21`) — SuiteScript 2.1 skeletons per script type with valid tags and entry points (destination: user; source 045).
 - [`use-goal`](use-goal/SKILL.md) (`usar-goal`) — how to write a verifiable `/goal` condition, with a stop clause (destination: user; source 046).
+- [`debug-config`](debug-config/SKILL.md) (`diagnosticar-config`) — official checklist for an ignored instruction: did it load? then, is it well written? (destination: user; source 047).

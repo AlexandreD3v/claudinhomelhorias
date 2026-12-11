@@ -221,6 +221,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **044** — `claude-app/projetos/instrucoes-conversao-suitescript.md` (first item in `projetos/`; knowledge limits not read).
 - **045** — `suitescript-21-templates` skill (own skeletons; tags and entry points per official pages).
 - **046** — `use-goal` guide skill (the evaluator only reads the conversation; stop clause).
+- **047** — `debug-config` skill (official checklist: loaded? → well written?).
 
 ## How to resume a session
 

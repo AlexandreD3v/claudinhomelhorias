@@ -58,6 +58,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/044-projeto-claudeai-conversao.md`](../fontes/044-projeto-claudeai-conversao.md) | [`sources/044-claudeai-conversion-project.md`](sources/044-claudeai-conversion-project.md) |
 | [`fontes/045-oracle-modelos-por-tipo-de-script.md`](../fontes/045-oracle-modelos-por-tipo-de-script.md) | [`sources/045-oracle-script-type-templates.md`](sources/045-oracle-script-type-templates.md) |
 | [`fontes/046-anthropic-goal.md`](../fontes/046-anthropic-goal.md) | [`sources/046-anthropic-goal.md`](sources/046-anthropic-goal.md) |
+| [`fontes/047-anthropic-diagnosticar-config.md`](../fontes/047-anthropic-diagnosticar-config.md) | [`sources/047-anthropic-debug-config.md`](sources/047-anthropic-debug-config.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

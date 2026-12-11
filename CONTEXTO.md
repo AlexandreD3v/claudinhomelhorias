@@ -220,6 +220,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **044** — `claude-app/projetos/instrucoes-conversao-suitescript.md` (primeiro item de `projetos/`; limites de conhecimento não lidos).
 - **045** — skill `modelos-suitescript-21` (esqueletos próprios; tags e entry points pelas páginas oficiais).
 - **046** — skill-guia `usar-goal` (avaliador só lê a conversa; cláusula de parada).
+- **047** — skill `diagnosticar-config` (roteiro oficial: carregou? → bem escrita?).
 
 ## Como retomar uma sessão
 

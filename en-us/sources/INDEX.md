@@ -98,6 +98,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [046](046-anthropic-goal.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/goal | /goal: a completion condition that keeps Claude working | claude-code | Guide skill: a condition demonstrable in the conversation, a turn clause, `/goal clear`; the evaluator runs no commands; a `Stop` hook for a permanent rule. | `en-us/claude/skills/use-goal/SKILL.md` (user) | parcial |
 
+| [047](047-anthropic-debug-config.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/debug-your-config | Debug configuration that didn't take effect: /context, /memory, /hooks, /mcp, /doctor | claude-code | Skill: did it load? (`/context`, `/memory`, `/hooks`, `/mcp`, `/status`, `/doctor`) → is it well written? (vague, conflict, long file). | `en-us/claude/skills/debug-config/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **047** (same numbering in both languages).
+Next free number: **048** (same numbering in both languages).
