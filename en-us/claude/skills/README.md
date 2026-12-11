@@ -32,3 +32,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`test-suitescript-jest`](test-suitescript-jest/SKILL.md) (`testar-suitescript-jest`) — Jest tests with the official `@oracle/suitecloud-unit-testing` stubs (UPL, only linked; Node 22 × 24) (destination: user; source 031).
 - [`suitecloud-github-ci`](suitecloud-github-ci/SKILL.md) (`ci-suitecloud-github`) — guide + GitHub Actions template for SDF with official M2M, sandbox only (destination: user; workflow in project; source 033).
 - [`validate-suitecloud-project`](validate-suitecloud-project/SKILL.md) (`validar-projeto-suitecloud`) — runs `project:validate --json` on the sandbox only when called (destination: user; source 034).
+- [`review-pr-with-claude-action`](review-pr-with-claude-action/SKILL.md) (`revisar-pr-com-claude-action`) — guide to the Claude Code GitHub Action for conversion PR review (destination: user; workflow in project; source 035).

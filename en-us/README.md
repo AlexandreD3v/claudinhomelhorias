@@ -46,6 +46,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/032-typescript-netsuite-types.md`](../fontes/032-typescript-netsuite-types.md) | [`sources/032-typescript-netsuite-types.md`](sources/032-typescript-netsuite-types.md) |
 | [`fontes/033-oracle-ci-suitecloud-m2m.md`](../fontes/033-oracle-ci-suitecloud-m2m.md) | [`sources/033-oracle-suitecloud-ci-m2m.md`](sources/033-oracle-suitecloud-ci-m2m.md) |
 | [`fontes/034-validar-projeto-sob-demanda.md`](../fontes/034-validar-projeto-sob-demanda.md) | [`sources/034-validate-project-on-demand.md`](sources/034-validate-project-on-demand.md) |
+| [`fontes/035-claude-code-action-revisao-pr.md`](../fontes/035-claude-code-action-revisao-pr.md) | [`sources/035-claude-code-action-pr-review.md`](sources/035-claude-code-action-pr-review.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

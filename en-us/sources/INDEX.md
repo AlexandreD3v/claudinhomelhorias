@@ -74,6 +74,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [034](034-validate-project-on-demand.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/skills | Validate SuiteCloud project on demand | claude-code | A `disable-model-invocation: true` skill that runs `project:validate --json` (server-side in CLI 4.0) with a sandbox auth ID and summarizes errors. | `en-us/claude/skills/validate-suitecloud-project/SKILL.md` (user) | parcial |
 
+| [035](035-claude-code-action-pr-review.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/github-actions | Claude Code GitHub Action for conversion PR review | claude-code | Guide skill: `/install-github-app`, workflow with `code-review@claude-plugins-official`, `id-token: write`, `claude_args`; the action reads CLAUDE.md and rules. Cost per PR. | `en-us/claude/skills/review-pr-with-claude-action/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **035** (same numbering in both languages).
+Next free number: **036** (same numbering in both languages).

@@ -209,6 +209,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **032** — `protect-compiled-js` hook (only with `tsconfig.json`; blocks compiled `.js`). Tested with simulated JSON: 3/3.
 - **033** — `suitecloud-github-ci` skill + `workflow-template.yml` (official M2M; server-side validate in CLI 4.0; `.suitecoud-sdk` typo recorded).
 - **034** — on-demand `validate-suitecloud-project` skill (`disable-model-invocation: true`; server-side validate in CLI 4.0).
+- **035** — `review-pr-with-claude-action` guide skill (official action; cost per PR; not a test).
 
 ## How to resume a session
 

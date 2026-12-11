@@ -208,6 +208,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **032** — hook `proteger-js-compilado` (só com `tsconfig.json`; bloqueia `.js` compilado). Testado com JSON simulado: 3/3.
 - **033** — skill `ci-suitecloud-github` + `modelo-workflow.yml` (M2M oficial; validate no servidor no CLI 4.0; typo `.suitecoud-sdk` registrado).
 - **034** — skill `validar-projeto-suitecloud` sob demanda (`disable-model-invocation: true`; validate no servidor no CLI 4.0).
+- **035** — skill-guia `revisar-pr-com-claude-action` (action oficial; custo por PR; não é teste).
 
 ## Como retomar uma sessão
 

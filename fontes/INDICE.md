@@ -74,6 +74,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 034 | 2026-12-11 17:59 | https://code.claude.com/docs/en/skills | Validar projeto SuiteCloud sob demanda | claude-code | Skill `disable-model-invocation: true` que roda `project:validate --json` (no servidor no CLI 4.0) com auth ID de sandbox e resume os erros. | `claude/skills/validar-projeto-suitecloud/SKILL.md` (usuario) | parcial |
 
+| 035 | 2026-12-11 17:59 | https://code.claude.com/docs/en/github-actions | Claude Code GitHub Action para revisar PRs de conversão | claude-code | Skill-guia: `/install-github-app`, workflow com `code-review@claude-plugins-official`, `id-token: write`, `claude_args`; a action lê CLAUDE.md e regras. Custo por PR. | `claude/skills/revisar-pr-com-claude-action/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **035**.
+Próximo número livre: **036**.
