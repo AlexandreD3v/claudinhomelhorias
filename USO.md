@@ -74,6 +74,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 040 | regra | `rules/consultas-suitescript.md` | `rules/suitescript-query-rules.md` |
 | 041 | guia do app | `guias/ferramentas-customtool-netsuite.md` | `guides/netsuite-customtool-tools.md` |
 | 042 | skill | `modernizar-com-prova` | `modernize-with-proof` |
+| 043 | skill | `verificar-em-sandbox` | `verify-in-sandbox` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -599,6 +600,17 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
 - **Invocar:** `/modernizar-com-prova`; o plugin em `/code-modernization:modernize`.
 - **Testar:** num módulo pequeno, rode o fluxo e confira o `analysis/` e se o legado ficou intocado (`git status`). Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 043 — suitescript-verify (experimental, só guia)
+
+- **O que faz:** a skill `verificar-em-sandbox` explica o que o pacote promete e como avaliá-lo com segurança. **Não instala nada.**
+- **Instalar (usuario):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/claude/skills/verificar-em-sandbox" ~/.claude/skills/
+  ```
+- **Invocar:** `/verificar-em-sandbox` (sob demanda).
+- **Testar:** leia a skill; se for avaliar, siga os passos num sandbox descartável. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

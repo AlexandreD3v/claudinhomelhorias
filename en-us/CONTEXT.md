@@ -217,6 +217,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **040** — `suitescript-query-rules` rule (official `runPaged` limits; community SuiteQL quirks left out).
 - **041** — `netsuite-customtool-tools` guide (`toolset`, not `tool`; read-only).
 - **042** — `modernize-with-proof` guide skill (official plugin; pilot; executable proof).
+- **043** — `verify-in-sandbox` guide skill (package 3.0.0 from Dec 9, single author, not audited; installs nothing).
 
 ## How to resume a session
 

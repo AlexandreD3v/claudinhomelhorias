@@ -90,6 +90,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [042](042-code-modernization-plugin.md) | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization | code-modernization plugin for SuiteScript conversion | claude-code | Guide skill: assess → brief (approval) → transform → verify flow, nothing edits legacy; use with Oracle's skill (020) and Jest (031); start with a pilot module. | `en-us/claude/skills/modernize-with-proof/SKILL.md` (user) | parcial |
 
+| [043](043-suitescript-verify.md) | 2026-12-11 17:59 | https://github.com/nemchik/suitescript-verify | suitescript-verify: sandbox probes (experimental, guide only) | claude-code | An on-demand guide skill to evaluate `suitescript-verify` 3.0.0 (single author, not audited): sandbox only, write approval, setup by a person. | `en-us/claude/skills/verify-in-sandbox/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **043** (same numbering in both languages).
+Next free number: **044** (same numbering in both languages).

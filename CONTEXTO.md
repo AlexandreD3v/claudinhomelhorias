@@ -216,6 +216,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **040** — regra `consultas-suitescript` (limites oficiais de `runPaged`; peculiaridades comunitárias de SuiteQL fora).
 - **041** — guia `ferramentas-customtool-netsuite` (`toolset`, não `tool`; só leitura).
 - **042** — skill-guia `modernizar-com-prova` (plugin oficial; piloto; prova executável).
+- **043** — skill-guia `verificar-em-sandbox` (pacote 3.0.0 de 9 dez, autor único, não auditado; não instala).
 
 ## Como retomar uma sessão
 

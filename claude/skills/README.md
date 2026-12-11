@@ -34,3 +34,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`validar-projeto-suitecloud`](validar-projeto-suitecloud/SKILL.md) — roda `project:validate --json` no sandbox só quando chamada (destino: usuario; fonte 034).
 - [`revisar-pr-com-claude-action`](revisar-pr-com-claude-action/SKILL.md) — guia da Claude Code GitHub Action para revisar PRs de conversão (destino: usuario; workflow em projeto; fonte 035).
 - [`modernizar-com-prova`](modernizar-com-prova/SKILL.md) — guia do plugin oficial `code-modernization` na conversão, com prova executável (destino: usuario; fonte 042).
+- [`verificar-em-sandbox`](verificar-em-sandbox/SKILL.md) — guia experimental do `suitescript-verify` (não auditado; não instala; sob demanda) (destino: usuario; fonte 043).
