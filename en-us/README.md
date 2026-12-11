@@ -35,6 +35,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/021-oracle-processo-ss1-para-ss21.md`](../fontes/021-oracle-processo-ss1-para-ss21.md) | [`sources/021-oracle-ss1-to-ss21-process.md`](sources/021-oracle-ss1-to-ss21-process.md) |
 | [`fontes/022-anthropic-steering-instrucoes.md`](../fontes/022-anthropic-steering-instrucoes.md) | [`sources/022-anthropic-instruction-steering.md`](sources/022-anthropic-instruction-steering.md) |
 | [`fontes/023-oracle-conector-mcp-netsuite.md`](../fontes/023-oracle-conector-mcp-netsuite.md) | [`sources/023-oracle-netsuite-mcp-connector.md`](sources/023-oracle-netsuite-mcp-connector.md) |
+| [`fontes/024-bloquear-deploy-suitecloud.md`](../fontes/024-bloquear-deploy-suitecloud.md) | [`sources/024-block-suitecloud-deploy.md`](sources/024-block-suitecloud-deploy.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

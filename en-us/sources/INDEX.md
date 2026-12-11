@@ -52,6 +52,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [023](023-oracle-netsuite-mcp-connector.md) | 2026-12-05 20:01 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_0714082142.html | Official NetSuite MCP connector (NetSuite AI Connector) in the Claude app and Claude Code | ambos | Oracle's remote MCP server (OAuth 2.0 with PKCE); requires a non-Administrator role; the tools can create and change records. `/all` URL (FAQ) × SuiteApp URL (connect page). An app project dedicated to conversion, with isolated memory (014). | `en-us/claude-app/guides/netsuite-connector-and-conversion-project.md` (configuracoes and app-claude) | parcial |
 
+| [024](024-block-suitecloud-deploy.md) | 2026-12-11 17:59 | https://seamset.com/guides/ai-suitescript-development | Block SuiteCloud deploy/upload/setup (Bash hook + deny) | claude-code | A `PreToolUse` Bash hook blocks `project:deploy` (allows `--dryrun`), `file:upload` and `account:setup`; deny for upload/setup. Tested with simulated JSON; text matching only. | `en-us/claude/hooks/block-suitecloud-deploy.sh` (project) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **024** (same numbering in both languages).
+Next free number: **025** (same numbering in both languages).

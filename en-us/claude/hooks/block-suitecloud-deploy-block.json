@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(suitecloud file:upload *)",
+      "Bash(suitecloud account:setup *)",
+      "Bash(npx suitecloud file:upload *)",
+      "Bash(npx suitecloud account:setup *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/block-suitecloud-deploy.sh",
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}

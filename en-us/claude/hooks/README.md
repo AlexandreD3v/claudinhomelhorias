@@ -61,3 +61,9 @@ Install them together with the [`offload-heavy-io`](../skills/offload-heavy-io/S
 - [`block-nlapi-in-21.sh`](block-nlapi-in-21.sh) + [`block-nlapi-in-21-block.json`](block-nlapi-in-21-block.json) (`bloquear-nlapi-em-21`) — `PreToolUse` on `Write|Edit`, `.js`/`.ts` only; exits 2 if the resulting file declares `@NApiVersion 2.1` and still has `nlapi*`/`nlobj*` (a 2.1 script cannot call 1.0 APIs). Lets a 1.0 file without a 2.1 annotation, a clean 2.1 file and other file types through. For `Edit`, the result is approximated (file without `old_string` + `new_string`). A comment with `nlapi…` in a 2.1 file also blocks. The block carries `onFailure: "block"`.
 
 When converting, switch the annotation to 2.1 last. Pairs with the [`suitescript-21-rules.md`](../rules/suitescript-21-rules.md) rule and the [`convert-suitescript-21`](../skills/convert-suitescript-21/SKILL.md) and [`use-suitecloud-plugin`](../skills/use-suitecloud-plugin/SKILL.md) skills. Merge with the source 011 and 019 hooks; do not replace `settings.json`.
+
+## Source 024 hooks
+
+**Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
+
+- [`block-suitecloud-deploy.sh`](block-suitecloud-deploy.sh) + [`block-suitecloud-deploy-block.json`](block-suitecloud-deploy-block.json) — `PreToolUse` on `Bash`; exits 2 on `project:deploy` without `--dryrun`, `file:upload` and `account:setup`. The block has `deny` for upload and setup (not deploy, since deny would also block `--dryrun`). Text matching only: `sh -c` or a script the agent writes slip through.

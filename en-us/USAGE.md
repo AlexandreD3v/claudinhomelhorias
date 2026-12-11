@@ -54,6 +54,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 022 | snippet | `snippets/claude-md-suitescript-conversion.md` | `snippets/claude-md-conversao-suitescript.md` |
 | 022 | output style | `ss21-conversion-report` | `relatorio-conversao-ss21` |
 | 023 | app guide | `guides/netsuite-connector-and-conversion-project.md` | `guias/conector-netsuite-e-projeto-de-conversao.md` |
+| 024 | hook | `hooks/block-suitecloud-deploy.sh`, `block-suitecloud-deploy-block.json` | `hooks/bloquear-deploy-suitecloud.sh`, `bloco-bloquear-deploy-suitecloud.json` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -333,6 +334,26 @@ The English names differ on purpose: both versions can be installed together in 
   ```
   and run `/mcp` for OAuth.
 - **Test:** in the sandbox, with the dedicated role, connect and ask for a read-only SuiteQL query; note which URL worked (the FAQ says `/all`; the connect page shows `…/suiteapp/com.netsuite.mcpstandardtools`) and whether the integration record had to be enabled by hand. Do not ask for writes. Not tested yet (no NetSuite account in this session); the source is `parcial`.
+
+## Source 024 — block SuiteCloud deploy, upload and setup
+
+- **What it does:** the `block-suitecloud-deploy` hook exits 2 on `suitecloud project:deploy` without `--dryrun`, on `file:upload` and on `account:setup`/`account:setup:ci`. The block also has `permissions.deny` for upload and setup.
+- **Install (project, requires `jq`):** copy the script, `chmod +x` and merge `block-suitecloud-deploy-block.json` into `.claude/settings.json` (don't replace it).
+  ```bash
+  mkdir -p .claude/hooks
+  cp "$REPO/en-us/claude/hooks/block-suitecloud-deploy.sh" .claude/hooks/ && chmod +x .claude/hooks/block-suitecloud-deploy.sh
+  ```
+- **Invoke:** fires on its own; check with `/hooks`.
+- **Test:** without Claude Code, with simulated JSON:
+  ```bash
+  H="$REPO/en-us/claude/hooks/block-suitecloud-deploy.sh"
+  echo '{"tool_input":{"command":"suitecloud project:deploy"}}' | "$H"; echo $?   # 2
+  echo '{"tool_input":{"command":"suitecloud project:deploy --dryrun"}}' | "$H"; echo $?   # 0
+  echo '{"tool_input":{"command":"npx suitecloud file:upload --paths /SuiteScripts/a.js"}}' | "$H"; echo $?   # 2
+  echo '{"tool_input":{"command":"suitecloud account:setup:ci"}}' | "$H"; echo $?   # 2
+  echo '{"tool_input":{"command":"suitecloud project:validate --json"}}' | "$H"; echo $?   # 0
+  ```
+  Limit: it only matches command text. Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 

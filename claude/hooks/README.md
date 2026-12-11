@@ -61,3 +61,9 @@ Instale junto da skill [`desviar-io-pesado`](../skills/desviar-io-pesado/SKILL.m
 - [`bloquear-nlapi-em-21.sh`](bloquear-nlapi-em-21.sh) + [`bloco-bloquear-nlapi-em-21.json`](bloco-bloquear-nlapi-em-21.json) — `PreToolUse` em `Write|Edit`, só `.js`/`.ts`; sai 2 se o arquivo resultante declara `@NApiVersion 2.1` e ainda tem `nlapi*`/`nlobj*` (um script 2.1 não pode chamar APIs 1.0). Deixa passar o arquivo 1.0 sem anotação 2.1, o 2.1 limpo e outros tipos de arquivo. Para `Edit`, o resultado é aproximado (arquivo sem o `old_string` + `new_string`). Comentário com `nlapi…` num arquivo 2.1 também bloqueia. O bloco traz `onFailure: "block"`.
 
 Ao converter, troque a anotação para 2.1 por último. Combina com a regra [`regras-suitescript-21.md`](../rules/regras-suitescript-21.md) e as skills [`converter-suitescript-21`](../skills/converter-suitescript-21/SKILL.md) e [`usar-plugin-suitecloud`](../skills/usar-plugin-suitecloud/SKILL.md). Mescle com os hooks das fontes 011 e 019; não substitua o `settings.json`.
+
+## Hooks da fonte 024
+
+**Destino de instalação:** `projeto` (script em `.claude/hooks/`, bloco mesclado em `.claude/settings.json`). Requer `jq`.
+
+- [`bloquear-deploy-suitecloud.sh`](bloquear-deploy-suitecloud.sh) + [`bloco-bloquear-deploy-suitecloud.json`](bloco-bloquear-deploy-suitecloud.json) — `PreToolUse` em `Bash`; sai 2 em `project:deploy` sem `--dryrun`, `file:upload` e `account:setup`. O bloco traz `deny` para upload e setup (não para deploy, porque deny bloquearia também `--dryrun`). Casa só texto: `sh -c` ou um script escrito pelo agente escapam.

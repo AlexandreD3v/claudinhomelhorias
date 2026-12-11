@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 5 de dezembro de 2026, 20:10 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 18:16 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -193,6 +193,11 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - Pedido do Alexandre: persistir melhor memória e o seguimento de instruções na conversão de SuiteScript com Claude e Claude Code. Ele escolheu os 10 candidatos (C1–C10) da pesquisa; montados num commit só. Agrupamento por origem distinta: **020** plugin e skills da Oracle no marketplace (C1+C10); **021** processo oficial no Oracle Help Center (C2); **022** steering oficial da Anthropic (C3 hook, C4 regra com `paths`, C5 onde persistir, C7 trecho de CLAUDE.md, C8 estilo de saída); **023** conector MCP do NetSuite (C6) com o projeto do app (C9), que só reaproveita a memória isolada da 014 e usa o conector. Todas `parcial`.
 - Alvo sempre SuiteScript 2.1. As skills da Oracle **não** foram copiadas (UPL permitiria): só guias apontando. Conflitos registrados com os dois lados: 2.0/2.x × 2.1 (testar as preferências 2.1 em sandbox antes de trocar a anotação), nomes de skill no exemplo da Oracle × pastas reais, conector que pode criar e alterar registros (papel não-Administrador dedicado; Administrator não é suportado), URL `/all` × URL da SuiteApp.
 - Hook `bloquear-nlapi-em-21` (e espelho) no padrão da 011 (`jq`, saída 2, `onFailure: "block"`), modo 100755, testado com JSON simulado: 2.1 com `nlapi` bloqueia; 2.1 limpo passa; 1.0 sem anotação 2.1 passa. Nada testado dentro do Claude Code nem numa conta NetSuite.
+
+### 2026-12-11 — Fontes 024–065 (42 candidatos, um commit por fonte)
+
+- Alexandre escolheu os 42 candidatos da pesquisa de 11/12 (A1–A22 pacote SuiteScript → 024–045; B1–B20 Claude Code geral → 046–065) e pediu **um commit por fonte**, exceção explícita à premissa de lote. Todas `parcial`.
+- **024** — hook `bloquear-deploy-suitecloud` (deploy só com `--dryrun`; upload e setup bloqueados; deny para upload/setup). Testado com JSON simulado: 6/6.
 
 ## Como retomar uma sessão
 

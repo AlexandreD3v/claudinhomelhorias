@@ -52,6 +52,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 023 | 2026-12-05 20:01 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_0714082142.html | Conector MCP oficial do NetSuite (NetSuite AI Connector) no app Claude e no Claude Code | ambos | Servidor MCP remoto da Oracle (OAuth 2.0 com PKCE); exige papel não-Administrador; as ferramentas podem criar e alterar registros. URL `/all` (FAQ) × URL da SuiteApp (página de conexão). Projeto do app dedicado à conversão, com memória isolada (014). | `claude-app/guias/conector-netsuite-e-projeto-de-conversao.md` (configuracoes e app-claude) | parcial |
 
+| 024 | 2026-12-11 17:59 | https://seamset.com/guides/ai-suitescript-development | Bloquear deploy/upload/setup do SuiteCloud (hook Bash + deny) | claude-code | Hook `PreToolUse` em Bash bloqueia `project:deploy` (libera `--dryrun`), `file:upload` e `account:setup`; deny para upload/setup. Testado com JSON simulado; casa só texto. | `claude/hooks/bloquear-deploy-suitecloud.sh` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **024**.
+Próximo número livre: **025**.

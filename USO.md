@@ -54,6 +54,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 022 | snippet | `snippets/claude-md-conversao-suitescript.md` | `snippets/claude-md-suitescript-conversion.md` |
 | 022 | estilo de saída | `relatorio-conversao-ss21` | `ss21-conversion-report` |
 | 023 | guia do app | `guias/conector-netsuite-e-projeto-de-conversao.md` | `guides/netsuite-connector-and-conversion-project.md` |
+| 024 | hook | `hooks/bloquear-deploy-suitecloud.sh`, `bloco-bloquear-deploy-suitecloud.json` | `hooks/block-suitecloud-deploy.sh`, `block-suitecloud-deploy-block.json` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -333,6 +334,26 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
   e rode `/mcp` para o OAuth.
 - **Testar:** no sandbox, com o papel dedicado, conecte e peça uma consulta SuiteQL de leitura; anote qual URL funcionou (a FAQ manda `/all`; a página de conexão mostra `…/suiteapp/com.netsuite.mcpstandardtools`) e se o registro de integração precisou ser habilitado à mão. Não peça escrita. Ainda não testado (sem conta NetSuite nesta sessão); a fonte está `parcial`.
+
+## Fonte 024 — bloquear deploy, upload e setup do SuiteCloud
+
+- **O que faz:** o hook `bloquear-deploy-suitecloud` sai 2 em `suitecloud project:deploy` sem `--dryrun`, em `file:upload` e em `account:setup`/`account:setup:ci`. O bloco também traz `permissions.deny` para upload e setup.
+- **Instalar (projeto, requer `jq`):** copie o script, `chmod +x` e mescle `bloco-bloquear-deploy-suitecloud.json` no `.claude/settings.json` (não substitua).
+  ```bash
+  mkdir -p .claude/hooks
+  cp "$REPO/claude/hooks/bloquear-deploy-suitecloud.sh" .claude/hooks/ && chmod +x .claude/hooks/bloquear-deploy-suitecloud.sh
+  ```
+- **Invocar:** dispara sozinho; confira com `/hooks`.
+- **Testar:** sem Claude Code, com JSON simulado:
+  ```bash
+  H="$REPO/claude/hooks/bloquear-deploy-suitecloud.sh"
+  echo '{"tool_input":{"command":"suitecloud project:deploy"}}' | "$H"; echo $?   # 2
+  echo '{"tool_input":{"command":"suitecloud project:deploy --dryrun"}}' | "$H"; echo $?   # 0
+  echo '{"tool_input":{"command":"npx suitecloud file:upload --paths /SuiteScripts/a.js"}}' | "$H"; echo $?   # 2
+  echo '{"tool_input":{"command":"suitecloud account:setup:ci"}}' | "$H"; echo $?   # 2
+  echo '{"tool_input":{"command":"suitecloud project:validate --json"}}' | "$H"; echo $?   # 0
+  ```
+  Limite: casa só o texto do comando. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 
