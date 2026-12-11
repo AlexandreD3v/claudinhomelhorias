@@ -62,6 +62,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 028 | subagente | `inventariar-suitescripts` | `suitescript-inventory-agent` |
 | 029 | hook | `hooks/rodar-eslint-suitescript.sh`, `bloco-rodar-eslint-suitescript.json` | `hooks/run-suitescript-eslint.sh`, `run-suitescript-eslint-block.json` |
 | 030 | skill | `checar-compat-suitescript` | `check-suitescript-compat` |
+| 031 | skill | `testar-suitescript-jest` | `test-suitescript-jest` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -435,6 +436,17 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 - **Invocar:** `/checar-compat-suitescript`.
 - **Testar:** leia a skill e siga os passos num branch de teste; compare com revisão manual. Ainda não testado na sessão; a fonte está `parcial`.
 
+## Fonte 031 — testes Jest com os stubs oficiais da Oracle
+
+- **O que faz:** a skill `testar-suitescript-jest` monta Jest com `@oracle/suitecloud-unit-testing` e exige `npx jest` verde antes de "pronto". Registra o conflito Node 22 × 24.
+- **Instalar (usuario):**
+  ```bash
+  mkdir -p ~/.claude/skills
+  cp -R "$REPO/claude/skills/testar-suitescript-jest" ~/.claude/skills/
+  ```
+- **Invocar:** `/testar-suitescript-jest` ou deixe o Claude chamar ao converter.
+- **Testar:** num projeto de teste, rode a skill e confira se `npx jest` executa com os stubs. Ainda não testado na sessão; a fonte está `parcial`.
+
 ## Ferramentas do próprio repositório
 
 Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuario) e `extrator-fonte` (subagente, usuario) processam um link novo seguindo o [guia](GUIA-ANALISE-SITE.md): instale com `cp -R "$REPO/claude/skills/processar-fonte" ~/.claude/skills/` e `cp "$REPO/claude/agents/extrator-fonte.md" ~/.claude/agents/`, e invoque com `/processar-fonte <url>` no checkout deste repositório. O estilo `conciso-ptbr` (usuario) vai para `~/.claude/output-styles/` e se liga com `/output-style` ou `"outputStyle": "conciso-ptbr"` no settings.
@@ -443,7 +455,7 @@ Não vêm de fonte externa; servem ao pipeline. `processar-fonte` (skill, usuari
 
 Objetivo: ver, no seu uso, se a versão em inglês gasta menos contexto ou é seguida melhor que a em português. Não há número oficial sobre isso; é preciso medir.
 
-**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `delegar-e-revisar`/`delegate-and-review`, `desviar-io-pesado`/`offload-heavy-io`, `usar-plugin-suitecloud`/`use-suitecloud-plugin`, `converter-suitescript-21`/`convert-suitescript-21`, `onde-persistir-instrucoes`/`where-to-persist-instructions`, `revisar-governanca-suitescript`/`review-suitescript-governance`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
+**Isole as duas versões.** Com as duas instaladas juntas, as descrições das skills automáticas (`usar-opusplan`/`use-opusplan`, `usar-code-mode`/`use-code-mode`, `usar-skills-pelo-mcp`/`use-mcp-skills`, `cuidar-cache-da-sessao`/`protect-session-cache`, `limpar-sessao`/`clean-session`, `usar-rewind`/`use-rewind`, `usar-worktree`/`use-worktree`, `usar-auto-memory`/`use-auto-memory`, `encontrar-bugs-de-logica`/`hunt-logic-bugs`, `delegar-e-revisar`/`delegate-and-review`, `desviar-io-pesado`/`offload-heavy-io`, `usar-plugin-suitecloud`/`use-suitecloud-plugin`, `converter-suitescript-21`/`convert-suitescript-21`, `onde-persistir-instrucoes`/`where-to-persist-instructions`, `revisar-governanca-suitescript`/`review-suitescript-governance`, `testar-suitescript-jest`/`test-suitescript-jest`, `processar-fonte`/`process-source`) entram duas vezes na lista de skills, e o Claude pode escolher qualquer uma. Para comparar, instale um idioma por vez, ou use um diretório de configuração para cada um (pode pedir login de novo):
 
 ```bash
 CLAUDE_CONFIG_DIR=~/.claude-ptbr claude   # só os artefatos pt-BR instalados aqui

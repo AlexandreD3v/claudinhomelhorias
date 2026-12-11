@@ -66,6 +66,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [030](030-eslint-plugin-suitescript-compat.md) | 2026-12-11 17:59 | https://github.com/hannasdev/eslint-plugin-suitescript-compat | 2.0/2.x × 2.1 compatibility (0.x ESLint plugin, guide only) | claude-code | A guide skill to evaluate `eslint-plugin-suitescript-compat` 0.2.6 (preview, not audited) on a branch; covers 2.0/2.x files the 022 hook does not see. | `en-us/claude/skills/check-suitescript-compat/SKILL.md` (user) | parcial |
 
+| [031](031-oracle-suitecloud-unit-testing.md) | 2026-12-11 17:59 | https://github.com/oracle/netsuite-suitecloud-sdk/tree/master/packages/unit-testing | Jest tests with @oracle/suitecloud-unit-testing | claude-code | A skill that sets up Jest with the official 2.x stubs (UPL, only linked) and requires green output; Node 22 (README) × 24 (CLI 4.0) conflict. | `en-us/claude/skills/test-suitescript-jest/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **031** (same numbering in both languages).
+Next free number: **032** (same numbering in both languages).
