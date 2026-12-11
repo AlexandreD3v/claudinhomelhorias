@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 11, 2026, 18:31 (America/Sao_Paulo).
+Last updated: December 11, 2026, 18:33 (America/Sao_Paulo).
 
 ## Goal
 
@@ -225,6 +225,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **048** — `status-line` script (statusLine; estimated cost). Tested with simulated JSON, including empty JSON.
 - **049** — `setup-large-repo` guide skill (`claudeMdExcludes`, read deny, `sparsePaths`).
 - **050** — `use-security-guidance` guide skill (venv and pip on first run; per-turn review uses tokens).
+- **051** — `use-hookify` guide skill (regex rules, `warn`/`block`).
 
 ## How to resume a session
 

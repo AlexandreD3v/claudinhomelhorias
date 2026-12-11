@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 11 de dezembro de 2026, 18:31 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 18:33 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -224,6 +224,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **048** — script `linha-status` (statusLine; custo estimado). Testado com JSON simulado, inclusive JSON vazio.
 - **049** — skill-guia `configurar-repo-grande` (`claudeMdExcludes`, deny de leitura, `sparsePaths`).
 - **050** — skill-guia `usar-security-guidance` (venv e pip na primeira execução; revisão por turno consome tokens).
+- **051** — skill-guia `usar-hookify` (regras regex `warn`/`block`).
 
 ## Como retomar uma sessão
 

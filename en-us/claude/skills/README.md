@@ -40,3 +40,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`debug-config`](debug-config/SKILL.md) (`diagnosticar-config`) — official checklist for an ignored instruction: did it load? then, is it well written? (destination: user; source 047).
 - [`setup-large-repo`](setup-large-repo/SKILL.md) (`configurar-repo-grande`) — official settings for monorepos: `claudeMdExcludes`, read deny, `worktree.sparsePaths` (destination: user; source 049).
 - [`use-security-guidance`](use-security-guidance/SKILL.md) (`usar-security-guidance`) — guide to the official `security-guidance` plugin (requirements, venv/pip, cost) (destination: user; source 050).
+- [`use-hookify`](use-hookify/SKILL.md) (`usar-hookify`) — guide to the official `hookify` plugin (regex rules, `warn`/`block`) (destination: user; source 051).
