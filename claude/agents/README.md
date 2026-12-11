@@ -8,4 +8,4 @@ Cada subagente é um Markdown com frontmatter em `.claude/agents/nome.md` (proje
 
 Prioridade se o mesmo `name` existir em vários lugares: settings gerenciados > flag `--agents` > projeto > usuário > plugin.
 
-Subagentes neste pacote: [`extrator-fonte.md`](extrator-fonte.md) (pipeline do repositório); [`leitor-barato.md`](leitor-barato.md) e [`gerador-boilerplate.md`](gerador-boilerplate.md) (fonte 019, `model: haiku`, destino `usuario`); [`revisor-governanca.md`](revisor-governanca.md) (fonte 027, destino `usuario`); [`inventariar-suitescripts.md`](inventariar-suitescripts.md) (fonte 028, destino `usuario`, só ideia).
+Subagentes neste pacote: [`extrator-fonte.md`](extrator-fonte.md) (pipeline do repositório); [`leitor-barato.md`](leitor-barato.md) e [`gerador-boilerplate.md`](gerador-boilerplate.md) (fonte 019, `model: haiku`, destino `usuario`); [`revisor-governanca.md`](revisor-governanca.md) (fonte 027, destino `usuario`); [`inventariar-suitescripts.md`](inventariar-suitescripts.md) (fonte 028, destino `usuario`, só ideia); [`revisor-conversao-memoria.md`](revisor-conversao-memoria.md) (fonte 039, destino `usuario`, `memory: project`).

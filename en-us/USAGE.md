@@ -70,6 +70,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 036 | hook | `hooks/reinject-handoff.sh`, `hooks/precompact-instructions.sh`, `session-memory-block.json` | `hooks/reinjetar-handoff.sh`, `hooks/instrucoes-precompact.sh`, `bloco-memoria-de-sessao.json` |
 | 037 | snippet | `snippets/claude-md-lessons-learned.md` | `snippets/claude-md-licoes-aprendidas.md` |
 | 038 | hook | `hooks/log-loaded-instructions.sh`, `log-loaded-instructions-block.json` | `hooks/registrar-instrucoes-carregadas.sh`, `bloco-registrar-instrucoes-carregadas.json` |
+| 039 | subagent | `conversion-reviewer-memory` | `revisor-conversao-memoria` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -555,6 +556,17 @@ The English names differ on purpose: both versions can be installed together in 
   cat "$P/.claude/loaded-instructions.log"   # time, path_glob_match, Project, /p/.claude/rules/r.md, /p/a.js
   ```
   Not yet tested in a session; the source is `parcial`.
+
+## Source 039 — reviewer subagent with project memory
+
+- **What it does:** the `conversion-reviewer-memory` subagent (`memory: project`) reviews conversions and accumulates codebase patterns in `.claude/agent-memory/conversion-reviewer-memory/`.
+- **Install (user; memory in project):**
+  ```bash
+  mkdir -p ~/.claude/agents
+  cp "$REPO/en-us/claude/agents/conversion-reviewer-memory.md" ~/.claude/agents/
+  ```
+- **Invoke:** "use conversion-reviewer-memory on x.js and check your memory".
+- **Test:** review two scripts with the same defect in different sessions and see if the second shows as "seen before"; check with `git status` that nothing outside memory changed. Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 

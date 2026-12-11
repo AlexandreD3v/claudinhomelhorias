@@ -82,6 +82,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 038 | 2026-12-11 17:59 | https://code.claude.com/docs/en/hooks | Log de InstructionsLoaded | claude-code | Hook que anota hora, motivo, escopo e arquivo de cada CLAUDE.md/regra carregado em `.claude/instrucoes-carregadas.log`; só observa. Testado com JSON simulado. | `claude/hooks/registrar-instrucoes-carregadas.sh` (projeto) | parcial |
 
+| 039 | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Subagente revisor com memory: project | claude-code | Revisor de conversão que lê e atualiza `.claude/agent-memory/`; a doc acrescenta Write/Edit (valem fora da memória) e o campo não funciona sem auto memory. | `claude/agents/revisor-conversao-memoria.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **039**.
+Próximo número livre: **040**.

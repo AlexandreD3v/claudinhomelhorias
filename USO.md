@@ -70,6 +70,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 036 | hook | `hooks/reinjetar-handoff.sh`, `hooks/instrucoes-precompact.sh`, `bloco-memoria-de-sessao.json` | `hooks/reinject-handoff.sh`, `hooks/precompact-instructions.sh`, `session-memory-block.json` |
 | 037 | snippet | `snippets/claude-md-licoes-aprendidas.md` | `snippets/claude-md-lessons-learned.md` |
 | 038 | hook | `hooks/registrar-instrucoes-carregadas.sh`, `bloco-registrar-instrucoes-carregadas.json` | `hooks/log-loaded-instructions.sh`, `log-loaded-instructions-block.json` |
+| 039 | subagente | `revisor-conversao-memoria` | `conversion-reviewer-memory` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -555,6 +556,17 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   cat "$P/.claude/instrucoes-carregadas.log"   # hora, path_glob_match, Project, /p/.claude/rules/r.md, /p/a.js
   ```
   Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 039 — subagente revisor com memória de projeto
+
+- **O que faz:** o subagente `revisor-conversao-memoria` (`memory: project`) revisa conversões e acumula padrões da base em `.claude/agent-memory/revisor-conversao-memoria/`.
+- **Instalar (usuario; memória no projeto):**
+  ```bash
+  mkdir -p ~/.claude/agents
+  cp "$REPO/claude/agents/revisor-conversao-memoria.md" ~/.claude/agents/
+  ```
+- **Invocar:** "use o revisor-conversao-memoria em x.js e consulte sua memória".
+- **Testar:** revise dois scripts com o mesmo defeito em sessões diferentes e veja se o segundo aparece como "já visto"; confira com `git status` que nada fora da memória mudou. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

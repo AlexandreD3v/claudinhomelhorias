@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 11, 2026, 18:23 (America/Sao_Paulo).
+Last updated: December 11, 2026, 18:27 (America/Sao_Paulo).
 
 ## Goal
 
@@ -213,6 +213,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **036** — `reinject-handoff` (SessionStart `resume|compact`, `additionalContext` ≤ 9,000 characters) and `precompact-instructions` (PreCompact) hooks. Tested with simulated JSON: valid JSON, cut at 9,053 bytes, default text and own file.
 - **037** — `claude-md-lessons-learned` snippet (imports `@lessons-learned.md`; personal practice, not official).
 - **038** — `log-loaded-instructions` hook (InstructionsLoaded; observe only). Tested with simulated JSON: TSV line written, exit 0.
+- **039** — `conversion-reviewer-memory` subagent (`memory: project`; conflict: memory adds Write/Edit).
 
 ## How to resume a session
 

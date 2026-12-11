@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 11 de dezembro de 2026, 18:23 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 18:27 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -212,6 +212,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **036** — hooks `reinjetar-handoff` (SessionStart `resume|compact`, `additionalContext` ≤ 9.000 caracteres) e `instrucoes-precompact` (PreCompact). Testados com JSON simulado: JSON válido, corte em 9.053 bytes, texto padrão e arquivo próprio.
 - **037** — trecho `claude-md-licoes-aprendidas` (importa `@licoes-aprendidas.md`; prática pessoal, não oficial).
 - **038** — hook `registrar-instrucoes-carregadas` (InstructionsLoaded; só observa). Testado com JSON simulado: linha TSV gravada, exit 0.
+- **039** — subagente `revisor-conversao-memoria` (`memory: project`; conflito: memory acrescenta Write/Edit).
 
 ## Como retomar uma sessão
 

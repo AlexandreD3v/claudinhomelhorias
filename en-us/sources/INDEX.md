@@ -82,6 +82,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [038](038-instructionsloaded-hook.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/hooks | InstructionsLoaded log | claude-code | A hook that writes time, reason, scope and file of each loaded CLAUDE.md/rule to `.claude/loaded-instructions.log`; observe only. Tested with simulated JSON. | `en-us/claude/hooks/log-loaded-instructions.sh` (project) | parcial |
 
+| [039](039-project-memory-subagent.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Reviewer subagent with memory: project | claude-code | A conversion reviewer that reads and updates `.claude/agent-memory/`; the docs add Write/Edit (valid outside memory) and the field does nothing without auto memory. | `en-us/claude/agents/conversion-reviewer-memory.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **039** (same numbering in both languages).
+Next free number: **040** (same numbering in both languages).
