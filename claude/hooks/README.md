@@ -79,3 +79,9 @@ Ao converter, troque a anotação para 2.1 por último. Combina com a regra [`re
 **Destino de instalação:** `projeto` (script em `.claude/hooks/`, bloco mesclado em `.claude/settings.json`). Requer `jq`.
 
 - [`proteger-js-compilado.sh`](proteger-js-compilado.sh) + [`bloco-proteger-js-compilado.json`](bloco-proteger-js-compilado.json) — `PreToolUse` em `Write|Edit`; com `tsconfig.json` na raiz, sai 2 em `.js` dentro de `FileCabinet/SuiteScripts/` (saída do compilador). Pasta ajustável por `PASTA_COMPILADA`.
+
+## Hooks da fonte 036
+
+**Destino de instalação:** `projeto` (script em `.claude/hooks/`, bloco mesclado em `.claude/settings.json`). Requer `jq`.
+
+- [`reinjetar-handoff.sh`](reinjetar-handoff.sh) + [`instrucoes-precompact.sh`](instrucoes-precompact.sh) + [`bloco-memoria-de-sessao.json`](bloco-memoria-de-sessao.json) — `SessionStart` (`resume|compact`) devolve o começo do `HANDOFF.md` como `additionalContext` (corte em 9.000 caracteres; a doc limita a 10.000); `PreCompact` imprime as instruções do resumo. Não bloqueiam.

@@ -79,3 +79,9 @@ When converting, switch the annotation to 2.1 last. Pairs with the [`suitescript
 **Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
 
 - [`protect-compiled-js.sh`](protect-compiled-js.sh) + [`protect-compiled-js-block.json`](protect-compiled-js-block.json) — `PreToolUse` on `Write|Edit`; with `tsconfig.json` at the root, exits 2 on `.js` under `FileCabinet/SuiteScripts/` (compiler output). Folder adjustable via `COMPILED_DIR`.
+
+## Source 036 hooks
+
+**Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
+
+- [`reinject-handoff.sh`](reinject-handoff.sh) + [`precompact-instructions.sh`](precompact-instructions.sh) + [`session-memory-block.json`](session-memory-block.json) — `SessionStart` (`resume|compact`) returns the start of `HANDOFF.md` as `additionalContext` (cut at 9,000 characters; the docs cap it at 10,000); `PreCompact` prints the summary instructions. They don't block.

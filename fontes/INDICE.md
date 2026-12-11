@@ -76,6 +76,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 035 | 2026-12-11 17:59 | https://code.claude.com/docs/en/github-actions | Claude Code GitHub Action para revisar PRs de conversão | claude-code | Skill-guia: `/install-github-app`, workflow com `code-review@claude-plugins-official`, `id-token: write`, `claude_args`; a action lê CLAUDE.md e regras. Custo por PR. | `claude/skills/revisar-pr-com-claude-action/SKILL.md` (usuario) | parcial |
 
+| 036 | 2026-12-11 17:59 | https://code.claude.com/docs/en/hooks | Memória de sessão com hooks SessionStart/PreCompact | claude-code | Hook `SessionStart` (`resume|compact`) reinjeta o começo do HANDOFF.md via `additionalContext` (corte em 9.000 caracteres); `PreCompact` imprime instruções do resumo. Testados com JSON simulado. | `claude/hooks/reinjetar-handoff.sh`, `claude/hooks/instrucoes-precompact.sh` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **036**.
+Próximo número livre: **037**.

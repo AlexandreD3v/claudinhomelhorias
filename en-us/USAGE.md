@@ -67,6 +67,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 033 | skill | `suitecloud-github-ci` (with `workflow-template.yml`) | `ci-suitecloud-github` (com `modelo-workflow.yml`) |
 | 034 | skill | `validate-suitecloud-project` | `validar-projeto-suitecloud` |
 | 035 | skill | `review-pr-with-claude-action` | `revisar-pr-com-claude-action` |
+| 036 | hook | `hooks/reinject-handoff.sh`, `hooks/precompact-instructions.sh`, `session-memory-block.json` | `hooks/reinjetar-handoff.sh`, `hooks/instrucoes-precompact.sh`, `bloco-memoria-de-sessao.json` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -505,6 +506,28 @@ The English names differ on purpose: both versions can be installed together in 
   ```
 - **Invoke:** `/review-pr-with-claude-action`.
 - **Test:** in a test repository, open a PR with a leftover `nlapi` in a 2.1 file and see if the review flags it. Not yet tested in a session; the source is `parcial`.
+
+## Source 036 — session memory with SessionStart and PreCompact
+
+- **What it does:** `reinject-handoff` returns the start of `HANDOFF.md` as `additionalContext` on resume or compaction; `precompact-instructions` prints what compaction should keep (from `.claude/compact-instructions.md` or a default text).
+- **Install (project, `reinject-handoff` requires `jq`):**
+  ```bash
+  mkdir -p .claude/hooks
+  cp "$REPO/en-us/claude/hooks/reinject-handoff.sh" "$REPO/en-us/claude/hooks/precompact-instructions.sh" .claude/hooks/
+  chmod +x .claude/hooks/reinject-handoff.sh .claude/hooks/precompact-instructions.sh
+  ```
+  Merge `session-memory-block.json` into `.claude/settings.json`.
+- **Invoke:** they fire on their own on `/resume`, `/compact` and auto-compaction; check with `/hooks`.
+- **Test:** without Claude Code:
+  ```bash
+  A="$REPO/en-us/claude/hooks/reinject-handoff.sh"; B="$REPO/en-us/claude/hooks/precompact-instructions.sh"; P=$(mktemp -d)
+  printf "# Handoff\n- convertidos: a.js\n" > "$P/HANDOFF.md"
+  echo "{}" | CLAUDE_PROJECT_DIR="$P" "$A" | jq -r .hookSpecificOutput.hookEventName   # SessionStart
+  head -c 20000 /dev/zero | tr "\0" x > "$P/big.md"; echo "{}" | CLAUDE_PROJECT_DIR="$P" HANDOFF_FILE="$P/big.md" "$A" | jq -r .hookSpecificOutput.additionalContext | wc -c   # < 10000
+  echo "{}" | CLAUDE_PROJECT_DIR="$P" "$B"; echo $?   # default instructions and 0
+  mkdir -p "$P/.claude"; echo "Preserve X" > "$P/.claude/compact-instructions.md"; echo "{}" | CLAUDE_PROJECT_DIR="$P" "$B"   # Preserve X
+  ```
+  Not yet tested in a session; the source is `parcial`.
 
 ## The repository's own tools
 
