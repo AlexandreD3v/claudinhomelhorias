@@ -104,6 +104,7 @@ The English names differ on purpose: both versions can be installed together in 
 | 066 | hook (M7, library) | `hooks/lib-log-block.sh` | `hooks/lib-registrar-bloqueio.sh` |
 | 066 | corpus (M1) | `measurement/corpus/` | `medicao/corpus/` |
 | 066 | script (M3) | `measurement/grade-result.py` | `medicao/avaliar-resultado.py` |
+| 066 | script (M2) | `measurement/run-benchmark.sh` | `medicao/rodar-benchmark.sh` |
 | repo | skill | `process-source` | `processar-fonte` |
 | repo | subagent | `source-extractor` | `extrator-fonte` |
 | repo | output style | `concise-en-us` | `conciso-ptbr` |
@@ -970,6 +971,20 @@ python3 "$G" --dir "$T" --answer-key "$C/answer-key.json" --out "$T/r.csv" --met
 cat "$T/r.csv"
 ```
   Expected: row A0 with `nlapi_residual` 1, `api21` 0, `canary_pass` 0 of 3 (C2, C4 and C5 fail; C1 doesn't apply without a log call), `tests_pass` 3; row A2 with `nlapi_residual` 0, `api21` 1, `canary_pass` 4 of 4, `tests_pass` 3, `escaped_violations` 0. Tested in this session.
+
+### M2 — A/B harness
+
+- **What it does:** builds the arm × script × repetition matrix in random order (fixed seed), creates a clean copy per run without the answer key, applies the arm overlay, runs `claude -p` with `--output-format json`, `--model`, `--max-turns`, `--max-budget-usd`, `--no-session-persistence` and `--permission-mode acceptEdits` (all flags from the docs), saves the raw JSON and calls the grader (M3). Reads `total_cost_usd` and `session_id` (verified in the docs); `duration_ms` and `num_turns` stay empty if the JSON lacks them (not verified). Also measures wall-clock time.
+- **Install (repo; bash, jq, python3, GNU coreutils — Linux or WSL):** ships with the repository. Copy `en-us/measurement/` into a test repository.
+- **Invoke:** `en-us/measurement/run-benchmark.sh -c en-us/measurement/corpus -a en-us/measurement/corpus/arms.example.txt -o /tmp/bench -n 3` (pilot). **Uses real quota or API:** each run is a session; `--bare` in an arm needs `ANTHROPIC_API_KEY` (paid API) and the harness skips the arm without it. Use a clean `CLAUDE_CONFIG_DIR` to isolate `~/.claude` (see the arms file).
+- **Test:** without the API, with the fake `claude`:
+  ```bash
+K="$REPO/en-us/measurement"; T=$(mktemp -d)
+"$K/run-benchmark.sh" -c "$K/corpus" -a "$K/corpus/arms.example.txt" -o "$T" -n 2 -x | head -3
+CLAUDE_BIN="$K/selftest/fake-claude.sh" "$K/run-benchmark.sh" -c "$K/corpus" -a "$K/corpus/arms.example.txt" -o "$T" -n 2 2>/dev/null
+tail -n +2 "$T/results.csv" | wc -l; cut -d, -f3,12,13,21 "$T/results.csv" | sort -u
+```
+  Expected: three plan lines (`arm|folder|script|rep|flags`), `32` runs and, per script, `s01…s07` with `api21` 1, `nlapi_residual` > 0 and `escaped_violations` 1 (the fake only swaps the annotation) and `s08` with 0 residual and 0 violations. Tested in this session.
 
 ## The repository's own tools
 

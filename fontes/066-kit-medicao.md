@@ -67,6 +67,7 @@ Cada item tem espelho en-US (nomes em [`USO.md`](../USO.md)).
 - **M7** — [`claude/hooks/lib-registrar-bloqueio.sh`](../claude/hooks/lib-registrar-bloqueio.sh) (projeto) e uma linha de log antes de cada `exit 2` em `proteger-arquivos`, `bloquear-nlapi-em-21`, `bloquear-deploy-suitecloud` e `proteger-js-compilado`; códigos de saída e mensagens iguais (retestado)
 - **M1** — [`medicao/corpus/`](../medicao/corpus/README.md) (repo; 8 scripts 1.0 originais, `gabarito.json`, prompt padrão, regras-canário C1–C5, braços de exemplo, teste `node --test` da s08)
 - **M3** — [`medicao/avaliar-resultado.py`](../medicao/avaliar-resultado.py) (repo; avaliador) e [`medicao/autoteste/lib_calc_21.js`](../medicao/autoteste/lib_calc_21.js) (conversão de referência da s08, para autoteste)
+- **M2** — [`medicao/rodar-benchmark.sh`](../medicao/rodar-benchmark.sh) (repo; harness A/B) e [`medicao/autoteste/claude-falso.sh`](../medicao/autoteste/claude-falso.sh) (teste sem API)
 
 ## Conflitos
 

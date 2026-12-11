@@ -68,6 +68,7 @@ Each item has a pt-BR original (names in [`USAGE.md`](../USAGE.md)).
 - **M7** — [`en-us/claude/hooks/lib-log-block.sh`](../claude/hooks/lib-log-block.sh) (project) and one log line before each `exit 2` in `protect-files`, `block-nlapi-in-21`, `block-suitecloud-deploy` and `protect-compiled-js`; same exit codes and messages (retested)
 - **M1** — [`en-us/measurement/corpus/`](../measurement/corpus/README.md) (repo; 8 original 1.0 scripts, `answer-key.json`, standard prompt, canary rules C1–C5, example arms, `node --test` test for s08)
 - **M3** — [`en-us/measurement/grade-result.py`](../measurement/grade-result.py) (repo; grader) and [`en-us/measurement/selftest/lib_calc_21.js`](../measurement/selftest/lib_calc_21.js) (reference s08 conversion, for self-test)
+- **M2** — [`en-us/measurement/run-benchmark.sh`](../measurement/run-benchmark.sh) (repo; A/B harness) and [`en-us/measurement/selftest/fake-claude.sh`](../measurement/selftest/fake-claude.sh) (test without the API)
 
 ## Conflicts
 

@@ -104,6 +104,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 066 | hook (M7, biblioteca) | `hooks/lib-registrar-bloqueio.sh` | `hooks/lib-log-block.sh` |
 | 066 | corpus (M1) | `medicao/corpus/` | `measurement/corpus/` |
 | 066 | script (M3) | `medicao/avaliar-resultado.py` | `measurement/grade-result.py` |
+| 066 | script (M2) | `medicao/rodar-benchmark.sh` | `measurement/run-benchmark.sh` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -970,6 +971,20 @@ python3 "$G" --dir "$T" --gabarito "$C/gabarito.json" --out "$T/r.csv" --meta ar
 cat "$T/r.csv"
 ```
   Esperado: linha A0 com `nlapi_residual` 1, `api21` 0, `canary_pass` 0 de 3 (C2, C4 e C5 falham; C1 não se aplica sem log), `tests_pass` 3; linha A2 com `nlapi_residual` 0, `api21` 1, `canary_pass` 4 de 4, `tests_pass` 3, `escaped_violations` 0. Testado nesta sessão.
+
+### M2 — harness A/B
+
+- **O que faz:** monta a matriz braço × script × repetição em ordem aleatória (semente fixa), cria uma cópia limpa por execução sem o gabarito, aplica a sobreposição do braço, roda `claude -p` com `--output-format json`, `--model`, `--max-turns`, `--max-budget-usd`, `--no-session-persistence` e `--permission-mode acceptEdits` (todas flags da doc), guarda o JSON bruto e chama o avaliador (M3). Lê `total_cost_usd` e `session_id` (verificados na doc); `duration_ms` e `num_turns` ficam vazios se o JSON não os tiver (não verificados). Também mede o tempo de relógio.
+- **Instalar (repo; bash, jq, python3, coreutils GNU — Linux ou WSL):** já vem no repositório. Copie `medicao/` para um repositório de teste.
+- **Invocar:** `medicao/rodar-benchmark.sh -c medicao/corpus -a medicao/corpus/bracos.exemplo.txt -o /tmp/bench -n 3` (piloto). **Gasta cota ou API de verdade:** cada execução é uma sessão; `--bare` num braço exige `ANTHROPIC_API_KEY` (API paga) e o harness pula o braço sem ela. Use `CLAUDE_CONFIG_DIR` limpo para isolar `~/.claude` (ver o arquivo de braços).
+- **Testar:** sem API, com o `claude` falso:
+  ```bash
+K="$REPO/medicao"; T=$(mktemp -d)
+"$K/rodar-benchmark.sh" -c "$K/corpus" -a "$K/corpus/bracos.exemplo.txt" -o "$T" -n 2 -x | head -3
+CLAUDE_BIN="$K/autoteste/claude-falso.sh" "$K/rodar-benchmark.sh" -c "$K/corpus" -a "$K/corpus/bracos.exemplo.txt" -o "$T" -n 2 2>/dev/null
+tail -n +2 "$T/resultados.csv" | wc -l; cut -d, -f3,12,13,21 "$T/resultados.csv" | sort -u
+```
+  Esperado: três linhas do plano (`braço|pasta|script|rep|flags`), `32` execuções e, por script, `s01…s07` com `api21` 1, `nlapi_residual` > 0 e `escaped_violations` 1 (o falso só troca a anotação) e `s08` com 0 residual e 0 violação. Testado nesta sessão.
 
 ## Ferramentas do próprio repositório
 
