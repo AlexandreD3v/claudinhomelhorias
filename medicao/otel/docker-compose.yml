@@ -1,0 +1,10 @@
+# Fonte 066 (M8). Destino: repo (rodar na sua máquina). Recebe OTLP/HTTP do Claude Code em
+services:
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:latest  # fixe uma versão depois do piloto
+    command: ["--config=/etc/otelcol/collector.yaml"]
+    volumes:
+      - ./collector.yaml:/etc/otelcol/collector.yaml:ro
+      - ./dados:/file-exporter  # a pasta precisa existir e ser gravável pelo usuário do contêiner
+    ports:
+      - "127.0.0.1:4318:4318"

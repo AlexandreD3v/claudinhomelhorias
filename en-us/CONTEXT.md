@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 11, 2026, 18:36 (America/Sao_Paulo).
+Last updated: December 11, 2026, 20:25 (America/Sao_Paulo).
 
 ## Goal
 
@@ -240,6 +240,11 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **063** — `claude/opcional/plugin-esqueleto/` skeleton (inactive; `paths` rules, snippets and settings outside the plugin).
 - **064** — `understand-mcp-tool-search` guide skill. Partial read.
 - **065** — `use-typescript-lsp` guide skill (global install; not in the cloud).
+
+### 2026-12-11 — Source 066: measurement kit (M1–M14, one commit per artifact)
+
+- Alexandre approved the measurement plan (question t28u) and asked for the 14 artifacts, one commit each. Decision: the kit gets number 066 (convention: every processed site has a number; the kit comes from the official monitoring, costs, statusline, headless, cli-reference, env-vars, hooks, sessions, eval-builder and analytics pages). Files in `medicao/` (destination `repo`), `claude/` and `claude-app/`. Status `parcial`.
+- **M8** — local OTel recipe: inactive user settings (no `OTEL_LOG_USER_PROMPTS`) + Collector with a file exporter in `measurement/otel/`.
 
 ## How to resume a session
 

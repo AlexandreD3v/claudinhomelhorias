@@ -97,6 +97,8 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 063 | esqueleto de plugin | `opcional/plugin-esqueleto/` | `opcional/plugin-skeleton/` |
 | 064 | skill | `entender-tool-search-mcp` | `understand-mcp-tool-search` |
 | 065 | skill | `usar-typescript-lsp` | `use-typescript-lsp` |
+| 066 | settings (M8) | `settings/telemetria-local.exemplo.json` | `settings/local-telemetry.example.json` |
+| 066 | receita OTel (M8) | `medicao/otel/` | `measurement/otel/` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -874,6 +876,22 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
 - **Invocar:** `/usar-typescript-lsp`.
 - **Testar:** peça ao Claude para introduzir e corrigir um erro de tipo num `.ts` e veja o diagnóstico na conversa. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 066 — Kit de medição (M1–M14)
+
+Mede se as outras fontes funcionam: linha de base, corpus, avaliador, relatório e sinais oficiais. Visão geral: [`medicao/README.md`](medicao/README.md). Nada rodou contra o Claude Code real; os testes abaixo usam dados simulados ou um `claude` falso. **Custo:** `/insights` e `/eval-builder` gastam cota do plano; `--bare` usa API key paga. `$REPO` = caminho deste repositório.
+
+### M8 — OTel local (inativo)
+
+- **O que faz:** liga a telemetria oficial do Claude Code para um Collector na sua máquina, que grava métricas (custo, tokens) e eventos (compactações, bloqueios de hook, skills) em arquivo. Sem gravar o texto dos pedidos.
+- **Instalar (usuario + repo):** mescle [`claude/settings/telemetria-local.exemplo.json`](claude/settings/telemetria-local.exemplo.json) no `~/.claude/settings.json` (settings de projeto não valem para essas variáveis) e siga [`medicao/otel/README.md`](medicao/otel/README.md). Para ligar, troque `"0"` por `"1"`.
+- **Invocar:** nada; cada sessão envia sozinha.
+- **Testar:** sem Claude Code, só a sintaxe:
+  ```bash
+jq -e .env "$REPO/claude/settings/telemetria-local.exemplo.json" >/dev/null && echo json-ok
+python3 -c "import yaml,sys; [yaml.safe_load(open(f)) for f in sys.argv[1:]]; print('yaml-ok')" "$REPO"/medicao/otel/*.y*ml
+```
+  Esperado: `json-ok` e `yaml-ok`. Com Docker e telemetria ligada, `dados/metricas.jsonl` deve ganhar `claude_code.session.count` ao abrir uma sessão. Não testado.
 
 ## Ferramentas do próprio repositório
 

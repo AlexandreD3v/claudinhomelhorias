@@ -73,6 +73,7 @@ Ou, já dentro do Claude Code: `/add-dir /caminho/para/claudinhomelhorias`.
 | [`fontes/`](fontes/) | Notas por site (`NNN-slug.md`) |
 | [`claude/`](claude/) | Pacote instalável do Claude Code (espelho de `.claude/`) |
 | [`claude-app/`](claude-app/) | Pacote do app Claude: guias, instruções de projeto, estilos, prompts e configurações (sem instalação por cópia) |
+| [`medicao/`](medicao/README.md) | Kit de medição (fonte 066): corpus, harness A/B, avaliador, relatório, OTel local e resultados |
 | [`USO.md`](USO.md) | Como usar cada artefato, por fonte, e como comparar pt-BR com en-US |
 | [`en-us/`](en-us/) | Versão en-US de tudo: pacotes (`en-us/claude/`, `en-us/claude-app/`), [`USAGE.md`](en-us/USAGE.md), notas (`en-us/sources/`), guia, contexto, processo, templates e referências (tabela de caminhos em [`en-us/README.md`](en-us/README.md)) |
 | [`README.en-US.md`](README.en-US.md) | Visão geral do repositório em inglês |

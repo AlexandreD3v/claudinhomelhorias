@@ -1,0 +1,21 @@
+# Source 066 (M8). Destination: repo (run on your machine). Receives OTLP/HTTP from Claude Code on
+# 127.0.0.1:4318 and writes metrics and events to ./data/ (OTLP JSON, one line per export).
+# The "file" exporter ships in the Collector core and contrib distributions. Not tested.
+receivers:
+  otlp:
+    protocols:
+      http:
+        endpoint: 0.0.0.0:4318
+exporters:
+  file/m:
+    path: /file-exporter/metrics.jsonl
+  file/e:
+    path: /file-exporter/events.jsonl
+service:
+  pipelines:
+    metrics:
+      receivers: [otlp]
+      exporters: [file/m]
+    logs:
+      receivers: [otlp]
+      exporters: [file/e]

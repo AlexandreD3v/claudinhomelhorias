@@ -77,6 +77,8 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/063-anthropic-plugin-marketplace.md`](../fontes/063-anthropic-plugin-marketplace.md) | [`sources/063-anthropic-plugin-marketplace.md`](sources/063-anthropic-plugin-marketplace.md) |
 | [`fontes/064-anthropic-mcp-tool-search.md`](../fontes/064-anthropic-mcp-tool-search.md) | [`sources/064-anthropic-mcp-tool-search.md`](sources/064-anthropic-mcp-tool-search.md) |
 | [`fontes/065-anthropic-typescript-lsp.md`](../fontes/065-anthropic-typescript-lsp.md) | [`sources/065-anthropic-typescript-lsp.md`](sources/065-anthropic-typescript-lsp.md) |
+| [`fontes/066-kit-medicao.md`](../fontes/066-kit-medicao.md) | [`sources/066-measurement-kit.md`](sources/066-measurement-kit.md) |
+| [`medicao/`](../medicao/README.md) | [`measurement/`](measurement/README.md) — measurement kit (source 066) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

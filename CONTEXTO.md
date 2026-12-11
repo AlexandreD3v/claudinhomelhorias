@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 11 de dezembro de 2026, 18:36 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 20:25 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -239,6 +239,11 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **063** — esqueleto `claude/opcional/plugin-esqueleto/` (inativo; rules `paths`, snippets e settings fora do plugin).
 - **064** — skill-guia `entender-tool-search-mcp`. Leitura parcial.
 - **065** — skill-guia `usar-typescript-lsp` (instalação global; não roda na nuvem).
+
+### 2026-12-11 — Fonte 066: kit de medição (M1–M14, um commit por artefato)
+
+- Alexandre aprovou o plano de medição (pergunta t28u) e pediu os 14 artefatos, um commit cada. Decisão: o kit leva o número 066 (convenção: todo site processado tem número; o kit nasce das páginas oficiais de monitoring, costs, statusline, headless, cli-reference, env-vars, hooks, sessions, eval-builder e analytics). Arquivos em `medicao/` (destino `repo`), `claude/` e `claude-app/`. Status `parcial`.
+- **M8** — receita OTel local: settings de usuário inativo (sem `OTEL_LOG_USER_PROMPTS`) + Collector com exporter de arquivo em `medicao/otel/`.
 
 ## Como retomar uma sessão
 
