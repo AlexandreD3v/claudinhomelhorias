@@ -62,6 +62,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [028](028-suitescript-inventory-subagent.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Script inventory subagent (idea only) | claude-code | A read-only `haiku` subagent that tabulates version, type and `nlapi*` per line; the reference 0.x npm package had a 404 repository and is not recommended. | `en-us/claude/agents/suitescript-inventory-agent.md` (user) | parcial |
 
+| [029](029-eslint-plugin-suitescript.md) | 2026-12-11 17:59 | https://github.com/acdvs/eslint-plugin-suitescript | SuiteScript ESLint as feedback (PostToolUse hook) | claude-code | The hook runs the project's ESLint on the written `.js`/`.ts` and returns the error to Claude (exit 2); community plugin `eslint-plugin-suitescript` 3.0.0. Tested with a fake ESLint. | `en-us/claude/hooks/run-suitescript-eslint.sh` (project) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **029** (same numbering in both languages).
+Next free number: **030** (same numbering in both languages).

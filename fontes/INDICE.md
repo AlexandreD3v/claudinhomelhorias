@@ -62,6 +62,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 028 | 2026-12-11 17:59 | https://code.claude.com/docs/en/sub-agents | Subagente de inventário de scripts (só ideia) | claude-code | Subagente `haiku` só leitura que tabela versão, tipo e `nlapi*` por linha; o pacote npm 0.x de referência teve repositório 404 e não é recomendado. | `claude/agents/inventariar-suitescripts.md` (usuario) | parcial |
 
+| 029 | 2026-12-11 17:59 | https://github.com/acdvs/eslint-plugin-suitescript | ESLint SuiteScript como feedback (hook PostToolUse) | claude-code | Hook roda o ESLint do projeto no `.js`/`.ts` gravado e devolve o erro ao Claude (exit 2); plugin comunitário `eslint-plugin-suitescript` 3.0.0. Testado com ESLint falso. | `claude/hooks/rodar-eslint-suitescript.sh` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **029**.
+Próximo número livre: **030**.

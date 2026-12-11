@@ -67,3 +67,9 @@ Ao converter, troque a anotação para 2.1 por último. Combina com a regra [`re
 **Destino de instalação:** `projeto` (script em `.claude/hooks/`, bloco mesclado em `.claude/settings.json`). Requer `jq`.
 
 - [`bloquear-deploy-suitecloud.sh`](bloquear-deploy-suitecloud.sh) + [`bloco-bloquear-deploy-suitecloud.json`](bloco-bloquear-deploy-suitecloud.json) — `PreToolUse` em `Bash`; sai 2 em `project:deploy` sem `--dryrun`, `file:upload` e `account:setup`. O bloco traz `deny` para upload e setup (não para deploy, porque deny bloquearia também `--dryrun`). Casa só texto: `sh -c` ou um script escrito pelo agente escapam.
+
+## Hooks da fonte 029
+
+**Destino de instalação:** `projeto` (script em `.claude/hooks/`, bloco mesclado em `.claude/settings.json`). Requer `jq`.
+
+- [`rodar-eslint-suitescript.sh`](rodar-eslint-suitescript.sh) + [`bloco-rodar-eslint-suitescript.json`](bloco-rodar-eslint-suitescript.json) — `PostToolUse` em `Write|Edit`, só `.js`/`.ts`; roda o `node_modules/.bin/eslint` do projeto e sai 2 se o lint falhar (a gravação já aconteceu; o Claude corrige). Sem ESLint instalado, não faz nada. Plugin sugerido: `eslint-plugin-suitescript` (comunitário).

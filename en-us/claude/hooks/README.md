@@ -67,3 +67,9 @@ When converting, switch the annotation to 2.1 last. Pairs with the [`suitescript
 **Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
 
 - [`block-suitecloud-deploy.sh`](block-suitecloud-deploy.sh) + [`block-suitecloud-deploy-block.json`](block-suitecloud-deploy-block.json) — `PreToolUse` on `Bash`; exits 2 on `project:deploy` without `--dryrun`, `file:upload` and `account:setup`. The block has `deny` for upload and setup (not deploy, since deny would also block `--dryrun`). Text matching only: `sh -c` or a script the agent writes slip through.
+
+## Source 029 hooks
+
+**Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
+
+- [`run-suitescript-eslint.sh`](run-suitescript-eslint.sh) + [`run-suitescript-eslint-block.json`](run-suitescript-eslint-block.json) — `PostToolUse` on `Write|Edit`, `.js`/`.ts` only; runs the project's `node_modules/.bin/eslint` and exits 2 if lint fails (the write already happened; Claude fixes it). Without ESLint installed, it does nothing. Suggested plugin: `eslint-plugin-suitescript` (community).

@@ -60,6 +60,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 026 | regra | `rules/governanca-suitescript.md` | `rules/suitescript-governance-rules.md` |
 | 027 | subagente | `revisor-governanca` | `governance-reviewer` |
 | 028 | subagente | `inventariar-suitescripts` | `suitescript-inventory-agent` |
+| 029 | hook | `hooks/rodar-eslint-suitescript.sh`, `bloco-rodar-eslint-suitescript.json` | `hooks/run-suitescript-eslint.sh`, `run-suitescript-eslint-block.json` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -400,6 +401,27 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
 - **Invocar:** "use o inventariar-suitescripts em FileCabinet/SuiteScripts".
 - **Testar:** num projeto com scripts 1.0 e 2.x misturados, confira se as linhas de `nlapi` batem com `grep -n nlapi`. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 029 — ESLint SuiteScript como feedback (PostToolUse)
+
+- **O que faz:** depois de cada `Write`/`Edit` em `.js`/`.ts`, o hook `rodar-eslint-suitescript` roda `node_modules/.bin/eslint` do projeto; se o lint falhar, sai 2 e o Claude vê o erro. Sem ESLint no projeto, não faz nada.
+- **Instalar (projeto, requer `jq`):** instale o lint (é escolha sua; o repositório não instala nada) e o hook, e mescle o bloco no `.claude/settings.json`.
+  ```bash
+  npm install --save-dev eslint eslint-plugin-suitescript   # configure eslint.config.js conforme o README do plugin
+  mkdir -p .claude/hooks
+  cp "$REPO/claude/hooks/rodar-eslint-suitescript.sh" .claude/hooks/ && chmod +x .claude/hooks/rodar-eslint-suitescript.sh
+  ```
+- **Invocar:** dispara sozinho; confira com `/hooks`.
+- **Testar:** sem Claude Code, com um ESLint falso:
+  ```bash
+  H="$REPO/claude/hooks/rodar-eslint-suitescript.sh"; P=$(mktemp -d); mkdir -p "$P/node_modules/.bin"
+  printf '#!/bin/bash\ngrep -q BAD "${@: -1}" && { echo "1:1 error fake"; exit 1; }; exit 0\n' > "$P/node_modules/.bin/eslint"; chmod +x "$P/node_modules/.bin/eslint"
+  echo "BAD();" > "$P/a.js"; echo "ok();" > "$P/b.js"
+  echo "{\"tool_input\":{\"file_path\":\"$P/a.js\"}}" | CLAUDE_PROJECT_DIR="$P" "$H"; echo $?   # 2
+  echo "{\"tool_input\":{\"file_path\":\"$P/b.js\"}}" | CLAUDE_PROJECT_DIR="$P" "$H"; echo $?   # 0
+  echo "{\"tool_input\":{\"file_path\":\"$P/a.js\"}}" | CLAUDE_PROJECT_DIR=/tmp "$H"; echo $?   # 0 (sem eslint no projeto)
+  ```
+  Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

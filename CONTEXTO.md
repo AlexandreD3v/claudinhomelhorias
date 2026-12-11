@@ -2,7 +2,7 @@
 
 Este arquivo é o contexto persistente do repositório. Qualquer sessão futura deve lê-lo **antes** de processar um site novo, e atualizá-lo quando uma decisão ou convenção mudar.
 
-Última atualização: 11 de dezembro de 2026, 18:18 (America/Sao_Paulo).
+Última atualização: 11 de dezembro de 2026, 18:21 (America/Sao_Paulo).
 
 ## Objetivo
 
@@ -202,6 +202,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **026** — skill `revisar-governanca-suitescript` + regra `governanca-suitescript` (tabelas oficiais de limites/custo/desempenho; sem números de memória).
 - **027** — subagente `revisor-governanca` (somente leitura, tabela de riscos de unidades).
 - **028** — subagente `inventariar-suitescripts` (só a ideia; pacote npm de referência com repositório 404, não recomendado).
+- **029** — hook `rodar-eslint-suitescript` (PostToolUse; usa o ESLint do projeto; exit 2 leva o erro ao Claude). Testado com ESLint falso: 4/4.
 
 ## Como retomar uma sessão
 

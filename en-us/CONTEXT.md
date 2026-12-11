@@ -2,7 +2,7 @@
 
 US English mirror of [`CONTEXTO.md`](../CONTEXTO.md) (pt-BR, canonical). This file is the repository's persistent context. Any future session should read it **before** processing a new site, and update it (in both languages) when a decision or convention changes.
 
-Last updated: December 11, 2026, 18:18 (America/Sao_Paulo).
+Last updated: December 11, 2026, 18:21 (America/Sao_Paulo).
 
 ## Goal
 
@@ -203,6 +203,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **026** — `review-suitescript-governance` skill + `suitescript-governance-rules` rule (official limits/cost/performance tables; no numbers from memory).
 - **027** — `governance-reviewer` subagent (read-only, unit-risk table).
 - **028** — `suitescript-inventory-agent` subagent (idea only; the reference npm package has a 404 repository, not recommended).
+- **029** — `run-suitescript-eslint` hook (PostToolUse; uses the project's ESLint; exit 2 sends the error to Claude). Tested with a fake ESLint: 4/4.
 
 ## How to resume a session
 
