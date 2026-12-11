@@ -128,6 +128,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 061 | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | Medir o custo de contexto das skills e o uso: /skill-doctor, /insights, /stats | claude-code | Skill-guia: `/skill-doctor` (custo e uso por skill; v2.1.252+), `/insights` (HTML), `/stats`; `session-report` só pela descrição. Leitura parcial. | `claude/skills/medir-custo-de-skills/SKILL.md` (usuario) | parcial |
 
+| 062 | 2026-12-11 17:59 | https://code.claude.com/docs/en/model-config | /autocompact: escolher quando a compactação automática acontece | claude-code | Skill-guia: `/autocompact <tokens|auto>`, `autoCompactWindow`, `--autocompact`, `CLAUDE_CODE_AUTO_COMPACT_WINDOW`; subagente com `autoCompactWindow`; mínimo 100K. | `claude/skills/ajustar-autocompact/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **062**.
+Próximo número livre: **063**.

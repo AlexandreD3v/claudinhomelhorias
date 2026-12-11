@@ -128,6 +128,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [061](061-anthropic-measure-skill-cost.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/commands | Measure skills' context cost and usage: /skill-doctor, /insights, /stats | claude-code | Guide skill: `/skill-doctor` (cost and usage per skill; v2.1.252+), `/insights` (HTML), `/stats`; `session-report` from description only. Partial read. | `en-us/claude/skills/measure-skill-cost/SKILL.md` (user) | parcial |
 
+| [062](062-anthropic-autocompact.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/model-config | /autocompact: choose when automatic compaction happens | claude-code | Guide skill: `/autocompact <tokens|auto>`, `autoCompactWindow`, `--autocompact`, `CLAUDE_CODE_AUTO_COMPACT_WINDOW`; subagent `autoCompactWindow`; minimum 100K. | `en-us/claude/skills/tune-autocompact/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **062** (same numbering in both languages).
+Next free number: **063** (same numbering in both languages).

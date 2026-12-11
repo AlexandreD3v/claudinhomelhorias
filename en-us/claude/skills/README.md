@@ -51,3 +51,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`use-agent-view`](use-agent-view/SKILL.md) (`usar-agent-view`) — guide to agent view (`claude agents`, `/bg`, `/fork`; research preview; partial read) (destination: user; source 059).
 - [`manage-sessions`](manage-sessions/SKILL.md) (`gerenciar-sessoes`) — guide to sessions (`--continue`, `--resume`, `--from-pr`, `/recap`, `/btw`) (destination: user; source 060).
 - [`measure-skill-cost`](measure-skill-cost/SKILL.md) (`medir-custo-de-skills`) — guide to `/skill-doctor`, `/insights` and `/stats` (partial read) (destination: user; source 061).
+- [`tune-autocompact`](tune-autocompact/SKILL.md) (`ajustar-autocompact`) — guide to the auto-compact window (`/autocompact`, `autoCompactWindow`) (destination: user; source 062).

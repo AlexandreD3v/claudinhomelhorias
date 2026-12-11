@@ -51,3 +51,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`usar-agent-view`](usar-agent-view/SKILL.md) — guia do agent view (`claude agents`, `/bg`, `/fork`; research preview; leitura parcial) (destino: usuario; fonte 059).
 - [`gerenciar-sessoes`](gerenciar-sessoes/SKILL.md) — guia de sessões (`--continue`, `--resume`, `--from-pr`, `/recap`, `/btw`) (destino: usuario; fonte 060).
 - [`medir-custo-de-skills`](medir-custo-de-skills/SKILL.md) — guia de `/skill-doctor`, `/insights` e `/stats` (leitura parcial) (destino: usuario; fonte 061).
+- [`ajustar-autocompact`](ajustar-autocompact/SKILL.md) — guia da janela de auto-compactação (`/autocompact`, `autoCompactWindow`) (destino: usuario; fonte 062).

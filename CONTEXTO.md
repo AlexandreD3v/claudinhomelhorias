@@ -235,6 +235,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **059** — skill-guia `usar-agent-view` (research preview). Leitura parcial.
 - **060** — skill-guia `gerenciar-sessoes` (`--from-pr`, `/recap`, `/btw`).
 - **061** — skill-guia `medir-custo-de-skills` (`/skill-doctor` v2.1.252+; session-report só descrição). Leitura parcial.
+- **062** — skill-guia `ajustar-autocompact` (precedência; mínimo 100K; subagente v2.1.296+).
 
 ## Como retomar uma sessão
 
