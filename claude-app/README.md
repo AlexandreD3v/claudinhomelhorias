@@ -45,3 +45,4 @@ Mesmo pipeline de [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md): nota em `fo
 - [`guias/incognito-vs-memoria-desligada.md`](guias/incognito-vs-memoria-desligada.md) — chat incógnito versus desligar Memory no “+” (fonte 015, não testado).
 - [`guias/usar-research.md`](guias/usar-research.md) — Research: requisitos, conectores sem aprovação a cada vez, mobile só web (fonte 016, não testado).
 - [`guias/conector-netsuite-e-projeto-de-conversao.md`](guias/conector-netsuite-e-projeto-de-conversao.md) — conector MCP oficial do NetSuite com papel dedicado não-Administrador (pode criar e alterar registros), URL `/all` × SuiteApp, e projeto do app só para conversão SuiteScript 2.1 (fonte 023, não testado).
+- [`guias/ferramentas-customtool-netsuite.md`](guias/ferramentas-customtool-netsuite.md) — ferramentas próprias só de leitura (`CustomTool` + `toolset`) para o conector NetSuite (fonte 041, não testado).

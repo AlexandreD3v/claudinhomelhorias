@@ -215,6 +215,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **038** — `log-loaded-instructions` hook (InstructionsLoaded; observe only). Tested with simulated JSON: TSV line written, exit 0.
 - **039** — `conversion-reviewer-memory` subagent (`memory: project`; conflict: memory adds Write/Edit).
 - **040** — `suitescript-query-rules` rule (official `runPaged` limits; community SuiteQL quirks left out).
+- **041** — `netsuite-customtool-tools` guide (`toolset`, not `tool`; read-only).
 
 ## How to resume a session
 

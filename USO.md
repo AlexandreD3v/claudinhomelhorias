@@ -72,6 +72,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 038 | hook | `hooks/registrar-instrucoes-carregadas.sh`, `bloco-registrar-instrucoes-carregadas.json` | `hooks/log-loaded-instructions.sh`, `log-loaded-instructions-block.json` |
 | 039 | subagente | `revisor-conversao-memoria` | `conversion-reviewer-memory` |
 | 040 | regra | `rules/consultas-suitescript.md` | `rules/suitescript-query-rules.md` |
+| 041 | guia do app | `guias/ferramentas-customtool-netsuite.md` | `guides/netsuite-customtool-tools.md` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -579,6 +580,13 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
   ```
 - **Invocar:** carrega sozinha ao mexer num arquivo que combina (confira com `/memory`).
 - **Testar:** peça uma consulta que lê 5.000 registros e veja se o Claude usa `runPaged` com `ORDER BY` único. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 041 — ferramentas próprias CustomTool para o conector NetSuite
+
+- **O que faz:** o guia [`claude-app/guias/ferramentas-customtool-netsuite.md`](claude-app/guias/ferramentas-customtool-netsuite.md) explica como expor ao Claude só ferramentas de leitura escritas por você.
+- **Instalar (app-claude; código em projeto SDF):** não há arquivo para copiar; siga o guia e as páginas da Oracle num projeto SDF de sandbox.
+- **Invocar:** no app ou no Claude Code, pelas ferramentas do conector.
+- **Testar:** no sandbox, crie uma ferramenta de consulta e peça ao Claude para usá-la. Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

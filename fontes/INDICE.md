@@ -86,6 +86,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 040 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_157960491275.html | Regra de consultas paginadas SuiteScript | claude-code | Regra `paths`: SuiteQL/N/query com parâmetros ligados, consulta única, `customScriptId`, limites do `runPaged`; peculiaridades comunitárias de SuiteQL ficaram fora. | `claude/rules/consultas-suitescript.md` (projeto) | parcial |
 
+| 041 | 2026-12-11 17:59 | https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_162020236.html | Ferramentas próprias CustomTool para o conector NetSuite | ambos | Guia: script `@NScriptType CustomTool` + objeto SDF `toolset` (`exposetoaiconnector="T"`) para expor só leitura; `tool` descontinuado; módulos não suportados. | `claude-app/guias/ferramentas-customtool-netsuite.md` (app-claude) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **041**.
+Próximo número livre: **042**.
