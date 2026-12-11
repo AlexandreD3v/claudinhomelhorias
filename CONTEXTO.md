@@ -238,6 +238,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **062** — skill-guia `ajustar-autocompact` (precedência; mínimo 100K; subagente v2.1.296+).
 - **063** — esqueleto `claude/opcional/plugin-esqueleto/` (inativo; rules `paths`, snippets e settings fora do plugin).
 - **064** — skill-guia `entender-tool-search-mcp`. Leitura parcial.
+- **065** — skill-guia `usar-typescript-lsp` (instalação global; não roda na nuvem).
 
 ## Como retomar uma sessão
 

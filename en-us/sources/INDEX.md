@@ -134,6 +134,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [064](064-anthropic-mcp-tool-search.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/mcp | MCP tool search: tool definitions loaded on demand | claude-code | Guide skill: tool search defers definitions (names and instructions at start); `ENABLE_TOOL_SEARCH=false` loads everything and doesn't report failures. Partial read. | `en-us/claude/skills/understand-mcp-tool-search/SKILL.md` (user) | parcial |
 
+| [065](065-anthropic-typescript-lsp.md) | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/typescript-lsp | typescript-lsp plugin: diagnostics and go-to-definition in .ts and .js | claude-code | Guide skill: `npm install -g typescript-language-server typescript` + `/plugin install typescript-lsp@claude-plugins-official`; diagnostics and navigation; not in the cloud. | `en-us/claude/skills/use-typescript-lsp/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **065** (same numbering in both languages).
+Next free number: **066** (same numbering in both languages).

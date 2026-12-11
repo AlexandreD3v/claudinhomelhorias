@@ -53,3 +53,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`measure-skill-cost`](measure-skill-cost/SKILL.md) (`medir-custo-de-skills`) — guide to `/skill-doctor`, `/insights` and `/stats` (partial read) (destination: user; source 061).
 - [`tune-autocompact`](tune-autocompact/SKILL.md) (`ajustar-autocompact`) — guide to the auto-compact window (`/autocompact`, `autoCompactWindow`) (destination: user; source 062).
 - [`understand-mcp-tool-search`](understand-mcp-tool-search/SKILL.md) (`entender-tool-search-mcp`) — explains MCP tool search and its effect on context (partial read) (destination: user; source 064).
+- [`use-typescript-lsp`](use-typescript-lsp/SKILL.md) (`usar-typescript-lsp`) — guide to the official `typescript-lsp` plugin (diagnostics and navigation in TS/JS) (destination: user; source 065).

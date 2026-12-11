@@ -134,6 +134,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 064 | 2026-12-11 17:59 | https://code.claude.com/docs/en/mcp | Tool search do MCP: definições de ferramentas carregadas sob demanda | claude-code | Skill-guia: tool search adia definições (nomes e instruções no início); `ENABLE_TOOL_SEARCH=false` carrega tudo e não relata falhas. Leitura parcial. | `claude/skills/entender-tool-search-mcp/SKILL.md` (usuario) | parcial |
 
+| 065 | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/typescript-lsp | Plugin typescript-lsp: diagnósticos e ir-para-definição em .ts e .js | claude-code | Skill-guia: `npm install -g typescript-language-server typescript` + `/plugin install typescript-lsp@claude-plugins-official`; diagnósticos e navegação; não roda na nuvem. | `claude/skills/usar-typescript-lsp/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **065**.
+Próximo número livre: **066**.

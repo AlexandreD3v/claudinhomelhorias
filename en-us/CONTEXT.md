@@ -239,6 +239,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **062** — `tune-autocompact` guide skill (precedence; minimum 100K; subagent v2.1.296+).
 - **063** — `claude/opcional/plugin-esqueleto/` skeleton (inactive; `paths` rules, snippets and settings outside the plugin).
 - **064** — `understand-mcp-tool-search` guide skill. Partial read.
+- **065** — `use-typescript-lsp` guide skill (global install; not in the cloud).
 
 ## How to resume a session
 
