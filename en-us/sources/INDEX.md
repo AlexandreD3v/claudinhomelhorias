@@ -132,6 +132,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [063](063-anthropic-plugin-marketplace.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/plugins/create-marketplace | Plugin + marketplace skeleton (not applied) | claude-code | Guide and example manifests (`plugin.json`, `marketplace.json`) in `claude/opcional/`, inactive; `paths` rules, snippets and settings stay outside the plugin; namespace changes names. | `en-us/claude/opcional/plugin-skeleton/` (repo) | parcial |
 
+| [064](064-anthropic-mcp-tool-search.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/mcp | MCP tool search: tool definitions loaded on demand | claude-code | Guide skill: tool search defers definitions (names and instructions at start); `ENABLE_TOOL_SEARCH=false` loads everything and doesn't report failures. Partial read. | `en-us/claude/skills/understand-mcp-tool-search/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **064** (same numbering in both languages).
+Next free number: **065** (same numbering in both languages).

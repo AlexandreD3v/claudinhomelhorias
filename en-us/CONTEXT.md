@@ -238,6 +238,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **061** — `measure-skill-cost` guide skill (`/skill-doctor` v2.1.252+; session-report description only). Partial read.
 - **062** — `tune-autocompact` guide skill (precedence; minimum 100K; subagent v2.1.296+).
 - **063** — `claude/opcional/plugin-esqueleto/` skeleton (inactive; `paths` rules, snippets and settings outside the plugin).
+- **064** — `understand-mcp-tool-search` guide skill. Partial read.
 
 ## How to resume a session
 

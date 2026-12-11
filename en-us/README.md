@@ -75,6 +75,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/061-anthropic-medir-custo-de-skills.md`](../fontes/061-anthropic-medir-custo-de-skills.md) | [`sources/061-anthropic-measure-skill-cost.md`](sources/061-anthropic-measure-skill-cost.md) |
 | [`fontes/062-anthropic-autocompact.md`](../fontes/062-anthropic-autocompact.md) | [`sources/062-anthropic-autocompact.md`](sources/062-anthropic-autocompact.md) |
 | [`fontes/063-anthropic-plugin-marketplace.md`](../fontes/063-anthropic-plugin-marketplace.md) | [`sources/063-anthropic-plugin-marketplace.md`](sources/063-anthropic-plugin-marketplace.md) |
+| [`fontes/064-anthropic-mcp-tool-search.md`](../fontes/064-anthropic-mcp-tool-search.md) | [`sources/064-anthropic-mcp-tool-search.md`](sources/064-anthropic-mcp-tool-search.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

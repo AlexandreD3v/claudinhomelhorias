@@ -52,3 +52,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`manage-sessions`](manage-sessions/SKILL.md) (`gerenciar-sessoes`) — guide to sessions (`--continue`, `--resume`, `--from-pr`, `/recap`, `/btw`) (destination: user; source 060).
 - [`measure-skill-cost`](measure-skill-cost/SKILL.md) (`medir-custo-de-skills`) — guide to `/skill-doctor`, `/insights` and `/stats` (partial read) (destination: user; source 061).
 - [`tune-autocompact`](tune-autocompact/SKILL.md) (`ajustar-autocompact`) — guide to the auto-compact window (`/autocompact`, `autoCompactWindow`) (destination: user; source 062).
+- [`understand-mcp-tool-search`](understand-mcp-tool-search/SKILL.md) (`entender-tool-search-mcp`) — explains MCP tool search and its effect on context (partial read) (destination: user; source 064).

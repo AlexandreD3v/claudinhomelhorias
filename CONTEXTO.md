@@ -237,6 +237,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **061** — skill-guia `medir-custo-de-skills` (`/skill-doctor` v2.1.252+; session-report só descrição). Leitura parcial.
 - **062** — skill-guia `ajustar-autocompact` (precedência; mínimo 100K; subagente v2.1.296+).
 - **063** — esqueleto `claude/opcional/plugin-esqueleto/` (inativo; rules `paths`, snippets e settings fora do plugin).
+- **064** — skill-guia `entender-tool-search-mcp`. Leitura parcial.
 
 ## Como retomar uma sessão
 

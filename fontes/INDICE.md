@@ -132,6 +132,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 063 | 2026-12-11 17:59 | https://code.claude.com/docs/en/plugins/create-marketplace | Esqueleto de plugin + marketplace (não aplicado) | claude-code | Guia e manifestos-exemplo (`plugin.json`, `marketplace.json`) em `claude/opcional/`, inativos; regras `paths`, snippets e settings ficam fora do plugin; namespace muda nomes. | `claude/opcional/plugin-esqueleto/` (repo) | parcial |
 
+| 064 | 2026-12-11 17:59 | https://code.claude.com/docs/en/mcp | Tool search do MCP: definições de ferramentas carregadas sob demanda | claude-code | Skill-guia: tool search adia definições (nomes e instruções no início); `ENABLE_TOOL_SEARCH=false` carrega tudo e não relata falhas. Leitura parcial. | `claude/skills/entender-tool-search-mcp/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **064**.
+Próximo número livre: **065**.
