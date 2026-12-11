@@ -39,3 +39,4 @@ The English names below differ from the pt-BR ones (in parentheses), so both ver
 - [`use-goal`](use-goal/SKILL.md) (`usar-goal`) — how to write a verifiable `/goal` condition, with a stop clause (destination: user; source 046).
 - [`debug-config`](debug-config/SKILL.md) (`diagnosticar-config`) — official checklist for an ignored instruction: did it load? then, is it well written? (destination: user; source 047).
 - [`setup-large-repo`](setup-large-repo/SKILL.md) (`configurar-repo-grande`) — official settings for monorepos: `claudeMdExcludes`, read deny, `worktree.sparsePaths` (destination: user; source 049).
+- [`use-security-guidance`](use-security-guidance/SKILL.md) (`usar-security-guidance`) — guide to the official `security-guidance` plugin (requirements, venv/pip, cost) (destination: user; source 050).

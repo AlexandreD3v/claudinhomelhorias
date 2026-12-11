@@ -223,6 +223,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **047** — skill `diagnosticar-config` (roteiro oficial: carregou? → bem escrita?).
 - **048** — script `linha-status` (statusLine; custo estimado). Testado com JSON simulado, inclusive JSON vazio.
 - **049** — skill-guia `configurar-repo-grande` (`claudeMdExcludes`, deny de leitura, `sparsePaths`).
+- **050** — skill-guia `usar-security-guidance` (venv e pip na primeira execução; revisão por turno consome tokens).
 
 ## Como retomar uma sessão
 

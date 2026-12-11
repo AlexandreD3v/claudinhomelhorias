@@ -224,6 +224,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **047** — `debug-config` skill (official checklist: loaded? → well written?).
 - **048** — `status-line` script (statusLine; estimated cost). Tested with simulated JSON, including empty JSON.
 - **049** — `setup-large-repo` guide skill (`claudeMdExcludes`, read deny, `sparsePaths`).
+- **050** — `use-security-guidance` guide skill (venv and pip on first run; per-turn review uses tokens).
 
 ## How to resume a session
 

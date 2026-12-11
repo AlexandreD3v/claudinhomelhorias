@@ -104,6 +104,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 049 | 2026-12-11 17:59 | https://code.claude.com/docs/en/large-codebases | Configurar o Claude Code para repositório grande ou monorepo | claude-code | Skill-guia: `claudeMdExcludes`, deny de `Read` para gerado/vendor, `worktree.sparsePaths`, inteligência de código (fonte 065). | `claude/skills/configurar-repo-grande/SKILL.md` (usuario) | parcial |
 
+| 050 | 2026-12-11 17:59 | https://code.claude.com/docs/en/security-guidance | Plugin oficial security-guidance: o Claude revisa as próprias mudanças por vulnerabilidade | claude-code | Skill-guia: `/plugin install security-guidance@claude-plugins-official`; checagem por edição, revisão por turno e de commit; venv em `~/.claude/security/` com pip; consome tokens. | `claude/skills/usar-security-guidance/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **050**.
+Próximo número livre: **051**.
