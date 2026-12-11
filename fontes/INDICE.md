@@ -108,6 +108,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 051 | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/hookify | Plugin hookify: transformar um comportamento indesejado em hook com uma frase | claude-code | Skill-guia: `/hookify <comportamento>` cria `.claude/hookify.*.local.md` (event/pattern/action); `warn` ou `block`; regex não substitui script com jq. | `claude/skills/usar-hookify/SKILL.md` (usuario) | parcial |
 
+| 052 | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management | Plugin claude-md-management: auditar o CLAUDE.md e capturar lições da sessão | claude-code | Skill-guia: `claude-md-improver` audita CLAUDE.md contra o código; `/revise-claude-md` captura lições; revisar o diff (meta < 200 linhas). | `claude/skills/manter-claude-md/SKILL.md` (usuario) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **052**.
+Próximo número livre: **053**.

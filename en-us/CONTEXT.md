@@ -226,6 +226,7 @@ Current premises, confirmed by Alexandre on **November 25, 2026** (America/Sao_P
 - **049** — `setup-large-repo` guide skill (`claudeMdExcludes`, read deny, `sparsePaths`).
 - **050** — `use-security-guidance` guide skill (venv and pip on first run; per-turn review uses tokens).
 - **051** — `use-hookify` guide skill (regex rules, `warn`/`block`).
+- **052** — `maintain-claude-md` guide skill (`claude-md-improver`, `/revise-claude-md`; review the diff).
 
 ## How to resume a session
 

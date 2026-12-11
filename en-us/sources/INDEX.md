@@ -108,6 +108,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [051](051-anthropic-hookify.md) | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/hookify | hookify plugin: turn an unwanted behavior into a hook with one sentence | claude-code | Guide skill: `/hookify <behavior>` creates `.claude/hookify.*.local.md` (event/pattern/action); `warn` or `block`; regex doesn't replace a jq script. | `en-us/claude/skills/use-hookify/SKILL.md` (user) | parcial |
 
+| [052](052-anthropic-claude-md-management.md) | 2026-12-11 17:59 | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management | claude-md-management plugin: audit CLAUDE.md and capture session lessons | claude-code | Guide skill: `claude-md-improver` audits CLAUDE.md against code; `/revise-claude-md` captures lessons; review the diff (target < 200 lines). | `en-us/claude/skills/maintain-claude-md/SKILL.md` (user) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **052** (same numbering in both languages).
+Next free number: **053** (same numbering in both languages).

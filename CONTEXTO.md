@@ -225,6 +225,7 @@ Premissas vigentes, confirmadas por Alexandre em **25 de novembro de 2026** (Ame
 - **049** — skill-guia `configurar-repo-grande` (`claudeMdExcludes`, deny de leitura, `sparsePaths`).
 - **050** — skill-guia `usar-security-guidance` (venv e pip na primeira execução; revisão por turno consome tokens).
 - **051** — skill-guia `usar-hookify` (regras regex `warn`/`block`).
+- **052** — skill-guia `manter-claude-md` (`claude-md-improver`, `/revise-claude-md`; revisar o diff).
 
 ## Como retomar uma sessão
 

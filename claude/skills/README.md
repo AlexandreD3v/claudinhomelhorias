@@ -41,3 +41,4 @@ Skills neste pacote (o espelho en-US, com nomes em inglês, está em [`en-us/cla
 - [`configurar-repo-grande`](configurar-repo-grande/SKILL.md) — ajustes oficiais para monorepo: `claudeMdExcludes`, deny de leitura, `worktree.sparsePaths` (destino: usuario; fonte 049).
 - [`usar-security-guidance`](usar-security-guidance/SKILL.md) — guia do plugin oficial `security-guidance` (requisitos, venv/pip, custo) (destino: usuario; fonte 050).
 - [`usar-hookify`](usar-hookify/SKILL.md) — guia do plugin oficial `hookify` (regras regex `warn`/`block`) (destino: usuario; fonte 051).
+- [`manter-claude-md`](manter-claude-md/SKILL.md) — guia do plugin oficial `claude-md-management` (auditar CLAUDE.md, capturar lições, revisar o diff) (destino: usuario; fonte 052).
