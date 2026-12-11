@@ -85,3 +85,9 @@ Ao converter, troque a anotação para 2.1 por último. Combina com a regra [`re
 **Destino de instalação:** `projeto` (script em `.claude/hooks/`, bloco mesclado em `.claude/settings.json`). Requer `jq`.
 
 - [`reinjetar-handoff.sh`](reinjetar-handoff.sh) + [`instrucoes-precompact.sh`](instrucoes-precompact.sh) + [`bloco-memoria-de-sessao.json`](bloco-memoria-de-sessao.json) — `SessionStart` (`resume|compact`) devolve o começo do `HANDOFF.md` como `additionalContext` (corte em 9.000 caracteres; a doc limita a 10.000); `PreCompact` imprime as instruções do resumo. Não bloqueiam.
+
+## Hooks da fonte 038
+
+**Destino de instalação:** `projeto` (script em `.claude/hooks/`, bloco mesclado em `.claude/settings.json`). Requer `jq`.
+
+- [`registrar-instrucoes-carregadas.sh`](registrar-instrucoes-carregadas.sh) + [`bloco-registrar-instrucoes-carregadas.json`](bloco-registrar-instrucoes-carregadas.json) — `InstructionsLoaded`; anota hora, `load_reason`, `memory_type`, arquivo e gatilho em `.claude/instrucoes-carregadas.log`. Só observa (o evento ignora o exit code).

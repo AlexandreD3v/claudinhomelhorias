@@ -69,6 +69,7 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 | 035 | skill | `revisar-pr-com-claude-action` | `review-pr-with-claude-action` |
 | 036 | hook | `hooks/reinjetar-handoff.sh`, `hooks/instrucoes-precompact.sh`, `bloco-memoria-de-sessao.json` | `hooks/reinject-handoff.sh`, `hooks/precompact-instructions.sh`, `session-memory-block.json` |
 | 037 | snippet | `snippets/claude-md-licoes-aprendidas.md` | `snippets/claude-md-lessons-learned.md` |
+| 038 | hook | `hooks/registrar-instrucoes-carregadas.sh`, `bloco-registrar-instrucoes-carregadas.json` | `hooks/log-loaded-instructions.sh`, `log-loaded-instructions-block.json` |
 | repo | skill | `processar-fonte` | `process-source` |
 | repo | subagente | `extrator-fonte` | `source-extractor` |
 | repo | estilo de saída | `conciso-ptbr` | `concise-en-us` |
@@ -536,6 +537,24 @@ Os nomes em inglês são diferentes de propósito: as duas versões podem ficar 
 - **Instalar (projeto):** cole o bloco de [`claude/snippets/claude-md-licoes-aprendidas.md`](claude/snippets/claude-md-licoes-aprendidas.md) no `CLAUDE.md` e crie `licoes-aprendidas.md` vazio na raiz.
 - **Invocar:** não há invocação; carrega com o CLAUDE.md (confira com `/memory`).
 - **Testar:** corrija o mesmo erro duas vezes e veja se o Claude acrescenta a linha. Ainda não testado na sessão; a fonte está `parcial`.
+
+## Fonte 038 — log do que carregou (InstructionsLoaded)
+
+- **O que faz:** o hook `registrar-instrucoes-carregadas` anota cada CLAUDE.md ou regra carregada em `.claude/instrucoes-carregadas.log` (adicione ao `.gitignore`).
+- **Instalar (projeto, requer `jq`):**
+  ```bash
+  mkdir -p .claude/hooks
+  cp "$REPO/claude/hooks/registrar-instrucoes-carregadas.sh" .claude/hooks/ && chmod +x .claude/hooks/registrar-instrucoes-carregadas.sh
+  ```
+  Mescle `bloco-registrar-instrucoes-carregadas.json` no `.claude/settings.json`.
+- **Invocar:** dispara sozinho; leia o log.
+- **Testar:** sem Claude Code:
+  ```bash
+  H="$REPO/claude/hooks/registrar-instrucoes-carregadas.sh"; P=$(mktemp -d)
+  echo '{"hook_event_name":"InstructionsLoaded","file_path":"/p/.claude/rules/r.md","memory_type":"Project","load_reason":"path_glob_match","trigger_file_path":"/p/a.js"}' | CLAUDE_PROJECT_DIR="$P" "$H"; echo $?   # 0
+  cat "$P/.claude/instrucoes-carregadas.log"   # hora, path_glob_match, Project, /p/.claude/rules/r.md, /p/a.js
+  ```
+  Ainda não testado na sessão; a fonte está `parcial`.
 
 ## Ferramentas do próprio repositório
 

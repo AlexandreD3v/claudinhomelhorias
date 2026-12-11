@@ -80,6 +80,8 @@ Coluna `Tema`: `claude-code` (artefatos em [`claude/`](../claude/)), `claude-app
 
 | 037 | 2026-12-11 17:59 | https://www.linkedin.com/posts/florencia-meil%C3%A1n-65b74512_claudecode-ai-netsuitedev-activity-7424098385919401984-Bk4E | Arquivo de lições aprendidas importado no CLAUDE.md | claude-code | Trecho de CLAUDE.md que importa `@licoes-aprendidas.md` e manda registrar erro repetido; lição que vira regra vai para `rules/` ou hook. Prática pessoal de PM da Oracle. | `claude/snippets/claude-md-licoes-aprendidas.md` (projeto) | parcial |
 
+| 038 | 2026-12-11 17:59 | https://code.claude.com/docs/en/hooks | Log de InstructionsLoaded | claude-code | Hook que anota hora, motivo, escopo e arquivo de cada CLAUDE.md/regra carregado em `.claude/instrucoes-carregadas.log`; só observa. Testado com JSON simulado. | `claude/hooks/registrar-instrucoes-carregadas.sh` (projeto) | parcial |
+
 Os caminhos da coluna Artefatos são os pt-BR. Cada artefato instalável tem espelho en-US em `en-us/` (nome em inglês); a tabela de nomes e o “como usar” por fonte estão em [`USO.md`](../USO.md) e [`en-us/USAGE.md`](../en-us/USAGE.md).
 
-Próximo número livre: **038**.
+Próximo número livre: **039**.

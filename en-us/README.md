@@ -49,6 +49,7 @@ US English mirror of this repository: the installable packages, the analysis not
 | [`fontes/035-claude-code-action-revisao-pr.md`](../fontes/035-claude-code-action-revisao-pr.md) | [`sources/035-claude-code-action-pr-review.md`](sources/035-claude-code-action-pr-review.md) |
 | [`fontes/036-hooks-memoria-de-sessao.md`](../fontes/036-hooks-memoria-de-sessao.md) | [`sources/036-session-memory-hooks.md`](sources/036-session-memory-hooks.md) |
 | [`fontes/037-licoes-aprendidas.md`](../fontes/037-licoes-aprendidas.md) | [`sources/037-lessons-learned.md`](sources/037-lessons-learned.md) |
+| [`fontes/038-hook-instructionsloaded.md`](../fontes/038-hook-instructionsloaded.md) | [`sources/038-instructionsloaded-hook.md`](sources/038-instructionsloaded-hook.md) |
 | [`GUIA-ANALISE-SITE.md`](../GUIA-ANALISE-SITE.md) | [`SITE-ANALYSIS-GUIDE.md`](SITE-ANALYSIS-GUIDE.md) |
 | [`CONTEXTO.md`](../CONTEXTO.md) | [`CONTEXT.md`](CONTEXT.md) |
 | [`PROCESSO.md`](../PROCESSO.md) | [`PROCESS.md`](PROCESS.md) |

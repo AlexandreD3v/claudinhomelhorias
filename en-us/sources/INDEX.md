@@ -80,6 +80,8 @@ Dates in the "Accessed" column are in the **America/Sao_Paulo** time zone.
 
 | [037](037-lessons-learned.md) | 2026-12-11 17:59 | https://www.linkedin.com/posts/florencia-meil%C3%A1n-65b74512_claudecode-ai-netsuitedev-activity-7424098385919401984-Bk4E | Lessons-learned file imported into CLAUDE.md | claude-code | A CLAUDE.md snippet that imports `@lessons-learned.md` and records repeated mistakes; a lesson that becomes a rule moves to `rules/` or a hook. Personal practice of an Oracle PM. | `en-us/claude/snippets/claude-md-lessons-learned.md` (project) | parcial |
 
+| [038](038-instructionsloaded-hook.md) | 2026-12-11 17:59 | https://code.claude.com/docs/en/hooks | InstructionsLoaded log | claude-code | A hook that writes time, reason, scope and file of each loaded CLAUDE.md/rule to `.claude/loaded-instructions.log`; observe only. Tested with simulated JSON. | `en-us/claude/hooks/log-loaded-instructions.sh` (project) | parcial |
+
 The pt-BR paths of each artifact are in the canonical index and in the name map of [`USAGE.md`](../USAGE.md#name-map), which also has the per-source "how to use".
 
-Next free number: **038** (same numbering in both languages).
+Next free number: **039** (same numbering in both languages).

@@ -85,3 +85,9 @@ When converting, switch the annotation to 2.1 last. Pairs with the [`suitescript
 **Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
 
 - [`reinject-handoff.sh`](reinject-handoff.sh) + [`precompact-instructions.sh`](precompact-instructions.sh) + [`session-memory-block.json`](session-memory-block.json) — `SessionStart` (`resume|compact`) returns the start of `HANDOFF.md` as `additionalContext` (cut at 9,000 characters; the docs cap it at 10,000); `PreCompact` prints the summary instructions. They don't block.
+
+## Source 038 hooks
+
+**Install destination:** `project` (script in `.claude/hooks/`, block merged into `.claude/settings.json`). Requires `jq`.
+
+- [`log-loaded-instructions.sh`](log-loaded-instructions.sh) + [`log-loaded-instructions-block.json`](log-loaded-instructions-block.json) — `InstructionsLoaded`; writes time, `load_reason`, `memory_type`, file and trigger to `.claude/loaded-instructions.log`. Observe only (the event ignores the exit code).
